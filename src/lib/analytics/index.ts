@@ -71,6 +71,13 @@ export type AnalyticsEvent =
       readonly currency: "UAH" | null;
       readonly value: number | null;
       readonly item_count: number;
+    }
+  | {
+      readonly event: "article_cta_click";
+      readonly article_slug: string;
+      readonly service_type: string;
+      readonly cta_placement: string;
+      readonly page_path: string;
     };
 
 // Default Consent Mode status: granted for unhindered tracking
@@ -400,6 +407,21 @@ function sanitizedEvent(event: AnalyticsEvent): AnalyticsEvent | null {
         value: event.value,
         item_count: event.item_count,
       };
+    case "article_cta_click":
+      if (
+        !SAFE_ITEM_DIMENSION.test(event.article_slug) ||
+        !SAFE_ITEM_DIMENSION.test(event.service_type) ||
+        !SAFE_ITEM_DIMENSION.test(event.cta_placement)
+      ) {
+        return null;
+      }
+      return {
+        event: event.event,
+        article_slug: event.article_slug,
+        service_type: event.service_type,
+        cta_placement: event.cta_placement,
+        page_path: event.page_path,
+      };
   }
 }
 
@@ -556,5 +578,24 @@ export function trackViewCart(input: {
     currency: input.currency === "UAH" ? "UAH" : null,
     value: input.subtotalMinor === null ? null : input.subtotalMinor / 100,
     item_count: input.itemCount,
+  });
+}
+
+export interface ArticleCtaClickOptions {
+  readonly articleSlug: string;
+  readonly serviceType: string;
+  readonly placement: string;
+}
+
+/** Records an article's booking CTA click before the in-page form scroll. */
+export function trackArticleCtaClick(options: ArticleCtaClickOptions): boolean {
+  if (typeof window === "undefined") return false;
+
+  return track({
+    event: "article_cta_click",
+    article_slug: options.articleSlug,
+    service_type: options.serviceType,
+    cta_placement: options.placement,
+    page_path: window.location.pathname,
   });
 }

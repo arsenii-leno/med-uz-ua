@@ -9,9 +9,18 @@ import type { AppointmentFieldErrorCode } from "../../schemas/appointment";
 interface Props {
   locale?: Locale;
   serviceType?: string;
+  /**
+   * Optional identifier of the content that produced the lead (e.g. an
+   * article slug). Forwarded to the GTM success event as `content_id`.
+   */
+  contentId?: string;
 }
 
-const { locale = defaultLocale, serviceType = "general" } = Astro.props;
+const {
+  locale = defaultLocale,
+  serviceType = "general",
+  contentId,
+} = Astro.props;
 
 const fieldErrorMessagesByLocale: Record<
   Locale,
@@ -89,6 +98,7 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
     data-request-error-message={t(locale, "appointment.errorRequest")}
     data-field-error-messages={JSON.stringify(fieldErrorMessages)}
     data-service-type={serviceType}
+    data-content-id={contentId}
   >
     <div
       class="pointer-events-none absolute -left-[10000px] h-px w-px overflow-hidden opacity-0"
@@ -598,6 +608,9 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
             form_name: "consultation_request",
             service_type: detectedService,
             page_location: window.location.href,
+            ...(form.dataset.contentId
+              ? { content_id: form.dataset.contentId }
+              : {}),
           });
 
           // WordPress CF7 compatibility

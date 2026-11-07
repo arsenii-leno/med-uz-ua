@@ -14,6 +14,7 @@ export const sk = {
   "nav.services": "Služby",
   "nav.programs": "Programy",
   "nav.shop": "Obchod",
+  "nav.articles": "Články",
   "nav.about": "O klinike",
   "nav.contacts": "Kontakt",
 

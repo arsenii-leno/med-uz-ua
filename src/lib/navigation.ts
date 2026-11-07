@@ -53,13 +53,17 @@ export function isNavigationItemActive(
 export function routeHasAppointmentForm(pathname: string): boolean {
   const routePath = normalizePathname(stripLocalePrefix(pathname));
 
-  if (routePath === "/") {
+  if (routePath === "/" || routePath === "/blog") {
     return true;
   }
 
   const serviceDetailMatch = /^\/services\/([^/]+)$/.exec(routePath);
+  if (serviceDetailMatch !== null) {
+    return true;
+  }
 
-  return serviceDetailMatch !== null;
+  // Every article page renders its own form (see src/pages/blog/[slug].astro).
+  return /^\/blog\/[^/]+$/.test(routePath);
 }
 
 /**

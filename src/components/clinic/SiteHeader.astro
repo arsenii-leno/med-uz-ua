@@ -20,9 +20,16 @@ import LanguageSwitcher from "./LanguageSwitcher.astro";
 
 interface Props {
   locale?: Locale;
+  /** Locales in which the current route exists (see BaseLayout). */
+  availableLocales?: readonly Locale[];
+  localeFallbackPath?: string;
 }
 
-const { locale = defaultLocale } = Astro.props;
+const {
+  locale = defaultLocale,
+  availableLocales,
+  localeFallbackPath,
+} = Astro.props;
 const pathname = Astro.url.pathname;
 const currentPath = `${pathname}${Astro.url.search}`;
 const bookingHref = getAppointmentHref(pathname, locale);
@@ -55,6 +62,16 @@ const headerNavigation: readonly NavigationItem[] = [
     href: localizePath("/shop", locale),
     match: "exact",
   },
+  // Patient-education articles are published in Ukrainian only.
+  ...(locale === "uk"
+    ? [
+        {
+          label: t(locale, "nav.articles"),
+          href: "/blog/",
+          match: "prefix" as const,
+        },
+      ]
+    : []),
   {
     label: t(locale, "nav.about"),
     href: localizePath("/about", locale),
@@ -138,7 +155,12 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
       </nav>
 
       <!-- Мовний перемикач -->
-      <LanguageSwitcher locale={locale} currentPath={currentPath} />
+      <LanguageSwitcher
+        locale={locale}
+        currentPath={currentPath}
+        availableLocales={availableLocales}
+        fallbackPath={localeFallbackPath}
+      />
 
       <!-- Кнопка дзвінка -->
       <a

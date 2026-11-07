@@ -14,6 +14,12 @@ export default defineConfig({
   }),
   integrations: [
     sitemap({
+      // Articles are listed in the dedicated, editorially gated
+      // /sitemap-blog.xml (src/pages/sitemap-blog.xml.ts) with real lastmod
+      // dates; keep them out of the generic sitemap to avoid listing
+      // noindex drafts.
+      filter: (page) => !new URL(page).pathname.startsWith("/blog/"),
+      customSitemaps: ["https://med.uz.ua/sitemap-blog.xml"],
       i18n: {
         defaultLocale: "uk",
         locales: {

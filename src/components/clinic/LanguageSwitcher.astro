@@ -12,16 +12,28 @@ interface Props {
   locale: Locale;
   currentPath?: string;
   class?: string;
+  /** Locales in which the current route exists. Defaults to every locale. */
+  availableLocales?: readonly Locale[];
+  /** Destination for locales where the current route does not exist. */
+  fallbackPath?: string;
 }
 
-const { locale, currentPath, class: className } = Astro.props;
+const {
+  locale,
+  currentPath,
+  class: className,
+  availableLocales = locales,
+  fallbackPath = "/",
+} = Astro.props;
 const routePath = currentPath ?? Astro.url.pathname;
 const pathWithSearch = /[?#]/.test(routePath)
   ? routePath
   : `${routePath}${Astro.url.search}`;
 const localeOptions = locales.map((candidateLocale) => ({
   locale: candidateLocale,
-  href: localizePath(pathWithSearch, candidateLocale),
+  href: availableLocales.includes(candidateLocale)
+    ? localizePath(pathWithSearch, candidateLocale)
+    : localizePath(fallbackPath, candidateLocale),
   isCurrent: candidateLocale === locale,
 }));
 ---

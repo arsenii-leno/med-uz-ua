@@ -1,0 +1,413 @@
+---
+import ArticleCard from "../../components/blog/ArticleCard.astro";
+import AppointmentForm from "../../components/clinic/AppointmentForm.astro";
+import Container from "../../components/ui/Container.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import {
+  ARTICLE_SERVICE_IDS,
+  ARTICLE_SERVICES,
+  articlePath,
+  BLOG_BASE_PATH,
+  BLOG_TITLE,
+  getArticles,
+  getArticleUrl,
+  type ArticleEntry,
+  type ArticleServiceId,
+} from "../../lib/blog";
+import { CLINIC_NAME, clinicContact } from "../../lib/clinic";
+import { clinicImageAssets } from "../../lib/assets";
+
+export const prerender = true;
+
+const site = Astro.site ?? new URL("https://med.uz.ua");
+const articles = await getArticles();
+const canonicalUrl = new URL(BLOG_BASE_PATH, site).toString();
+
+const groups = ARTICLE_SERVICE_IDS.map((id) => ({
+  id,
+  service: ARTICLE_SERVICES[id],
+  articles: articles.filter((article) => article.data.category === id),
+})).filter((group) => group.articles.length > 0);
+
+const categoryIntro: Readonly<Record<ArticleServiceId, string>> = {
+  pediatric: "Перші огляди, короткозорість, косоокість і «ліниве око» — що варто знати батькам.",
+  adult: "Симптоми, з якими дорослі найчастіше звертаються до офтальмолога, і як їх перевіряють.",
+  programs: "Кому допомагає апаратне лікування і зорова терапія, а де потрібні інші методи.",
+  surgical: "Травми, стороннє тіло, ячмінь і халязіон, сльозотеча — коли потрібна процедура.",
+  optics: "Окуляри, контактні лінзи та сонцезахисна оптика: вибір, догляд і безпека.",
+};
+
+/** Quick entry points phrased the way patients search. */
+const symptomShortcuts: readonly { label: string; slug: string }[] = [
+  { label: "Мушки перед очима", slug: "letaiut-mushky-pered-ochyma-koly-potriben-likar" },
+  { label: "Дитина косить оком", slug: "dytyna-kosyt-ochko-koly-bity-na-spolokh" },
+  { label: "Печуть очі в лінзах", slug: "chomu-v-kontaktnykh-linzakh-pechut-ochi" },
+  { label: "Щось потрапило в око", slug: "storonnie-tilo-v-otsi-shcho-robyty-pry-okalyni" },
+  { label: "Гулька на повіці", slug: "khalyazion-chy-yachmin-shcho-robyty-z-hulkoyu" },
+  { label: "Болять очі після комп’ютера", slug: "bil-v-ochakh-pislia-kompiutera-syndrom-sukhoho-oka" },
+];
+const articleSlugs = new Set(articles.map((article) => article.id));
+const shortcuts = symptomShortcuts.filter((shortcut) => articleSlugs.has(shortcut.slug));
+
+const pluralArticles = (count: number): string => {
+  const mod10 = count % 10;
+  const mod100 = count % 100;
+  if (mod10 === 1 && mod100 !== 11) return `${String(count)} стаття`;
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return `${String(count)} статті`;
+  return `${String(count)} статей`;
+};
+
+const itemList = (entries: readonly ArticleEntry[]) =>
+  entries.map((article, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    url: getArticleUrl(article, site),
+    name: article.data.title,
+  }));
+
+const structuredData = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: `${BLOG_TITLE} | ${CLINIC_NAME}`,
+      inLanguage: "uk-UA",
+      isPartOf: { "@id": "https://med.uz.ua/#website" },
+      publisher: { "@id": "https://med.uz.ua/#clinic" },
+      breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: articles.length,
+        itemListElement: itemList(articles),
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonicalUrl}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Головна", item: new URL("/", site).toString() },
+        { "@type": "ListItem", position: 2, name: BLOG_TITLE, item: canonicalUrl },
+      ],
+    },
+  ],
+}).replace(/</g, "\\u003c");
+
+const chipClass =
+  "focus-ring-primary inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-medium transition-colors duration-200";
+---
+
+<BaseLayout
+  title={`${BLOG_TITLE}: поради офтальмолога | Ужгород`}
+  description="Статті офтальмологічної клініки в Ужгороді: симптоми, коли звертатися до лікаря, як проходить діагностика зору дітей і дорослих, окуляри та контактні лінзи."
+  canonical={canonicalUrl}
+  locale="uk"
+  robots="index, follow, max-image-preview:large"
+  image={clinicImageAssets.doctorInCabinet.src}
+  imageAlt="Лікар-офтальмолог оглядає дитину в Європейській офтальмологічній клініці в Ужгороді"
+  imageWidth={clinicImageAssets.doctorInCabinet.width}
+  imageHeight={clinicImageAssets.doctorInCabinet.height}
+  alternateLocales={["uk"]}
+  localeFallbackPath="/services/"
+>
+  <script slot="head" is:inline type="application/ld+json" set:html={structuredData} />
+
+  <nav class="border-b border-[#f2ebd9] bg-[#FDFBF7]" aria-label="Навігаційний ланцюжок">
+    <Container>
+      <ol class="flex min-h-14 items-center gap-2 text-xs font-medium text-muted-foreground sm:text-sm">
+        <li><a class="focus-ring-primary inline-flex min-h-11 items-center transition-colors hover:text-primary" href="/">Головна</a></li>
+        <li aria-hidden="true" class="text-[#e6dcc4]">/</li>
+        <li><span class="text-foreground" aria-current="page">Статті</span></li>
+      </ol>
+    </Container>
+  </nav>
+
+  <header class="border-b border-[#f2ebd9] bg-[#FDFBF7] py-14 sm:py-20">
+    <Container class="grid gap-12 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-7">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Бібліотека пацієнта</p>
+        <h1 class="mt-4 font-serif text-4xl font-medium leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+          {BLOG_TITLE}
+        </h1>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-foreground/75">
+          Спокійні й чесні відповіді на запитання, з якими приходять на прийом: що означає симптом, коли можна спостерігати, а коли варто записатися на огляд уже сьогодні.
+        </p>
+        <p class="mt-6 text-sm text-muted-foreground">
+          {pluralArticles(articles.length)} · джерела: NHS, Американська академія офтальмології, National Eye Institute
+        </p>
+      </div>
+
+      {
+        shortcuts.length > 0 && (
+          <div class="lg:col-span-5">
+            <p class="text-sm font-semibold text-foreground">Що вас турбує?</p>
+            <ul class="mt-4 flex flex-wrap gap-2" role="list">
+              {shortcuts.map((shortcut) => (
+                <li>
+                  <a
+                    class="focus-ring-primary inline-flex min-h-11 items-center gap-2 rounded-full border border-[#f2ebd9] bg-[#faf6ee] px-4 text-sm font-medium text-primary transition-colors hover:border-accent/60 hover:bg-[#faf5ea]"
+                    href={articlePath(shortcut.slug)}
+                  >
+                    {shortcut.label}
+                    <svg class="size-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+    </Container>
+  </header>
+
+  <div class="sticky top-16 z-20 border-b border-[#f2ebd9] bg-[#FDFBF7]/95 backdrop-blur-sm sm:top-16" data-blog-toolbar>
+    <Container class="flex flex-col gap-3 py-3 lg:flex-row lg:items-center lg:gap-6">
+      <form class="relative w-full lg:max-w-sm" role="search" action={BLOG_BASE_PATH} data-blog-search-form>
+        <label class="sr-only" for="blog-search">Пошук по статтях</label>
+        <svg class="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+        </svg>
+        <input
+          id="blog-search"
+          name="q"
+          type="search"
+          autocomplete="off"
+          enterkeyhint="search"
+          placeholder="Пошук за симптомом або темою"
+          class="focus-ring-primary min-h-12 w-full rounded-full border border-[#f2ebd9] bg-white pl-11 pr-4 text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none"
+          data-blog-search
+        />
+      </form>
+
+      <nav aria-label="Розділи статей" class="-mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0">
+        <ul class="flex gap-2 pb-1 lg:flex-wrap lg:pb-0" role="list">
+          <li>
+            <a
+              class:list={[chipClass, "border-primary bg-primary text-primary-foreground"]}
+              href="#articles"
+              data-blog-filter="all"
+              aria-current="true"
+            >
+              Всі <span class="text-xs opacity-75">{articles.length}</span>
+            </a>
+          </li>
+          {
+            groups.map((group) => (
+              <li>
+                <a
+                  class:list={[chipClass, "border-[#f2ebd9] bg-[#faf6ee] text-primary hover:border-accent/60"]}
+                  href={`#${group.id}`}
+                  data-blog-filter={group.id}
+                >
+                  {group.service.label} <span class="text-xs opacity-75">{group.articles.length}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </Container>
+  </div>
+
+  <section class="scroll-mt-32 bg-[#FDFBF7] py-12 sm:py-16" id="articles" aria-label="Перелік статей">
+    <Container>
+      <p class="sr-only" role="status" aria-live="polite" data-blog-status></p>
+      <p class="mb-8 hidden text-sm text-muted-foreground" data-blog-visible-count></p>
+
+      <div class="space-y-16 sm:space-y-20">
+        {
+          groups.map((group) => (
+            <section id={group.id} class="scroll-mt-44" aria-labelledby={`${group.id}-title`} data-blog-group={group.id}>
+              <div class="flex flex-wrap items-end justify-between gap-4 border-b border-[#f2ebd9] pb-5">
+                <div class="max-w-2xl">
+                  <h2 id={`${group.id}-title`} class="font-serif text-3xl font-medium tracking-tight text-foreground sm:text-4xl">
+                    {group.service.title}
+                  </h2>
+                  <p class="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">{categoryIntro[group.id]}</p>
+                </div>
+                <a
+                  class="focus-ring-primary inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary underline decoration-accent/50 underline-offset-4 hover:decoration-primary"
+                  href={group.service.serviceUrl}
+                >
+                  Про послугу
+                </a>
+              </div>
+              <ul class="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3" role="list">
+                {group.articles.map((article, index) => (
+                  <li class="min-w-0" data-blog-item>
+                    <ArticleCard article={article} headingLevel={3} eager={group.id === groups[0]?.id && index < 3} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+
+      <div class="hidden rounded-2xl border border-[#f2ebd9] bg-[#faf6ee] p-8 text-center sm:p-12" data-blog-empty>
+        <h2 class="font-serif text-2xl font-medium text-foreground">Нічого не знайдено</h2>
+        <p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
+          Спробуйте інше слово — наприклад, назву симптому. Або опишіть свою ситуацію лікарю: запис займає хвилину.
+        </p>
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <button
+            class="focus-ring-primary inline-flex min-h-12 items-center rounded-xl border border-[#f2ebd9] bg-[#FDFBF7] px-5 text-sm font-semibold text-primary hover:border-accent/60"
+            type="button"
+            data-blog-reset
+          >
+            <span class="text-sm font-semibold">Показати всі статті</span>
+          </button>
+          <a class="focus-ring-primary inline-flex min-h-12 items-center rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="#appointment-form">
+            Записатися на консультацію
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section id="appointment" class="scroll-mt-20 border-t border-[#f2ebd9] bg-[#faf6ee] py-20 sm:py-24" aria-labelledby="blog-booking-title">
+    <Container class="grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
+      <div class="min-w-0 lg:col-span-5 lg:pt-8">
+        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">Консультація офтальмолога</p>
+        <h2 id="blog-booking-title" class="mt-4 font-serif text-3xl font-medium leading-tight tracking-tight text-foreground sm:text-4xl">
+          Не знайшли відповіді? Запитайте лікаря на прийомі
+        </h2>
+        <p class="mt-5 text-base leading-relaxed text-muted-foreground">
+          Стаття не замінює огляду. Залиште контакти — координатор передзвонить і підбере зручний час у клініці на вул. Юрія Гойди, 10А.
+        </p>
+        <a
+          class="focus-ring-primary mt-8 inline-flex items-center gap-2 font-serif text-xl font-semibold text-primary transition-colors hover:text-accent sm:text-2xl"
+          href={clinicContact.phoneHref}
+          data-tracking-location="blog_index_booking"
+        >
+          {clinicContact.phoneDisplay}
+        </a>
+      </div>
+      <div class="min-w-0 lg:col-span-7 xl:pl-8">
+        <AppointmentForm locale="uk" serviceType="general" contentId="blog-index" />
+      </div>
+    </Container>
+  </section>
+</BaseLayout>
+
+<script>
+  const searchInput = document.querySelector<HTMLInputElement>("[data-blog-search]");
+  const searchForm = document.querySelector<HTMLFormElement>("[data-blog-search-form]");
+  const filterLinks = [...document.querySelectorAll<HTMLAnchorElement>("[data-blog-filter]")];
+  const groups = [...document.querySelectorAll<HTMLElement>("[data-blog-group]")];
+  const items = [...document.querySelectorAll<HTMLElement>("[data-blog-item]")];
+  const emptyState = document.querySelector<HTMLElement>("[data-blog-empty]");
+  const status = document.querySelector<HTMLElement>("[data-blog-status]");
+  const visibleCount = document.querySelector<HTMLElement>("[data-blog-visible-count]");
+  const resetButton = document.querySelector<HTMLButtonElement>("[data-blog-reset]");
+  const validFilters = new Set(filterLinks.map((link) => link.dataset.blogFilter ?? ""));
+
+  const ACTIVE = ["border-primary", "bg-primary", "text-primary-foreground"];
+  const INACTIVE = ["border-[#f2ebd9]", "bg-[#faf6ee]", "text-primary", "hover:border-accent/60"];
+
+  let activeFilter = "all";
+
+  // Apostrophe variants and case differences should not break matching.
+  const normalize = (value: string): string =>
+    value.toLocaleLowerCase("uk-UA").replace(/[’ʼ'`]/g, "").replace(/ё/g, "е").trim();
+
+  const plural = (count: number): string => {
+    const mod10 = count % 10;
+    const mod100 = count % 100;
+    if (mod10 === 1 && mod100 !== 11) return "стаття";
+    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return "статті";
+    return "статей";
+  };
+
+  const syncUrl = (query: string): void => {
+    const url = new URL(window.location.href);
+    if (activeFilter === "all") url.searchParams.delete("category");
+    else url.searchParams.set("category", activeFilter);
+    if (query.length > 0) url.searchParams.set("q", query);
+    else url.searchParams.delete("q");
+    url.hash = "";
+    window.history.replaceState(null, "", url);
+  };
+
+  const apply = (options: { announce: boolean }): void => {
+    const rawQuery = searchInput?.value ?? "";
+    const tokens = normalize(rawQuery).split(/\s+/u).filter(Boolean);
+    let shown = 0;
+
+    for (const item of items) {
+      const card = item.querySelector<HTMLElement>("[data-article-card]");
+      const category = card?.dataset.category ?? "";
+      const haystack = normalize(card?.dataset.search ?? "");
+      const matchesFilter = activeFilter === "all" || category === activeFilter;
+      const matchesQuery = tokens.every((token) => haystack.includes(token));
+      const visible = matchesFilter && matchesQuery;
+      item.hidden = !visible;
+      if (visible) shown += 1;
+    }
+
+    for (const group of groups) {
+      group.hidden = ![...group.querySelectorAll<HTMLElement>("[data-blog-item]")].some(
+        (item) => !item.hidden,
+      );
+    }
+
+    for (const link of filterLinks) {
+      const isActive = link.dataset.blogFilter === activeFilter;
+      link.classList.remove(...(isActive ? INACTIVE : ACTIVE));
+      link.classList.add(...(isActive ? ACTIVE : INACTIVE));
+      if (isActive) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    }
+
+    const filtered = activeFilter !== "all" || tokens.length > 0;
+    if (emptyState !== null) emptyState.hidden = shown > 0;
+    emptyState?.classList.toggle("hidden", shown > 0);
+    if (visibleCount !== null) {
+      visibleCount.textContent = `Знайдено ${String(shown)} ${plural(shown)}`;
+      visibleCount.classList.toggle("hidden", !filtered || shown === 0);
+    }
+    if (options.announce && status !== null) {
+      status.textContent = shown > 0 ? `Знайдено ${String(shown)} ${plural(shown)}` : "Нічого не знайдено";
+    }
+    syncUrl(rawQuery.trim());
+  };
+
+  for (const link of filterLinks) {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      activeFilter = link.dataset.blogFilter ?? "all";
+      apply({ announce: true });
+      document.getElementById("articles")?.scrollIntoView({ block: "start" });
+    });
+  }
+
+  let debounce = 0;
+  searchInput?.addEventListener("input", () => {
+    window.clearTimeout(debounce);
+    debounce = window.setTimeout(() => apply({ announce: true }), 160);
+  });
+
+  searchForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    apply({ announce: true });
+    searchInput?.blur();
+  });
+
+  resetButton?.addEventListener("click", () => {
+    activeFilter = "all";
+    if (searchInput !== null) searchInput.value = "";
+    apply({ announce: true });
+    searchInput?.focus();
+  });
+
+  // Deep links from service pages: /blog/?category=pediatric or ?q=...
+  const params = new URLSearchParams(window.location.search);
+  const initialFilter = params.get("category");
+  if (initialFilter !== null && validFilters.has(initialFilter)) activeFilter = initialFilter;
+  const initialQuery = params.get("q");
+  if (initialQuery !== null && searchInput !== null) searchInput.value = initialQuery;
+  if (activeFilter !== "all" || (initialQuery ?? "").length > 0) apply({ announce: false });
+</script>

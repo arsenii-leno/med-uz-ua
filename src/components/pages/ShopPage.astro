@@ -1,4 +1,5 @@
 ---
+import ServiceArticleHub from "../blog/ServiceArticleHub.astro";
 import ProductCard from "../commerce/ProductCard.astro";
 import Container from "../ui/Container.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -219,6 +220,8 @@ function getFilterCount(filter: CatalogFilter): number {
       </aside>
     </Container>
   </section>
+  <!-- Hub → spoke: optics articles (uk only) -->
+  <ServiceArticleHub locale={locale} serviceId="optics" />
 </BaseLayout>
 
 <script>

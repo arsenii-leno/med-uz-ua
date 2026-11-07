@@ -1,0 +1,205 @@
+---
+/**
+ * Schema.org entity graph for one article page:
+ * MedicalWebPage → (Article, MedicalCondition, FAQPage, BreadcrumbList),
+ * linked to the clinic node (`#clinic`) that BaseLayout already emits and to
+ * the author Person node.
+ *
+ * `reviewedBy` / `lastReviewed` appear only when the frontmatter records an
+ * approved medical review — never inferred from authorship.
+ */
+import { CLINIC_NAME } from "../../lib/clinic";
+import {
+  BLOG_TITLE,
+  getArticleModifiedDate,
+  personNodeId,
+  toIsoDate,
+  type ArticleEntry,
+} from "../../lib/blog";
+
+interface SocialImage {
+  readonly url: string;
+  readonly width: number;
+  readonly height: number;
+}
+
+interface Props {
+  readonly article: ArticleEntry;
+  readonly canonicalUrl: string;
+  readonly image: SocialImage;
+  readonly relatedUrls: readonly string[];
+}
+
+const { article, canonicalUrl, image, relatedUrls } = Astro.props;
+const { data } = article;
+const site = Astro.site ?? new URL("https://med.uz.ua");
+
+const CLINIC_ID = "https://med.uz.ua/#clinic";
+const WEBSITE_ID = "https://med.uz.ua/#website";
+const pageId = `${canonicalUrl}#webpage`;
+const articleId = `${canonicalUrl}#article`;
+const conditionId = `${canonicalUrl}#condition`;
+const faqId = `${canonicalUrl}#faq`;
+const breadcrumbId = `${canonicalUrl}#breadcrumb`;
+const imageId = `${canonicalUrl}#primaryimage`;
+const authorId = personNodeId(data.author);
+
+const published = toIsoDate(data.published_at);
+const modified = toIsoDate(getArticleModifiedDate(article));
+const blogUrl = new URL("/blog/", site).toString();
+const serviceUrl = new URL(data.service_url, site).toString();
+const keywords = [data.primary_query, ...data.secondary_queries].join(", ");
+
+const authorNode = {
+  "@type": "Person",
+  "@id": authorId,
+  name: data.author.name,
+  jobTitle: data.author.role,
+  url: data.author.url,
+  worksFor: { "@id": CLINIC_ID },
+  knowsAbout: ["Офтальмологія", "Дитяча офтальмологія", "Діагностика зору"],
+};
+
+const review = data.medical_review;
+const reviewerNode =
+  review.status === "approved"
+    ? {
+        "@type": "Person",
+        "@id": personNodeId(review.reviewer),
+        name: review.reviewer.name,
+        jobTitle: review.reviewer.role,
+        url: review.reviewer.url,
+        worksFor: { "@id": CLINIC_ID },
+      }
+    : undefined;
+
+const imageNode = {
+  "@type": "ImageObject",
+  "@id": imageId,
+  url: image.url,
+  contentUrl: image.url,
+  width: image.width,
+  height: image.height,
+  caption: data.image.alt,
+  inLanguage: "uk-UA",
+  creditText: CLINIC_NAME,
+  copyrightNotice: CLINIC_NAME,
+};
+
+const graph: Record<string, unknown>[] = [
+  {
+    "@type": "WebSite",
+    "@id": WEBSITE_ID,
+    url: new URL("/", site).toString(),
+    name: CLINIC_NAME,
+    inLanguage: "uk-UA",
+    publisher: { "@id": CLINIC_ID },
+  },
+  {
+    "@type": "MedicalWebPage",
+    "@id": pageId,
+    url: canonicalUrl,
+    name: data.seo_title,
+    headline: data.h1,
+    description: data.meta_description,
+    abstract: data.summary,
+    inLanguage: "uk-UA",
+    isPartOf: { "@id": WEBSITE_ID },
+    primaryImageOfPage: { "@id": imageId },
+    image: { "@id": imageId },
+    breadcrumb: { "@id": breadcrumbId },
+    mainEntity: { "@id": articleId },
+    datePublished: published,
+    dateModified: modified,
+    author: { "@id": authorId },
+    publisher: { "@id": CLINIC_ID },
+    medicalAudience: { "@type": "MedicalAudience", audienceType: "Patient" },
+    keywords,
+    significantLink: [serviceUrl],
+    ...(relatedUrls.length > 0 ? { relatedLink: relatedUrls } : {}),
+    ...(data.condition === undefined ? {} : { about: { "@id": conditionId } }),
+    ...(reviewerNode === undefined || review.status !== "approved"
+      ? {}
+      : {
+          reviewedBy: { "@id": reviewerNode["@id"] },
+          lastReviewed: toIsoDate(review.reviewed_at),
+        }),
+  },
+  {
+    "@type": "Article",
+    "@id": articleId,
+    headline: data.h1,
+    description: data.meta_description,
+    image: { "@id": imageId },
+    inLanguage: "uk-UA",
+    datePublished: published,
+    dateModified: modified,
+    author: { "@id": authorId },
+    publisher: { "@id": CLINIC_ID },
+    isPartOf: { "@id": pageId },
+    mainEntityOfPage: { "@id": pageId },
+    articleSection: data.service_label,
+    keywords,
+    citation: data.sources.map((source) => ({
+      "@type": "CreativeWork",
+      name: source.title,
+      url: source.url,
+    })),
+    ...(data.condition === undefined ? {} : { about: { "@id": conditionId } }),
+  },
+  imageNode,
+  authorNode,
+  ...(reviewerNode !== undefined && reviewerNode["@id"] !== authorId
+    ? [reviewerNode]
+    : []),
+  ...(data.condition === undefined
+    ? []
+    : [
+        {
+          "@type": "MedicalCondition",
+          "@id": conditionId,
+          name: data.condition.name,
+          ...(data.condition.alternate_names.length > 0
+            ? { alternateName: data.condition.alternate_names }
+            : {}),
+          signOrSymptom: data.symptoms.map((symptom) => ({
+            "@type": "MedicalSignOrSymptom",
+            name: symptom,
+          })),
+        },
+      ]),
+  {
+    "@type": "FAQPage",
+    "@id": faqId,
+    isPartOf: { "@id": pageId },
+    inLanguage: "uk-UA",
+    mainEntity: data.faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
+  {
+    "@type": "BreadcrumbList",
+    "@id": breadcrumbId,
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Головна",
+        item: new URL("/", site).toString(),
+      },
+      { "@type": "ListItem", position: 2, name: BLOG_TITLE, item: blogUrl },
+      { "@type": "ListItem", position: 3, name: data.title, item: canonicalUrl },
+    ],
+  },
+];
+
+// Escape "<" so article text can never close the script element.
+const json = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": graph,
+}).replace(/</g, "\\u003c");
+---
+
+<script is:inline type="application/ld+json" set:html={json} />

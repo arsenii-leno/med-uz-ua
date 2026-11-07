@@ -64,10 +64,16 @@ const localizedProgramsNavigation = {
   href: localizePath(programsNavigation.href, locale),
   label: t(locale, "nav.programs"),
 };
+// Patient-education articles exist in Ukrainian only.
+const localizedArticlesNavigation: readonly NavigationItem[] =
+  locale === "uk"
+    ? [{ href: "/blog/", label: t(locale, "nav.articles"), match: "prefix" }]
+    : [];
 const footerNavigation = [
   localizedPrimaryNavigation[0],
   localizedProgramsNavigation,
   ...localizedPrimaryNavigation.slice(1),
+  ...localizedArticlesNavigation,
 ].filter((item) => item !== undefined);
 function isFooterItemActive(item: NavigationItem): boolean {
   return isNavigationItemActive(pathname, item);

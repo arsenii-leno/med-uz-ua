@@ -14,6 +14,7 @@ export const en = {
   "nav.services": "Services",
   "nav.programs": "Programs",
   "nav.shop": "Shop",
+  "nav.articles": "Articles",
   "nav.about": "About",
   "nav.contacts": "Contacts",
 

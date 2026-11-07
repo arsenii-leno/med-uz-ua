@@ -15,6 +15,7 @@
     "seed:products": "node scripts/seed-products.ts",
     "validate:data": "pnpm seed:products",
     "typecheck": "astro check",
+    "check:sources": "node scripts/check-article-sources.mjs",
     "check": "pnpm typecheck && pnpm build"
   },
   "dependencies": {

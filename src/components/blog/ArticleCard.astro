@@ -1,0 +1,129 @@
+---
+import { Image } from "astro:assets";
+import {
+  articlePath,
+  formatArticleDate,
+  getReadingTimeMinutes,
+  getServiceDefinition,
+  pluralizeMinutes,
+  toIsoDate,
+  type ArticleEntry,
+} from "../../lib/blog";
+import { getArticleImageFocalPoint } from "../../lib/blog/images";
+
+interface Props {
+  readonly article: ArticleEntry;
+  readonly variant?: "default" | "featured" | "compact";
+  readonly headingLevel?: 2 | 3;
+  /** Eager-load only cards that are likely above the fold. */
+  readonly eager?: boolean;
+}
+
+const {
+  article,
+  variant = "default",
+  headingLevel = 3,
+  eager = false,
+} = Astro.props;
+const { data } = article;
+const href = articlePath(article.id);
+const service = getServiceDefinition(data.category);
+const readingTime = pluralizeMinutes(getReadingTimeMinutes(article));
+const Heading = headingLevel === 2 ? "h2" : "h3";
+const isFeatured = variant === "featured";
+const isCompact = variant === "compact";
+const focalPoint = getArticleImageFocalPoint(data.image.src);
+
+// Lower-cased haystack for the client-side search on the blog index.
+const searchText = [
+  data.title,
+  data.summary,
+  data.primary_query,
+  ...data.secondary_queries,
+  ...data.symptoms,
+  data.condition?.name ?? "",
+  ...(data.condition?.alternate_names ?? []),
+]
+  .join(" ")
+  .toLocaleLowerCase("uk-UA");
+---
+
+<article
+  class:list={[
+    "group relative flex h-full overflow-hidden rounded-2xl border border-[#f2ebd9] bg-[#FDFBF7] shadow-[0_8px_30px_rgb(243,235,217,0.35)] transition-[border-color,box-shadow,transform] duration-300 focus-within:border-accent/60 hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-[0_14px_40px_rgb(6_44_48_/_0.08)] motion-reduce:transform-none",
+    isFeatured ? "flex-col lg:grid lg:grid-cols-12" : "flex-col",
+  ]}
+  data-article-card
+  data-category={data.category}
+  data-search={searchText}
+>
+  {
+    !isCompact && (
+      <div
+        class:list={[
+          "relative overflow-hidden bg-[#faf6ee]",
+          isFeatured ? "aspect-[16/10] lg:col-span-7 lg:aspect-auto lg:min-h-[26rem]" : "aspect-[16/10]",
+        ]}
+      >
+        <Image
+          src={data.image.src}
+          alt={data.image.alt}
+          widths={isFeatured ? [640, 960, 1280] : [400, 640, 800]}
+          sizes={
+            isFeatured
+              ? "(min-width: 1024px) 58vw, 100vw"
+              : "(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw"
+          }
+          class="absolute inset-0 size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transform-none"
+          style={`object-position: ${focalPoint}`}
+          loading={eager ? "eager" : "lazy"}
+          decoding="async"
+        />
+      </div>
+    )
+  }
+
+  <div
+    class:list={[
+      "flex min-w-0 flex-1 flex-col",
+      isFeatured ? "p-6 sm:p-8 lg:col-span-5 lg:justify-center lg:p-10" : "p-5 sm:p-6",
+    ]}
+  >
+    <p class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold uppercase tracking-[0.16em] text-accent">
+      <span>{service.label}</span>
+      <span class="size-1 rounded-full bg-[#e6dcc4]" aria-hidden="true"></span>
+      <span class="tracking-[0.08em] text-muted-foreground normal-case">{readingTime} читання</span>
+    </p>
+
+    <Heading
+      class:list={[
+        "mt-3 font-serif font-medium leading-snug tracking-tight text-foreground transition-colors group-hover:text-primary",
+        isFeatured ? "text-2xl sm:text-3xl lg:text-4xl" : "text-xl",
+      ]}
+    >
+      <a
+        class="focus-ring-primary after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+        href={href}
+      >
+        {data.title}
+      </a>
+    </Heading>
+
+    {
+      !isCompact && (
+        <p
+          class:list={[
+            "mt-3 text-sm leading-relaxed text-muted-foreground",
+            isFeatured ? "sm:text-base sm:leading-7" : "line-clamp-3",
+          ]}
+        >
+          {data.summary}
+        </p>
+      )
+    }
+
+    <p class="mt-auto pt-5 text-xs text-muted-foreground">
+      <time datetime={toIsoDate(data.published_at)}>{formatArticleDate(data.published_at)}</time>
+    </p>
+  </div>
+</article>

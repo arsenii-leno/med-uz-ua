@@ -23,3 +23,5 @@ ehthumbs.db
 # Texts
 *.md
 structure.txt
+# Patient-education articles are versioned source content (Astro collection)
+!src/content/articles/**/*.md

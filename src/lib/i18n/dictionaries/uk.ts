@@ -12,6 +12,7 @@ export const uk = {
   "nav.services": "Послуги",
   "nav.programs": "Програми",
   "nav.shop": "Магазин",
+  "nav.articles": "Статті",
   "nav.about": "Про клініку",
   "nav.contacts": "Контакти",
 

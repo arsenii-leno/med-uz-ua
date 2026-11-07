@@ -1,5 +1,6 @@
 ---
 import AppointmentForm from "../clinic/AppointmentForm.astro";
+import ServiceArticleHub from "../blog/ServiceArticleHub.astro";
 import Container from "../ui/Container.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import DoctorLeadCard from "../clinic/DoctorLeadCard.astro";
@@ -247,6 +248,11 @@ const faqs: readonly FaqItem[] = [
       <DoctorLeadCard locale={locale} approachKey="doctor.programsApproach" />
     </Container>
   </section>
+
+  <!-- Hub → spoke: patient-education articles for this service (uk only) -->
+
+  <ServiceArticleHub locale={locale} serviceId="programs" />
+
 
   <!-- FAQ Section with Schema.org JSON-LD -->
   <section class="border-b border-[#f2ebd9] bg-[#faf6ee] py-16 sm:py-20 lg:py-28" aria-label={t(locale, "programs.faqTitle")}>

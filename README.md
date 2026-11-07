@@ -78,6 +78,13 @@
 * **Zero-Vulnerability Footprint:** Static edge delivery inherently eliminates SQL injection, PHP exploit vectors, and WordPress plugin vulnerabilities.
 * **Strict Medical Data Compliance:** Clean consent handling conforming to GDPR and Ukrainian personal data regulations.
 
+### 5. 📚 Patient-Education Content Engine (`/blog`)
+* **Typed medical articles:** Markdown in `src/content/articles/<category>/` validated by a strict Zod schema (`src/schemas/article.ts`): service ↔ URL consistency, allow-listed primary sources (NHS, AAO, NEI, AAPOS, CDC), audited cover images with localized alt text, and a cross-article link graph checked at build time.
+* **Prices never live in content:** articles reference price-list IDs; amounts are resolved at render time from `src/data/medical-prices.ts`.
+* **Conversion bridge:** symptom → diagnostics (with official prices) → service card → in-page appointment form; `serviceType` and the article slug flow into GTM (`article_cta_click`, `appointment_form_success.content_id`).
+* **Schema.org graph:** `MedicalWebPage`, `Article`, `MedicalCondition`, `FAQPage`, `BreadcrumbList`, `ImageObject`, author `Person` linked to `#clinic`.
+* **Medical review gate:** articles stay `noindex` and out of `/sitemap-blog.xml` until `medical_review.status: approved`, which also adds `reviewedBy`/`lastReviewed`. Authoring guide: `src/content/articles/_AUTHORING.md`. Source link check: `pnpm check:sources`.
+
 ---
 
 ## 🧰 Complete Technology Stack

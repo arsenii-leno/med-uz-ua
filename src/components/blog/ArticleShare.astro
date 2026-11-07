@@ -1,0 +1,103 @@
+---
+/**
+ * Share row tuned for the clinic's audience (Viber and Telegram first).
+ * Static share URLs need no third-party SDKs; "copy" and the native share
+ * sheet are progressive enhancements.
+ */
+interface Props {
+  readonly url: string;
+  readonly title: string;
+}
+
+const { url, title } = Astro.props;
+const encodedUrl = encodeURIComponent(url);
+const encodedText = encodeURIComponent(`${title} — ${url}`);
+
+const links = [
+  {
+    label: "Viber",
+    href: `viber://forward?text=${encodedText}`,
+    external: false,
+  },
+  {
+    label: "Telegram",
+    href: `https://t.me/share/url?url=${encodedUrl}&text=${encodeURIComponent(title)}`,
+    external: true,
+  },
+  {
+    label: "Facebook",
+    href: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,
+    external: true,
+  },
+] as const;
+
+const buttonClass =
+  "focus-ring-primary inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#f2ebd9] bg-[#FDFBF7] px-4 text-sm font-medium text-primary transition-colors duration-200 hover:border-accent/50 hover:bg-[#faf5ea]";
+---
+
+<div class="flex flex-wrap items-center gap-2" data-article-share data-share-url={url} data-share-title={title}>
+  <span class="mr-1 text-sm text-muted-foreground">Поділитися:</span>
+  <button class:list={[buttonClass, "hidden"]} type="button" data-share-native>
+    <span class="text-sm font-medium">Надіслати…</span>
+  </button>
+  {
+    links.map((link) => (
+      <a
+        class={buttonClass}
+        href={link.href}
+        {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      >
+        {link.label}
+      </a>
+    ))
+  }
+  <button class={buttonClass} type="button" data-share-copy>
+    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+    </svg>
+    <span class="text-sm font-medium" data-share-copy-label>Копіювати посилання</span>
+  </button>
+  <span class="sr-only" role="status" aria-live="polite" data-share-status></span>
+</div>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>("[data-article-share]")) {
+    if (root.dataset.shareBound === "true") continue;
+    root.dataset.shareBound = "true";
+
+    const url = root.dataset.shareUrl ?? window.location.href;
+    const title = root.dataset.shareTitle ?? document.title;
+    const status = root.querySelector<HTMLElement>("[data-share-status]");
+    const nativeButton = root.querySelector<HTMLButtonElement>("[data-share-native]");
+    const copyButton = root.querySelector<HTMLButtonElement>("[data-share-copy]");
+    const copyLabel = root.querySelector<HTMLElement>("[data-share-copy-label]");
+
+    if (nativeButton !== null && typeof navigator.share === "function") {
+      nativeButton.classList.remove("hidden");
+      nativeButton.addEventListener("click", () => {
+        navigator.share({ title, url }).catch(() => {
+          // The user closed the share sheet; nothing to report.
+        });
+      });
+    }
+
+    copyButton?.addEventListener("click", async () => {
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(url);
+        copied = true;
+      } catch {
+        copied = false;
+      }
+
+      const message = copied ? "Посилання скопійовано" : "Не вдалося скопіювати";
+      if (status !== null) status.textContent = message;
+      if (copyLabel !== null) {
+        copyLabel.textContent = message;
+        window.setTimeout(() => {
+          copyLabel.textContent = "Копіювати посилання";
+        }, 2400);
+      }
+    });
+  }
+</script>

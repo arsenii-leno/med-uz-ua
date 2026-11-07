@@ -14,6 +14,7 @@ export const hu = {
   "nav.services": "Szolgáltatások",
   "nav.programs": "Programok",
   "nav.shop": "Üzlet",
+  "nav.articles": "Cikkek",
   "nav.about": "A klinikáról",
   "nav.contacts": "Kapcsolat",
 
