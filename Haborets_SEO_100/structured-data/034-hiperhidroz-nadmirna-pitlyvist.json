@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Надмірна пітливість: коли це гіпергідроз і як його лікують",
+  "description": "Пітливість долонь, стоп або пахв може потребувати лікування. Пояснюємо первинний і вторинний гіпергідроз, обстеження та вибір методу допомоги.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Надмірна пітливість",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/excessive-sweating-hyperhidrosis/",
+    "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs"
+  ]
+}

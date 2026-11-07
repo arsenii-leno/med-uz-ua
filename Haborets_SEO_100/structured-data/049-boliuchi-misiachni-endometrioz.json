@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Болючі місячні: коли варто перевірити ендометріоз",
+  "description": "Менструальний біль, який заважає жити, потребує оцінки. Пояснюємо можливі ознаки ендометріозу, роль УЗД та індивідуальний вибір лікування.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Болючі місячні",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/endometriosis/",
+    "https://www.nhs.uk/conditions/heavy-periods/"
+  ]
+}

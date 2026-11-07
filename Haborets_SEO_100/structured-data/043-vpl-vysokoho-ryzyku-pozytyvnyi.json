@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ВПЛ високого ризику виявлено: що робити далі",
+  "description": "Позитивний тест на ВПЛ не означає рак. Пояснюємо роль цитології, кольпоскопії, повторного тестування та чому не потрібне лікування «вірусу в аналізі».",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "ВПЛ високого ризику виявлено",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.cdc.gov/std/treatment-guidelines/hpv.htm",
+    "https://www.nhs.uk/conditions/cervical-screening/"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Видалення кондилом: що змінює процедура і чого вона не гарантує",
+  "description": "Гострокінцеві кондиломи потребують правильного діагнозу. Дізнайтеся про варіанти лікування, можливі рецидиви та підготовку до консультації.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Видалення кондилом",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
+    "https://www.cdc.gov/std/treatment-guidelines/hpv.htm"
+  ]
+}

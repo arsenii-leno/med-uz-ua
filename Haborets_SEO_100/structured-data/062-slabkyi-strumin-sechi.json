@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Слабкий струмінь сечі: коли причина не лише в простаті",
+  "description": "Сечовипускання стало повільним або переривчастим? Пояснюємо можливі причини, оцінку залишкової сечі та коли потрібно звертатися негайно.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Слабкий струмінь сечі",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
+  ]
+}

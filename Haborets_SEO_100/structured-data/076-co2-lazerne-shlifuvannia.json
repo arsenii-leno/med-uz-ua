@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "CO2-шліфування обличчя: результат, відновлення та ризики",
+  "description": "Фракційне CO2-шліфування може покращувати текстуру шкіри й окремі рубці. Пояснюємо показання, підготовку, відновлення та реалістичні очікування.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "CO2-шліфування обличчя",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.mayoclinic.org/tests-procedures/laser-resurfacing/about/pac-20385114",
+    "https://www.aad.org/public/cosmetic/scars-stretch-marks/laser-treatment-scar"
+  ]
+}

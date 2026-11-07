@@ -1,0 +1,542 @@
+{
+  "abdo": {
+    "title": "RadiologyInfo: Abdominal ultrasound",
+    "url": "https://www.radiologyinfo.org/en/info/abdominus",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "acne": {
+    "title": "NHS: Acne",
+    "url": "https://www.nhs.uk/conditions/acne/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "acnescar": {
+    "title": "AAD: Acne scars treatment",
+    "url": "https://www.aad.org/public/diseases/acne/derm-treat/scars/treatment",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "acnetx": {
+    "title": "NHS: Acne treatment",
+    "url": "https://www.nhs.uk/conditions/acne/treatment/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "actinic": {
+    "title": "DermNet: Actinic keratosis",
+    "url": "https://dermnetnz.org/topics/actinic-keratosis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "angioma": {
+    "title": "DermNet: Cherry angioma",
+    "url": "https://dermnetnz.org/topics/cherry-angioma",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "atopic": {
+    "title": "NHS: Atopic eczema",
+    "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "balanitis": {
+    "title": "NHS: Balanitis",
+    "url": "https://www.nhs.uk/conditions/balanitis/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "bcc": {
+    "title": "DermNet: Basal cell carcinoma",
+    "url": "https://dermnetnz.org/topics/basal-cell-carcinoma",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "biopsy": {
+    "title": "DermNet: Skin biopsy",
+    "url": "https://dermnetnz.org/topics/skin-biopsy",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "botox": {
+    "title": "AAD: Botulinum toxin FAQs",
+    "url": "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "bph": {
+    "title": "NIDDK: Benign prostatic hyperplasia",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "breast": {
+    "title": "RadiologyInfo: Breast ultrasound",
+    "url": "https://www.radiologyinfo.org/en/info/breastus",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "bv": {
+    "title": "CDC: Bacterial vaginosis",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "candida": {
+    "title": "CDC: Vulvovaginal candidiasis",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "cervixsym": {
+    "title": "NHS: Symptoms of cervical cancer",
+    "url": "https://www.nhs.uk/conditions/cervical-cancer/symptoms/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "colpo": {
+    "title": "NHS: Colposcopy",
+    "url": "https://www.nhs.uk/tests-and-treatments/colposcopy/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "corn": {
+    "title": "NHS: Corns and calluses",
+    "url": "https://www.nhs.uk/conditions/corns-and-calluses/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "cryotherapy": {
+    "title": "DermNet: Cryotherapy",
+    "url": "https://dermnetnz.org/topics/cryotherapy",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "cyst": {
+    "title": "NHS: Ovarian cyst",
+    "url": "https://www.nhs.uk/conditions/ovarian-cyst/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "cystitis": {
+    "title": "NIDDK: Bladder infection in adults",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "diabetic": {
+    "title": "NIDDK: Diabetes and foot problems",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "dryness": {
+    "title": "NHS: Vaginal dryness",
+    "url": "https://www.nhs.uk/conditions/vaginal-dryness/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "dvt": {
+    "title": "NHS: Deep vein thrombosis",
+    "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "echo": {
+    "title": "NHS: Echocardiogram",
+    "url": "https://www.nhs.uk/tests-and-treatments/echocardiogram/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "ed": {
+    "title": "NIDDK: Erectile dysfunction",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "endo": {
+    "title": "NHS: Endometriosis",
+    "url": "https://www.nhs.uk/conditions/endometriosis/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "fillers": {
+    "title": "FDA: Dermal fillers",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "fungalnail": {
+    "title": "NHS: Fungal nail infection",
+    "url": "https://www.nhs.uk/conditions/fungal-nail-infection/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "granuloma": {
+    "title": "DermNet: Pyogenic granuloma",
+    "url": "https://dermnetnz.org/topics/pyogenic-granuloma",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "hair": {
+    "title": "NHS: Hair loss",
+    "url": "https://www.nhs.uk/conditions/hair-loss/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "handecz": {
+    "title": "DermNet: Hand dermatitis",
+    "url": "https://dermnetnz.org/topics/hand-dermatitis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "heavy": {
+    "title": "NHS: Heavy periods",
+    "url": "https://www.nhs.uk/conditions/heavy-periods/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "heel": {
+    "title": "DermNet: Cracked heels",
+    "url": "https://dermnetnz.org/topics/cracked-heel",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "hematuria": {
+    "title": "NIDDK: Hematuria",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/hematuria-blood-urine",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "hips": {
+    "title": "NHS: Developmental dysplasia of the hip",
+    "url": "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "hpv": {
+    "title": "CDC: Human papillomavirus infection",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/hpv.htm",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "hyperplasia": {
+    "title": "RCOG: Endometrial hyperplasia",
+    "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/endometrial-hyperplasia/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "incontinence": {
+    "title": "NICE: нетримання сечі й пролапс у жінок",
+    "url": "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "ingrown": {
+    "title": "NHS: Ingrown toenail",
+    "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "irregular": {
+    "title": "NHS: Irregular periods",
+    "url": "https://www.nhs.uk/conditions/irregular-periods/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "itch": {
+    "title": "NHS: Itchy skin",
+    "url": "https://www.nhs.uk/conditions/itchy-skin/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "keratosis": {
+    "title": "DermNet: Seborrhoeic keratosis",
+    "url": "https://dermnetnz.org/topics/seborrhoeic-keratosis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "laser": {
+    "title": "AAD: лазерна корекція рубців",
+    "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/laser-treatment-scar",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "lasermayo": {
+    "title": "Mayo Clinic: Laser resurfacing",
+    "url": "https://www.mayoclinic.org/tests-procedures/laser-resurfacing/about/pac-20385114",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "melanoma": {
+    "title": "AAD: ознаки раку шкіри",
+    "url": "https://www.aad.org/public/diseases/skin-cancer/how-to-spot-skin-cancer",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "milia": {
+    "title": "DermNet: Milium",
+    "url": "https://dermnetnz.org/topics/milium",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "moles": {
+    "title": "AAD: Moles",
+    "url": "https://www.aad.org/public/diseases/a-z/moles-overview",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "molluscum": {
+    "title": "CDC: Molluscum contagiosum",
+    "url": "https://www.cdc.gov/molluscum-contagiosum/about/index.html",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "nbuvb": {
+    "title": "British Association of Dermatologists: NB-UVB phototherapy",
+    "url": "https://www.bad.org.uk/pils/phototherapy-nb-uvb",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "nbuvb2": {
+    "title": "Newcastle Hospitals NHS: Narrowband UVB treatment",
+    "url": "https://www.newcastle-hospitals.nhs.uk/services/dermatology/patient-dermatology-information-leaflets/narrowband-ultraviolet-b-uvb-treatment/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "nocturia": {
+    "title": "Guy’s and St Thomas’ NHS: Nocturia",
+    "url": "https://www.guysandstthomas.nhs.uk/health-information/nocturia-getting-night-pee",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "onycholysis": {
+    "title": "DermNet: Onycholysis",
+    "url": "https://dermnetnz.org/topics/onycholysis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "pcos": {
+    "title": "Monash University: міжнародна настанова PCOS",
+    "url": "https://www.monash.edu/medicine/mchri/pcos/guideline",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "pearly": {
+    "title": "DermNet: Pearly penile papules",
+    "url": "https://dermnetnz.org/topics/pearly-penile-papules",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "peel": {
+    "title": "AAD: Chemical peels FAQs",
+    "url": "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "pelvic": {
+    "title": "RadiologyInfo: Pelvic ultrasound",
+    "url": "https://www.radiologyinfo.org/en/info/pelvus",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "pep": {
+    "title": "CDC: профілактика ВІЛ після контакту",
+    "url": "https://www.cdc.gov/hiv/prevention/pep.html",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "phimosis": {
+    "title": "NHS: Tight foreskin",
+    "url": "https://www.nhs.uk/conditions/phimosis/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "pid": {
+    "title": "CDC: Pelvic inflammatory disease",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "prostatitis": {
+    "title": "NIDDK: Prostatitis",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/prostatitis-inflammation-prostate",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "psa": {
+    "title": "National Cancer Institute: PSA test",
+    "url": "https://www.cancer.gov/types/prostate/psa-fact-sheet",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "psoriasis": {
+    "title": "NHS: Psoriasis",
+    "url": "https://www.nhs.uk/conditions/psoriasis/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "psoriasistx": {
+    "title": "NHS: Psoriasis treatment",
+    "url": "https://www.nhs.uk/conditions/psoriasis/treatment/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "pyelo": {
+    "title": "NIDDK: Kidney infection",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "removal": {
+    "title": "AAD: видалення родимок і шкірних виростів",
+    "url": "https://www.aad.org/public/diseases/a-z/mole-skin-tag-removal",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "retention": {
+    "title": "NIDDK: Urinary retention",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "ringworm": {
+    "title": "NHS: Ringworm",
+    "url": "https://www.nhs.uk/conditions/ringworm/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "rosacea": {
+    "title": "NHS: Rosacea",
+    "url": "https://www.nhs.uk/conditions/rosacea/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "rosacealaser": {
+    "title": "AAD: лазерні й світлові методи при розацеа",
+    "url": "https://www.aad.org/public/diseases/rosacea/treatment/lasers-lights",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "scalp": {
+    "title": "DermNet: Scalp psoriasis",
+    "url": "https://dermnetnz.org/topics/scalp-psoriasis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "screen": {
+    "title": "NHS: Cervical screening",
+    "url": "https://www.nhs.uk/conditions/cervical-screening/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "sebaceous": {
+    "title": "DermNet: Sebaceous hyperplasia",
+    "url": "https://dermnetnz.org/topics/sebaceous-hyperplasia",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "sebderm": {
+    "title": "DermNet: Seborrhoeic dermatitis",
+    "url": "https://dermnetnz.org/topics/seborrhoeic-dermatitis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "sti": {
+    "title": "CDC: STI screening recommendations",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/screening-recommendations.htm",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "stones": {
+    "title": "NIDDK: Kidney stones",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "striae": {
+    "title": "AAD: Stretch marks",
+    "url": "https://www.aad.org/public/cosmetic/scars-stretch-marks/stretch-marks-why-appear",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "sweat": {
+    "title": "NHS: Excessive sweating",
+    "url": "https://www.nhs.uk/conditions/excessive-sweating-hyperhidrosis/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "tags": {
+    "title": "AAD: Skin tags",
+    "url": "https://www.aad.org/public/diseases/a-z/skin-tags",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "thicknail": {
+    "title": "DermNet: Onychogryphosis",
+    "url": "https://dermnetnz.org/topics/onychogryphosis",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "thyroid": {
+    "title": "RadiologyInfo: Thyroid ultrasound",
+    "url": "https://www.radiologyinfo.org/en/info/us-thyroid",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "trus": {
+    "title": "RadiologyInfo: Prostate ultrasound",
+    "url": "https://www.radiologyinfo.org/en/info/us-prostate",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "uro": {
+    "title": "NIDDK: Urologic diseases",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "vitiligo": {
+    "title": "NHS: Vitiligo",
+    "url": "https://www.nhs.uk/conditions/vitiligo/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "vlaser": {
+    "title": "NICE HTG582: transvaginal laser for urogenital atrophy",
+    "url": "https://www.nice.org.uk/guidance/htg582/chapter/1-Recommendations",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "vlaserui": {
+    "title": "NICE HTG581: transvaginal laser for stress incontinence",
+    "url": "https://www.nice.org.uk/guidance/htg581/chapter/1-Recommendations",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "warts": {
+    "title": "NHS: Warts and verrucas",
+    "url": "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "wartsgen": {
+    "title": "CDC: Anogenital warts",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "wound": {
+    "title": "AAD: догляд після біопсії шкіри",
+    "url": "https://www.aad.org/public/diseases/a-z/skin-biopsy-wound-care",
+    "checked": "2026-10-15",
+    "http_status": 200
+  },
+  "xanthelasma": {
+    "title": "DermNet: Xanthoma",
+    "url": "https://dermnetnz.org/topics/xanthoma",
+    "checked": "2026-10-15",
+    "http_status": 200
+  }
+}

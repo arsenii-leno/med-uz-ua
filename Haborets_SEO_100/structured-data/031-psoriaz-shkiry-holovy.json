@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Псоріаз шкіри голови: чим відрізняється від лупи",
+  "description": "Щільні лусочки та свербіж голови можуть бути псоріазом. Пояснюємо відмінності від себорейного дерматиту, лікування й роль локальної фототерапії.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Псоріаз шкіри голови",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/scalp-psoriasis",
+    "https://dermnetnz.org/topics/seborrhoeic-dermatitis"
+  ]
+}

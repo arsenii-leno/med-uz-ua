@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Видалення родимки: як обирають метод і коли потрібна гістологія",
+  "description": "Лазер, радіохвиля чи хірургічне видалення родимки: що визначає вибір, навіщо гістологія та які питання поставити лікарю перед процедурою.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Видалення родимки",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/skin-biopsy",
+    "https://www.aad.org/public/diseases/a-z/mole-skin-tag-removal"
+  ]
+}

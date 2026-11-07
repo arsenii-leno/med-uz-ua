@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Папілома на повіці: чому потрібен особливий підхід",
+  "description": "Утворення біля ока не можна припікати вдома. Пояснюємо діагностику, захист ока, вибір спеціаліста та підготовку до видалення папіломи на повіці.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Папілома на повіці",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/diseases/a-z/skin-tags",
+    "https://dermnetnz.org/topics/skin-biopsy"
+  ]
+}

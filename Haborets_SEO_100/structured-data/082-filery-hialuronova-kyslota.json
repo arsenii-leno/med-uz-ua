@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Філери гіалуронової кислоти: результат і ризики, про які потрібно знати",
+  "description": "Контурна пластика потребує медичної оцінки. Пояснюємо вибір препарату, реалістичний об’єм, судинні ризики та симптоми для негайного звернення.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Філери гіалуронової кислоти",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs"
+  ]
+}

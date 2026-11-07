@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Догляд після видалення новоутворення: що допомагає загоєнню",
+  "description": "Як доглядати за ранкою після видалення родимки, папіломи чи іншого утворення, коли можна мити шкіру та які симптоми потребують огляду лікаря.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Догляд після видалення новоутворення",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/diseases/a-z/skin-biopsy-wound-care",
+    "https://dermnetnz.org/topics/skin-biopsy"
+  ]
+}

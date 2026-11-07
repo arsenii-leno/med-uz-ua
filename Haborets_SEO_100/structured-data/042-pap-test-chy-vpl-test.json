@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ПАП-тест і тест на ВПЛ: у чому різниця",
+  "description": "ПАП-тест оцінює клітини, а ВПЛ-тест шукає вірус високого ризику. Пояснюємо скринінг шийки матки, результати та коли потрібна консультація.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "ПАП-тест і тест на ВПЛ",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/cervical-screening/",
+    "https://www.cdc.gov/std/treatment-guidelines/hpv.htm"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Тріщини на п’ятах: коли домашнього крему недостатньо",
+  "description": "Глибокі тріщини стоп можуть боліти й інфікуватися. Пояснюємо причини, професійну обробку, догляд і особливості допомоги при діабеті.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Подологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Тріщини на п’ятах",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/cracked-heel",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  ]
+}

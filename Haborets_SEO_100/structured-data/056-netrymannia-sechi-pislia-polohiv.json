@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Нетримання сечі після пологів: з чого почати лікування",
+  "description": "Підтікання сечі під час кашлю чи спорту піддається лікуванню. Пояснюємо обстеження, тренування тазового дна та коли потрібен спеціаліст.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Нетримання сечі після пологів",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nice.org.uk/guidance/ng123/chapter/Recommendations",
+    "https://www.nice.org.uk/guidance/htg581/chapter/1-Recommendations"
+  ]
+}

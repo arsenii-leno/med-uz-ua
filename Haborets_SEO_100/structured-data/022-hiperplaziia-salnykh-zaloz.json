@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Гіперплазія сальних залоз: жовтуваті горбики на обличчі",
+  "description": "Жовтуваті горбики на лобі чи щоках можуть бути гіперплазією сальних залоз. Пояснюємо діагностику, відмінності від акне та можливості корекції.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Гіперплазія сальних залоз",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/sebaceous-hyperplasia",
+    "https://dermnetnz.org/topics/basal-cell-carcinoma"
+  ]
+}

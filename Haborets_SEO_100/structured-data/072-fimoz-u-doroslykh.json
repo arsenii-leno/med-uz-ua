@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Фімоз у дорослого: коли потрібне лікування",
+  "description": "Крайня плоть не відводиться або тріскається? Пояснюємо фімоз у дорослих, можливі причини, вибір лікування та небезпечний стан парафімозу.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Фімоз у дорослого",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/phimosis/",
+    "https://www.nhs.uk/conditions/balanitis/"
+  ]
+}

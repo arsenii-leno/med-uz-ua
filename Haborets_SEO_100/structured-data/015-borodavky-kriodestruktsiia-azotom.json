@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Видалення бородавок азотом: як проходить кріотерапія",
+  "description": "Як працює видалення бородавок рідким азотом, чи потрібні повторні сеанси, як доглядати за пухирем і коли звернутися до лікаря після процедури.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Видалення бородавок азотом",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "https://dermnetnz.org/topics/cryotherapy"
+  ]
+}

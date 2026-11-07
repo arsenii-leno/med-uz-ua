@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Піогенна гранульома: вузлик, який швидко росте й легко кровить",
+  "description": "Червоний вузлик після травми або під час вагітності може бути піогенною гранульомою. Пояснюємо діагностику, гістологію та вибір лікування.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Піогенна гранульома",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/pyogenic-granuloma",
+    "https://dermnetnz.org/topics/skin-biopsy"
+  ]
+}

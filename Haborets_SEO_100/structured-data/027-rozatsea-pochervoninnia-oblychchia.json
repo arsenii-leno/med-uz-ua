@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Розацеа: чому обличчя червоніє і що справді потрібно лікувати",
+  "description": "Стійке почервоніння, судини й висип на обличчі можуть бути розацеа. Пояснюємо тригери, догляд, лікування та коли потрібна оцінка очних симптомів.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Розацеа",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/rosacea/",
+    "https://www.nhs.uk/conditions/acne/treatment/"
+  ]
+}

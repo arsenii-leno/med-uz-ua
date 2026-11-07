@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "УЗД молочних залоз: коли потрібне і чому не замінює мамографію",
+  "description": "УЗД грудей допомагає оцінювати певні ущільнення та інші зміни. Пояснюємо показання, підготовку, результати й відмінність від мамографії.",
+  "inLanguage": "uk-UA",
+  "articleSection": "УЗД",
+  "dateCreated": "2026-10-15",
+  "keywords": "УЗД молочних залоз",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.radiologyinfo.org/en/info/breastus"
+  ]
+}

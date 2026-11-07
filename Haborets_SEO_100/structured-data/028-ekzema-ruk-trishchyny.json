@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Екзема рук: що робити, коли шкіра сохне і тріскається",
+  "description": "Свербіж, почервоніння та тріщини на руках можуть бути екземою. Пояснюємо роль подразників, захист шкіри та коли потрібні алергологічні проби.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Екзема рук",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/hand-dermatitis",
+    "https://www.nhs.uk/conditions/atopic-eczema/"
+  ]
+}

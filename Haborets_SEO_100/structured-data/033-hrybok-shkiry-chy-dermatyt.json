@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Грибок шкіри чи дерматит: коли потрібен зішкріб",
+  "description": "Лущення і свербіж можуть мати різні причини. Пояснюємо, коли потрібен аналіз на грибок, чому небезпечні випадкові мазі та як проходить діагностика.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Грибок шкіри чи дерматит",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/ringworm/",
+    "https://dermnetnz.org/topics/hand-dermatitis"
+  ]
+}

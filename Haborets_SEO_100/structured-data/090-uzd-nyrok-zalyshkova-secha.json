@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "УЗД нирок і сечового міхура: навіщо вимірюють залишкову сечу",
+  "description": "УЗД сечовидільної системи допомагає оцінити структури та спорожнення міхура. Пояснюємо підготовку, залишкову сечу й межі діагностики каменів.",
+  "inLanguage": "uk-UA",
+  "articleSection": "УЗД",
+  "dateCreated": "2026-10-15",
+  "keywords": "УЗД нирок і сечового міхура",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones"
+  ]
+}

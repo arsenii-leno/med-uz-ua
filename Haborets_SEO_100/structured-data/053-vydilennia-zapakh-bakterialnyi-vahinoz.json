@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Виділення з неприємним запахом: кандидоз чи бактеріальний вагіноз",
+  "description": "Зміна виділень і запаху потребує правильної діагностики. Пояснюємо відмінності можливих причин, аналізи та чому спринцювання може погіршити стан.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Виділення з неприємним запахом",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+    "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm"
+  ]
+}

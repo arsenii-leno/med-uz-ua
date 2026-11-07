@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ТРУЗД простати: навіщо призначають і як підготуватися",
+  "description": "Трансректальне УЗД допомагає оцінити будову простати. Пояснюємо підготовку, відчуття, межі методу та відмінність від біопсії.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "ТРУЗД простати",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.radiologyinfo.org/en/info/us-prostate",
+    "https://www.cancer.gov/types/prostate/psa-fact-sheet"
+  ]
+}

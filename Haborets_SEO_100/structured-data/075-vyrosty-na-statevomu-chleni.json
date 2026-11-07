@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Вирости на статевому члені: кондиломи чи інша зміна",
+  "description": "Не кожен горбик в інтимній зоні є ВПЛ. Пояснюємо, чому потрібен огляд уролога, коли можлива біопсія та як планують видалення утворень.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Вирости на статевому члені",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
+    "https://dermnetnz.org/topics/pearly-penile-papules"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Фотопроба перед UVB: чому дозу не можна рахувати лише у хвилинах",
+  "description": "Навіщо проводять фотопробу, чим доза UVB відрізняється від часу в кабіні та чому перевести джоулі у хвилини без даних апарата неможливо.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Фототерапія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Фотопроба перед UVB",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.bad.org.uk/pils/phototherapy-nb-uvb",
+    "https://www.newcastle-hospitals.nhs.uk/services/dermatology/patient-dermatology-information-leaflets/narrowband-ultraviolet-b-uvb-treatment/"
+  ]
+}

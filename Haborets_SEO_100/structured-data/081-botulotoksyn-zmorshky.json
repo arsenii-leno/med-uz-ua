@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Ботулотоксин від зморшок: що важливо до першої процедури",
+  "description": "Як ботулотоксин впливає на мімічні зморшки, коли оцінюють результат і які ризики потрібно обговорити з лікарем перед ін’єкціями.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Ботулотоксин від зморшок",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs"
+  ]
+}

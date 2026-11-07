@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Консультація уролога: коли звертатися і що підготувати",
+  "description": "Уролог допомагає жінкам і чоловікам із сечовими симптомами. Пояснюємо показання до прийому, підготовку та ситуації, коли потрібна термінова допомога.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Консультація уролога",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention"
+  ]
+}

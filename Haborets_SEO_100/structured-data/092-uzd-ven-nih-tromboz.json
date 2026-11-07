@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "УЗД вен ніг: коли потрібно виключити тромбоз",
+  "description": "Однобічний набряк і біль у нозі потребують швидкої оцінки. Пояснюємо роль дуплексного УЗД, відмінність від обстеження артерій і термінові симптоми.",
+  "inLanguage": "uk-UA",
+  "articleSection": "УЗД",
+  "dateCreated": "2026-10-15",
+  "keywords": "УЗД вен ніг",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  ]
+}

@@ -1,0 +1,2994 @@
+{
+  "prepared_at": "2026-10-15",
+  "language": "uk-UA",
+  "articles": [
+    {
+      "id": 1,
+      "slug": "dermatoskopiya-koly-potribna",
+      "title": "Дерматоскопія родимок: кому потрібна і що показує огляд",
+      "seo_title": "Дерматоскопія родимок: кому потрібна і що показує огляд",
+      "meta_description": "Дізнайтеся, коли потрібна дерматоскопія, як проходить перевірка родимок і коли необхідна біопсія. Огляд у Haborets Clinic у Києві та запис до лікаря.",
+      "primary_query": "Дерматоскопія родимок",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/dermatoskopiya/",
+      "service_label": "Дерматоскопія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "moles",
+        "melanoma"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/dermatoskopiya-koly-potribna/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 277,
+      "article_word_count": 344,
+      "related_article_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "rodymka-zminylasia-oznaky",
+      "title": "Родимка змінилася: які ознаки потребують огляду",
+      "seo_title": "Родимка змінилася: які ознаки потребують огляду",
+      "meta_description": "Родимка росте, темнішає або кровить? Пояснюємо ознаки ABCDE, межі самоперевірки та порядок звернення до дерматолога в Haborets Clinic у Києві.",
+      "primary_query": "Родимка змінилася",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/dermatoskopiya/",
+      "service_label": "Дерматоскопія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "melanoma",
+        "moles"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/rodymka-zminylasia-oznaky/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 282,
+      "article_word_count": 344,
+      "related_article_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "travmuvav-rodymku-shcho-robyty",
+      "title": "Зачепили родимку: що робити при травмі та кровотечі",
+      "seo_title": "Зачепили родимку: що робити при травмі та кровотечі",
+      "meta_description": "Зачепили родимку бритвою або одягом? Дізнайтеся, як зупинити кровотечу, коли звернутися терміново та навіщо огляд дерматолога після травми.",
+      "primary_query": "Зачепили родимку",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/dermatoskopiya/",
+      "service_label": "Дерматоскопія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "removal",
+        "wound"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/travmuvav-rodymku-shcho-robyty/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 268,
+      "article_word_count": 340,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "vydalennia-rodymky-metod-histolohiia",
+      "title": "Видалення родимки: як обирають метод і коли потрібна гістологія",
+      "seo_title": "Видалення родимки: як обирають метод і коли потрібна гістологія",
+      "meta_description": "Лазер, радіохвиля чи хірургічне видалення родимки: що визначає вибір, навіщо гістологія та які питання поставити лікарю перед процедурою.",
+      "primary_query": "Видалення родимки",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "biopsy",
+        "removal"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/vydalennia-rodymky-metod-histolohiia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 269,
+      "article_word_count": 337,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "rodymka-na-oblychchi-vydalennia",
+      "title": "Родимка на обличчі: як планувати видалення і зменшити ризик рубця",
+      "seo_title": "Родимка на обличчі: як планувати видалення і зменшити ризик рубця",
+      "meta_description": "Видалення родимки на обличчі починається з діагностики. Пояснюємо вибір методу, можливі сліди, догляд і питання до дерматолога перед процедурою.",
+      "primary_query": "Родимка на обличчі",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "moles",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/rodymka-na-oblychchi-vydalennia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 267,
+      "article_word_count": 335,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "histolohiia-shkiry-pislia-vydalennia",
+      "title": "Гістологія після видалення утворення: що показує аналіз",
+      "seo_title": "Гістологія після видалення утворення: що показує аналіз",
+      "meta_description": "Навіщо потрібна гістологія родимки чи іншого утворення, чим вона відрізняється від дерматоскопії та що робити після отримання висновку.",
+      "primary_query": "Гістологія після видалення утворення",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/histolohiia-shkiry-pislia-vydalennia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 268,
+      "article_word_count": 334,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "papilomy-chy-shkirni-miaki-vyrosty",
+      "title": "Папіломи на тілі: чому не кожен виріст означає ВПЛ",
+      "seo_title": "Папіломи на тілі: чому не кожен виріст означає ВПЛ",
+      "meta_description": "М’які вирости на шкірі часто називають папіломами. Розбираємо відмінності від бородавок, показання до видалення та безпечний маршрут діагностики.",
+      "primary_query": "Папіломи на тілі",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "service_label": "Видалення папілом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "tags",
+        "removal"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/papilomy-chy-shkirni-miaki-vyrosty/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 272,
+      "article_word_count": 343,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "papilomy-na-shyi-vydalennia",
+      "title": "Папіломи на шиї: що робити, якщо їх натирає одяг",
+      "seo_title": "Папіломи на шиї: що робити, якщо їх натирає одяг",
+      "meta_description": "Вирости на шиї чіпляються за ланцюжок або комір? Дізнайтеся, коли їх варто видаляти, як підготуватися і від чого залежить вартість процедури.",
+      "primary_query": "Папіломи на шиї",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "service_label": "Видалення папілом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "tags",
+        "removal"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/papilomy-na-shyi-vydalennia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 275,
+      "article_word_count": 346,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "papiloma-na-povitsi",
+      "title": "Папілома на повіці: чому потрібен особливий підхід",
+      "seo_title": "Папілома на повіці: чому потрібен особливий підхід",
+      "meta_description": "Утворення біля ока не можна припікати вдома. Пояснюємо діагностику, захист ока, вибір спеціаліста та підготовку до видалення папіломи на повіці.",
+      "primary_query": "Папілома на повіці",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "service_label": "Видалення папілом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "tags",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/papiloma-na-povitsi/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 272,
+      "article_word_count": 340,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "mnozhynni-papilomy-tsina-vydalennia",
+      "title": "Видалення багатьох папілом: як порівняти ціни й підготуватися",
+      "seo_title": "Видалення багатьох папілом: як порівняти ціни й підготуватися",
+      "meta_description": "Вартість видалення папілом залежить від кількості, розміру та ділянки. Пояснюємо пакетні пропозиції, додаткові витрати й підготовку до прийому.",
+      "primary_query": "Видалення багатьох папілом",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "service_label": "Видалення папілом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "tags",
+        "removal"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/mnozhynni-papilomy-tsina-vydalennia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 269,
+      "article_word_count": 340,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "chervoni-tsiatky-anhiomy",
+      "title": "Червоні цятки на тілі: що таке вишневі ангіоми",
+      "seo_title": "Червоні цятки на тілі: що таке вишневі ангіоми",
+      "meta_description": "Червона цятка на шкірі може бути ангіомою, але не кожне червоне утворення є доброякісним. Діагностика, показання до видалення та запис у Києві.",
+      "primary_query": "Червоні цятки на тілі",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "angioma",
+        "melanoma"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/chervoni-tsiatky-anhiomy/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 264,
+      "article_word_count": 334,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "anhioma-krovyt-shcho-robyty",
+      "title": "Червоне утворення кровить: коли потрібне видалення",
+      "seo_title": "Червоне утворення кровить: коли потрібне видалення",
+      "meta_description": "Червоне утворення травмується або кровить без причини? Пояснюємо першу допомогу, можливі причини та коли необхідний огляд дерматоонколога.",
+      "primary_query": "Червоне утворення кровить",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "angioma",
+        "granuloma"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/anhioma-krovyt-shcho-robyty/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 263,
+      "article_word_count": 332,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "seboreinyi-keratoz-shkiry",
+      "title": "Себорейний кератоз: чим вікова бляшка відрізняється від родимки",
+      "seo_title": "Себорейний кератоз: чим вікова бляшка відрізняється від родимки",
+      "meta_description": "Шорстка коричнева бляшка може бути себорейним кератозом. Пояснюємо ознаки, діагностику, показання до видалення та догляд після процедури.",
+      "primary_query": "Себорейний кератоз",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "keratosis",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/seboreinyi-keratoz-shkiry/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 259,
+      "article_word_count": 328,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "aktynichnyi-keratoz",
+      "title": "Актинічний кератоз: чому шорстку пляму після сонця варто перевірити",
+      "seo_title": "Актинічний кератоз: чому шорстку пляму після сонця варто перевірити",
+      "meta_description": "Шорстка ділянка на обличчі, вухах або кистях може бути актинічним кератозом. Пояснюємо ризики, діагностику й варіанти лікування у дерматолога.",
+      "primary_query": "Актинічний кератоз",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "actinic",
+        "melanoma"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/aktynichnyi-keratoz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 259,
+      "article_word_count": 329,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "borodavky-kriodestruktsiia-azotom",
+      "title": "Видалення бородавок азотом: як проходить кріотерапія",
+      "seo_title": "Видалення бородавок азотом: як проходить кріотерапія",
+      "meta_description": "Як працює видалення бородавок рідким азотом, чи потрібні повторні сеанси, як доглядати за пухирем і коли звернутися до лікаря після процедури.",
+      "primary_query": "Видалення бородавок азотом",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-borodavok-azotom/",
+      "service_label": "Видалення бородавок азотом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "warts",
+        "cryotherapy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/borodavky-kriodestruktsiia-azotom/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 260,
+      "article_word_count": 329,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "borodavka-chy-mozol-na-stopi",
+      "title": "Бородавка чи стрижневий мозоль: чому лікування різне",
+      "seo_title": "Бородавка чи стрижневий мозоль: чому лікування різне",
+      "meta_description": "Болюче ущільнення на підошві може бути бородавкою або мозолем. Пояснюємо відмінності, межі домашньої перевірки та вибір лікування в Києві.",
+      "primary_query": "Бородавка чи стрижневий мозоль",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-borodavok-na-nogah-azotom/",
+      "service_label": "Видалення бородавок на ногах азотом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "warts",
+        "corn"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/borodavka-chy-mozol-na-stopi/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 259,
+      "article_word_count": 332,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "borodavky-povertaiutsia",
+      "title": "Бородавки повертаються: коли потрібно змінювати план лікування",
+      "seo_title": "Бородавки повертаються: коли потрібно змінювати план лікування",
+      "meta_description": "Чому бородавка з’являється повторно після видалення, що перевірити при стійкому утворенні та як уникати травмування і поширення на інші ділянки.",
+      "primary_query": "Бородавки повертаються",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-borodavok-azotom/",
+      "service_label": "Видалення бородавок азотом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "warts",
+        "cryotherapy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/borodavky-povertaiutsia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 256,
+      "article_word_count": 325,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "kontahioznyi-moliusk",
+      "title": "Контагіозний молюск: коли спостерігати, а коли лікувати",
+      "seo_title": "Контагіозний молюск: коли спостерігати, а коли лікувати",
+      "meta_description": "Невеликі вузлики з вдавленням у центрі можуть бути контагіозним молюском. Пояснюємо передачу, догляд, показання до лікування та огляд дерматолога.",
+      "primary_query": "Контагіозний молюск",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "service_label": "Дерматологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "molluscum",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/kontahioznyi-moliusk/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 264,
+      "article_word_count": 331,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "kondylomy-vydalennia-vpl",
+      "title": "Видалення кондилом: що змінює процедура і чого вона не гарантує",
+      "seo_title": "Видалення кондилом: що змінює процедура і чого вона не гарантує",
+      "meta_description": "Гострокінцеві кондиломи потребують правильного діагнозу. Дізнайтеся про варіанти лікування, можливі рецидиви та підготовку до консультації.",
+      "primary_query": "Видалення кондилом",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-kondylom/",
+      "service_label": "Видалення кондилом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "wartsgen",
+        "hpv"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/kondylomy-vydalennia-vpl/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 256,
+      "article_word_count": 325,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "ksantelazmy-na-povikakh",
+      "title": "Ксантелазми на повіках: видалення та перевірка холестерину",
+      "seo_title": "Ксантелазми на повіках: видалення та перевірка холестерину",
+      "meta_description": "Жовтуваті бляшки біля очей можуть бути ксантелазмами. Пояснюємо зв’язок із ліпідами крові, можливості видалення та причини повторної появи.",
+      "primary_query": "Ксантелазми на повіках",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "xanthelasma",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/ksantelazmy-na-povikakh/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 251,
+      "article_word_count": 319,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "miliumy-bili-tsiatky",
+      "title": "Міліуми: чому білі цятки на обличчі не варто видавлювати",
+      "seo_title": "Міліуми: чому білі цятки на обличчі не варто видавлювати",
+      "meta_description": "Білі щільні цятки на повіках і щоках можуть бути міліумами. Дізнайтеся, чим вони відрізняються від акне та як обирають спосіб видалення.",
+      "primary_query": "Міліуми",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "milia"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/miliumy-bili-tsiatky/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 255,
+      "article_word_count": 320,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "hiperplaziia-salnykh-zaloz",
+      "title": "Гіперплазія сальних залоз: жовтуваті горбики на обличчі",
+      "seo_title": "Гіперплазія сальних залоз: жовтуваті горбики на обличчі",
+      "meta_description": "Жовтуваті горбики на лобі чи щоках можуть бути гіперплазією сальних залоз. Пояснюємо діагностику, відмінності від акне та можливості корекції.",
+      "primary_query": "Гіперплазія сальних залоз",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "sebaceous",
+        "bcc"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/hiperplaziia-salnykh-zaloz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 247,
+      "article_word_count": 317,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "piohenna-hranuloma",
+      "title": "Піогенна гранульома: вузлик, який швидко росте й легко кровить",
+      "seo_title": "Піогенна гранульома: вузлик, який швидко росте й легко кровить",
+      "meta_description": "Червоний вузлик після травми або під час вагітності може бути піогенною гранульомою. Пояснюємо діагностику, гістологію та вибір лікування.",
+      "primary_query": "Піогенна гранульома",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "granuloma",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/piohenna-hranuloma/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 254,
+      "article_word_count": 323,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "bazalioma-pershi-oznaky",
+      "title": "Базаліома: ранні ознаки та правильний маршрут лікування",
+      "seo_title": "Базаліома: ранні ознаки та правильний маршрут лікування",
+      "meta_description": "Ранка, яка не загоюється, або вузлик із повторною кірочкою потребують огляду. Пояснюємо діагностику базаліоми, біопсію та вибір лікування.",
+      "primary_query": "Базаліома",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/perepelicya-oleksandr-petrovich/",
+      "service_label": "Дерматоонколог - Перепелиця Олександр Петрович",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "bcc",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/bazalioma-pershi-oznaky/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 255,
+      "article_word_count": 327,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "dohliad-pislia-vydalennia-novoutvorennia",
+      "title": "Догляд після видалення новоутворення: що допомагає загоєнню",
+      "seo_title": "Догляд після видалення новоутворення: що допомагає загоєнню",
+      "meta_description": "Як доглядати за ранкою після видалення родимки, папіломи чи іншого утворення, коли можна мити шкіру та які симптоми потребують огляду лікаря.",
+      "primary_query": "Догляд після видалення новоутворення",
+      "category": "Новоутворення шкіри",
+      "category_slug": "novoutvorennia-shkiry",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "service_label": "Видалення доброякісних новоутворень",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення",
+      "sources": [
+        "wound",
+        "biopsy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/dohliad-pislia-vydalennia-novoutvorennia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 259,
+      "article_word_count": 330,
+      "related_article_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "akne-u-doroslykh",
+      "title": "Акне у дорослих: коли догляду недостатньо",
+      "seo_title": "Акне у дорослих: коли догляду недостатньо",
+      "meta_description": "Висипання після 25 років можуть потребувати лікування акне. Пояснюємо причини звернення, роль аналізів, терміни результату та консультацію дерматолога.",
+      "primary_query": "Акне у дорослих",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "service_label": "Дерматологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "acne",
+        "acnetx"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/akne-u-doroslykh/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 255,
+      "article_word_count": 321,
+      "related_article_ids": [
+        27,
+        28
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "rozatsea-pochervoninnia-oblychchia",
+      "title": "Розацеа: чому обличчя червоніє і що справді потрібно лікувати",
+      "seo_title": "Розацеа: чому обличчя червоніє і що справді потрібно лікувати",
+      "meta_description": "Стійке почервоніння, судини й висип на обличчі можуть бути розацеа. Пояснюємо тригери, догляд, лікування та коли потрібна оцінка очних симптомів.",
+      "primary_query": "Розацеа",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-rozaczea/",
+      "service_label": "Лікування розацеа",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "rosacea",
+        "acnetx"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/rozatsea-pochervoninnia-oblychchia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 245,
+      "article_word_count": 312,
+      "related_article_ids": [
+        26,
+        28
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "ekzema-ruk-trishchyny",
+      "title": "Екзема рук: що робити, коли шкіра сохне і тріскається",
+      "seo_title": "Екзема рук: що робити, коли шкіра сохне і тріскається",
+      "meta_description": "Свербіж, почервоніння та тріщини на руках можуть бути екземою. Пояснюємо роль подразників, захист шкіри та коли потрібні алергологічні проби.",
+      "primary_query": "Екзема рук",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-ekzemy/",
+      "service_label": "Лікування екземи",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "handecz",
+        "atopic"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/ekzema-ruk-trishchyny/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 259,
+      "article_word_count": 327,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 29,
+      "slug": "atopichnyi-dermatyt-dorosli",
+      "title": "Атопічний дерматит у дорослих: як контролювати загострення",
+      "seo_title": "Атопічний дерматит у дорослих: як контролювати загострення",
+      "meta_description": "Атопічний дерматит може турбувати й дорослих. Пояснюємо щоденний догляд, протизапальне лікування, показання до фототерапії та тривожні симптоми.",
+      "primary_query": "Атопічний дерматит у дорослих",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-ekzemy/",
+      "service_label": "Лікування екземи",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "atopic",
+        "nbuvb"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/atopichnyi-dermatyt-dorosli/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 256,
+      "article_word_count": 327,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "psoriaz-symptomy-likuvannia",
+      "title": "Псоріаз: як підібрати лікування і не пропустити ураження суглобів",
+      "seo_title": "Псоріаз: як підібрати лікування і не пропустити ураження суглобів",
+      "meta_description": "Псоріаз потребує індивідуального плану. Пояснюємо місцеве лікування, фототерапію, важливість симптомів у суглобах і підготовку до дерматолога.",
+      "primary_query": "Псоріаз",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-psoriazu/",
+      "service_label": "Лікування псоріазу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "psoriasis",
+        "psoriasistx"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/psoriaz-symptomy-likuvannia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 264,
+      "article_word_count": 331,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "psoriaz-shkiry-holovy",
+      "title": "Псоріаз шкіри голови: чим відрізняється від лупи",
+      "seo_title": "Псоріаз шкіри голови: чим відрізняється від лупи",
+      "meta_description": "Щільні лусочки та свербіж голови можуть бути псоріазом. Пояснюємо відмінності від себорейного дерматиту, лікування й роль локальної фототерапії.",
+      "primary_query": "Псоріаз шкіри голови",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-psoriazu/",
+      "service_label": "Лікування псоріазу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "scalp",
+        "sebderm"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/psoriaz-shkiry-holovy/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 262,
+      "article_word_count": 330,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 32,
+      "slug": "vitiliho-bili-pliamy",
+      "title": "Вітіліго: що робити з білими плямами на шкірі",
+      "seo_title": "Вітіліго: що робити з білими плямами на шкірі",
+      "meta_description": "Білі плями не завжди є вітіліго. Пояснюємо діагностику, можливості відновлення пігменту, роль фототерапії та правильний захист від сонця.",
+      "primary_query": "Вітіліго",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-vitiligo/",
+      "service_label": "Лікування вітіліго",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "vitiligo",
+        "nbuvb"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/vitiliho-bili-pliamy/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 255,
+      "article_word_count": 325,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 33,
+      "slug": "hrybok-shkiry-chy-dermatyt",
+      "title": "Грибок шкіри чи дерматит: коли потрібен зішкріб",
+      "seo_title": "Грибок шкіри чи дерматит: коли потрібен зішкріб",
+      "meta_description": "Лущення і свербіж можуть мати різні причини. Пояснюємо, коли потрібен аналіз на грибок, чому небезпечні випадкові мазі та як проходить діагностика.",
+      "primary_query": "Грибок шкіри чи дерматит",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-mikozu/",
+      "service_label": "Лікування мікозу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "ringworm",
+        "handecz"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/hrybok-shkiry-chy-dermatyt/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 247,
+      "article_word_count": 314,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 34,
+      "slug": "hiperhidroz-nadmirna-pitlyvist",
+      "title": "Надмірна пітливість: коли це гіпергідроз і як його лікують",
+      "seo_title": "Надмірна пітливість: коли це гіпергідроз і як його лікують",
+      "meta_description": "Пітливість долонь, стоп або пахв може потребувати лікування. Пояснюємо первинний і вторинний гіпергідроз, обстеження та вибір методу допомоги.",
+      "primary_query": "Надмірна пітливість",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/gipergidroz/",
+      "service_label": "Лікування гіпергідрозу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "sweat",
+        "botox"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/hiperhidroz-nadmirna-pitlyvist/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 245,
+      "article_word_count": 314,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "fototerapiia-uvb-311",
+      "title": "Фототерапія UVB 311 нм: кому підходить і як проходить курс",
+      "seo_title": "Фототерапія UVB 311 нм: кому підходить і як проходить курс",
+      "meta_description": "Що таке вузькосмугова UVB-фототерапія, при яких захворюваннях її застосовують, як контролюють дозу та чому вона відрізняється від солярію.",
+      "primary_query": "Фототерапія UVB 311 нм",
+      "category": "Фототерапія",
+      "category_slug": "fototerapiya",
+      "service_url": "https://hclinic.com.ua/fototerapiya/",
+      "service_label": "Фототерапія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Фототерапія; фотопроба; локальне лікування окремих зон",
+      "sources": [
+        "nbuvb",
+        "nbuvb2"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/fototerapiia-uvb-311/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 251,
+      "article_word_count": 324,
+      "related_article_ids": [
+        36,
+        37
+      ]
+    },
+    {
+      "id": 36,
+      "slug": "fototerapiia-psoriaz-rezultat",
+      "title": "Фототерапія при псоріазі: як оцінювати результат курсу",
+      "seo_title": "Фототерапія при псоріазі: як оцінювати результат курсу",
+      "meta_description": "Коли UVB-фототерапія допомагає при псоріазі, чому десяти сеансів може бути недостатньо та які показники варто оцінювати разом із дерматологом.",
+      "primary_query": "Фототерапія при псоріазі",
+      "category": "Фототерапія",
+      "category_slug": "fototerapiya",
+      "service_url": "https://hclinic.com.ua/fototerapiya/",
+      "service_label": "Фототерапія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Фототерапія; фотопроба; локальне лікування окремих зон",
+      "sources": [
+        "psoriasistx",
+        "nbuvb2"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/fototerapiia-psoriaz-rezultat/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 262,
+      "article_word_count": 332,
+      "related_article_ids": [
+        35,
+        37
+      ]
+    },
+    {
+      "id": 37,
+      "slug": "fotoproba-doza-uvb",
+      "title": "Фотопроба перед UVB: чому дозу не можна рахувати лише у хвилинах",
+      "seo_title": "Фотопроба перед UVB: чому дозу не можна рахувати лише у хвилинах",
+      "meta_description": "Навіщо проводять фотопробу, чим доза UVB відрізняється від часу в кабіні та чому перевести джоулі у хвилини без даних апарата неможливо.",
+      "primary_query": "Фотопроба перед UVB",
+      "category": "Фототерапія",
+      "category_slug": "fototerapiya",
+      "service_url": "https://hclinic.com.ua/fototerapiya/",
+      "service_label": "Фототерапія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Фототерапія; фотопроба; локальне лікування окремих зон",
+      "sources": [
+        "nbuvb",
+        "nbuvb2"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/fotoproba-doza-uvb/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 250,
+      "article_word_count": 323,
+      "related_article_ids": [
+        35,
+        36
+      ]
+    },
+    {
+      "id": 38,
+      "slug": "vypadinnia-volossia-trykholoh",
+      "title": "Випадіння волосся: які питання вирішує консультація трихолога",
+      "seo_title": "Випадіння волосся: які питання вирішує консультація трихолога",
+      "meta_description": "Волосся випадає або порідшало? Пояснюємо основні варіанти, показання до аналізів, тривожні ознаки та чому процедури обирають після діагностики.",
+      "primary_query": "Випадіння волосся",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/dermatokosmetologiya/",
+      "service_label": "Дерматокосметологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "hair",
+        "scalp"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/vypadinnia-volossia-trykholoh/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 252,
+      "article_word_count": 319,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 39,
+      "slug": "seboreinyi-dermatyt-lupa",
+      "title": "Себорейний дерматит: чому лупа повертається",
+      "seo_title": "Себорейний дерматит: чому лупа повертається",
+      "meta_description": "Лупа, свербіж і почервоніння біля носа або брів можуть бути себорейним дерматитом. Дізнайтеся про догляд, лікування та причини повторних загострень.",
+      "primary_query": "Себорейний дерматит",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "service_label": "Дерматологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "sebderm",
+        "scalp"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/seboreinyi-dermatyt-lupa/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 254,
+      "article_word_count": 321,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 40,
+      "slug": "sverbizh-shkiry-bez-vysypu",
+      "title": "Свербіж шкіри без висипу: з чого почати обстеження",
+      "seo_title": "Свербіж шкіри без висипу: з чого почати обстеження",
+      "meta_description": "Постійний свербіж без помітного висипу потребує пошуку причини. Пояснюємо роль сухості шкіри, ліків, аналізів і симптоми для швидкого звернення.",
+      "primary_query": "Свербіж шкіри без висипу",
+      "category": "Дерматологія",
+      "category_slug": "dermatologiya",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "service_label": "Дерматологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога",
+      "sources": [
+        "itch",
+        "atopic"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/sverbizh-shkiry-bez-vysypu/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 251,
+      "article_word_count": 318,
+      "related_article_ids": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": 41,
+      "slug": "pershyi-pryiom-hinekoloha",
+      "title": "Перший прийом гінеколога: що підготувати та які обстеження потрібні",
+      "seo_title": "Перший прийом гінеколога: що підготувати та які обстеження потрібні",
+      "meta_description": "Як підготуватися до гінеколога, що взяти на прийом і чи завжди потрібні УЗД та аналізи. Консультація в Haborets Clinic у Києві за записом.",
+      "primary_query": "Перший прийом гінеколога",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "screen",
+        "colpo"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/pershyi-pryiom-hinekoloha/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 260,
+      "article_word_count": 326,
+      "related_article_ids": [
+        42,
+        43
+      ]
+    },
+    {
+      "id": 42,
+      "slug": "pap-test-chy-vpl-test",
+      "title": "ПАП-тест і тест на ВПЛ: у чому різниця",
+      "seo_title": "ПАП-тест і тест на ВПЛ: у чому різниця",
+      "meta_description": "ПАП-тест оцінює клітини, а ВПЛ-тест шукає вірус високого ризику. Пояснюємо скринінг шийки матки, результати та коли потрібна консультація.",
+      "primary_query": "ПАП-тест і тест на ВПЛ",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-shyjky-matky/",
+      "service_label": "Лікування шийки матки",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "screen",
+        "hpv"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/pap-test-chy-vpl-test/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 313,
+      "related_article_ids": [
+        41,
+        43
+      ]
+    },
+    {
+      "id": 43,
+      "slug": "vpl-vysokoho-ryzyku-pozytyvnyi",
+      "title": "ВПЛ високого ризику виявлено: що робити далі",
+      "seo_title": "ВПЛ високого ризику виявлено: що робити далі",
+      "meta_description": "Позитивний тест на ВПЛ не означає рак. Пояснюємо роль цитології, кольпоскопії, повторного тестування та чому не потрібне лікування «вірусу в аналізі».",
+      "primary_query": "ВПЛ високого ризику виявлено",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-papilomavirusu/",
+      "service_label": "Лікування папіломавірусу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "hpv",
+        "screen"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/vpl-vysokoho-ryzyku-pozytyvnyi/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 249,
+      "article_word_count": 318,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 44,
+      "slug": "kolposkopiya-pidhotovka",
+      "title": "Кольпоскопія: як підготуватися і що означає результат",
+      "seo_title": "Кольпоскопія: як підготуватися і що означає результат",
+      "meta_description": "Коли призначають кольпоскопію, як проходить огляд шийки матки, навіщо беруть біопсію та які обмеження можливі після процедури.",
+      "primary_query": "Кольпоскопія",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-shyjky-matky/",
+      "service_label": "Лікування шийки матки",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "colpo",
+        "screen"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/kolposkopiya-pidhotovka/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 249,
+      "article_word_count": 317,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 45,
+      "slug": "dysplaziia-shyiky-matky",
+      "title": "Дисплазія шийки матки: чому лікування залежить від ступеня змін",
+      "seo_title": "Дисплазія шийки матки: чому лікування залежить від ступеня змін",
+      "meta_description": "Дисплазія шийки матки не дорівнює раку. Пояснюємо роль біопсії, спостереження й лікування та чому рішення не приймають лише за словом «ерозія».",
+      "primary_query": "Дисплазія шийки матки",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-shyjky-matky/",
+      "service_label": "Лікування шийки матки",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "colpo",
+        "hpv"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/dysplaziia-shyiky-matky/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 256,
+      "article_word_count": 325,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 46,
+      "slug": "krov-pislia-statevoho-aktu",
+      "title": "Кров після статевого акту: чому потрібен огляд гінеколога",
+      "seo_title": "Кров після статевого акту: чому потрібен огляд гінеколога",
+      "meta_description": "Кров’янисті виділення після сексу можуть мати різні причини. Пояснюємо обстеження, роль скринінгу шийки матки та коли звертатися терміново.",
+      "primary_query": "Кров після статевого акту",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "cervixsym",
+        "colpo"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/krov-pislia-statevoho-aktu/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 247,
+      "article_word_count": 315,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "nerehuliarnyi-menstrualnyi-tsykl",
+      "title": "Нерегулярні місячні: які причини перевіряє гінеколог",
+      "seo_title": "Нерегулярні місячні: які причини перевіряє гінеколог",
+      "meta_description": "Затримки та непередбачуваний цикл можуть мати різні причини. Пояснюємо перші кроки, роль тесту на вагітність, аналізів і щоденника менструацій.",
+      "primary_query": "Нерегулярні місячні",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-porushen-menstrualnogo-czyklu/",
+      "service_label": "Лікування порушень менструального циклу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "irregular",
+        "pcos"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/nerehuliarnyi-menstrualnyi-tsykl/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 244,
+      "article_word_count": 316,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 48,
+      "slug": "riasni-misiachni",
+      "title": "Рясні місячні: коли перевіряти анемію та причину кровотечі",
+      "seo_title": "Рясні місячні: коли перевіряти анемію та причину кровотечі",
+      "meta_description": "Рясні менструації можуть спричиняти дефіцит заліза. Пояснюємо ознаки значної крововтрати, обстеження та симптоми, з якими потрібна термінова допомога.",
+      "primary_query": "Рясні місячні",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-porushen-menstrualnogo-czyklu/",
+      "service_label": "Лікування порушень менструального циклу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "heavy",
+        "hyperplasia"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/riasni-misiachni/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 239,
+      "article_word_count": 309,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 49,
+      "slug": "boliuchi-misiachni-endometrioz",
+      "title": "Болючі місячні: коли варто перевірити ендометріоз",
+      "seo_title": "Болючі місячні: коли варто перевірити ендометріоз",
+      "meta_description": "Менструальний біль, який заважає жити, потребує оцінки. Пояснюємо можливі ознаки ендометріозу, роль УЗД та індивідуальний вибір лікування.",
+      "primary_query": "Болючі місячні",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-endometriozu/",
+      "service_label": "Лікування ендометріозу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "endo",
+        "heavy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/boliuchi-misiachni-endometrioz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 251,
+      "article_word_count": 318,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 50,
+      "slug": "kista-yaiechnyka-sposterihaty-chy-likuvaty",
+      "title": "Кіста яєчника на УЗД: коли можна спостерігати",
+      "seo_title": "Кіста яєчника на УЗД: коли можна спостерігати",
+      "meta_description": "Не кожна кіста яєчника потребує операції. Пояснюємо значення її будови, розміру, симптомів і менопаузи та ознаки для термінового звернення.",
+      "primary_query": "Кіста яєчника на УЗД",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-kisty-yayechnyka/",
+      "service_label": "Лікування кісти яєчника",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "cyst",
+        "pelvic"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/kista-yaiechnyka-sposterihaty-chy-likuvaty/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 241,
+      "article_word_count": 310,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 51,
+      "slug": "spkia-diahnostyka",
+      "title": "СПКЯ: чому одного УЗД недостатньо для діагнозу",
+      "seo_title": "СПКЯ: чому одного УЗД недостатньо для діагнозу",
+      "meta_description": "Нерегулярний цикл, акне й зміни яєчників можуть потребувати оцінки СПКЯ. Пояснюємо діагностику, метаболічні ризики та вибір лікування за вашою метою.",
+      "primary_query": "СПКЯ",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-dysfunkcziyi-yayechnykiv/",
+      "service_label": "Лікування дисфункції яєчників",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "pcos",
+        "irregular"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/spkia-diahnostyka/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 249,
+      "article_word_count": 320,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 52,
+      "slug": "molochnytsia-povertaietsia",
+      "title": "Молочниця повертається: коли потрібно підтвердити діагноз",
+      "seo_title": "Молочниця повертається: коли потрібно підтвердити діагноз",
+      "meta_description": "Повторний свербіж не завжди означає кандидоз. Пояснюємо причини рецидивів, роль аналізів і чому не варто безкінечно повторювати протигрибкові засоби.",
+      "primary_query": "Молочниця повертається",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-molochnyczi/",
+      "service_label": "Лікування молочниці",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "candida",
+        "bv"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/molochnytsia-povertaietsia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 241,
+      "article_word_count": 309,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 53,
+      "slug": "vydilennia-zapakh-bakterialnyi-vahinoz",
+      "title": "Виділення з неприємним запахом: кандидоз чи бактеріальний вагіноз",
+      "seo_title": "Виділення з неприємним запахом: кандидоз чи бактеріальний вагіноз",
+      "meta_description": "Зміна виділень і запаху потребує правильної діагностики. Пояснюємо відмінності можливих причин, аналізи та чому спринцювання може погіршити стан.",
+      "primary_query": "Виділення з неприємним запахом",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "bv",
+        "candida"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/vydilennia-zapakh-bakterialnyi-vahinoz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 223,
+      "article_word_count": 290,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 54,
+      "slug": "bil-unyzu-zhyvota-adneksyt",
+      "title": "Біль унизу живота: коли можливе запалення органів малого таза",
+      "seo_title": "Біль унизу живота: коли можливе запалення органів малого таза",
+      "meta_description": "Аднексит та інші запальні захворювання малого таза потребують своєчасної оцінки. Пояснюємо симптоми, обстеження та ситуації для невідкладної допомоги.",
+      "primary_query": "Біль унизу живота",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-adneksytu/",
+      "service_label": "Лікування аднекситу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "pid",
+        "endo"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/bil-unyzu-zhyvota-adneksyt/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 244,
+      "article_word_count": 312,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 55,
+      "slug": "sukhist-pikhvy-menopauza",
+      "title": "Сухість піхви після менопаузи: які методи допомоги обговорити",
+      "seo_title": "Сухість піхви після менопаузи: які методи допомоги обговорити",
+      "meta_description": "Сухість і біль під час близькості не потрібно терпіти. Пояснюємо огляд, зволожувальні засоби, місцеву терапію та обмеження лазерних процедур.",
+      "primary_query": "Сухість піхви після менопаузи",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "dryness",
+        "vlaser"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/sukhist-pikhvy-menopauza/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 244,
+      "article_word_count": 315,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 56,
+      "slug": "netrymannia-sechi-pislia-polohiv",
+      "title": "Нетримання сечі після пологів: з чого почати лікування",
+      "seo_title": "Нетримання сечі після пологів: з чого почати лікування",
+      "meta_description": "Підтікання сечі під час кашлю чи спорту піддається лікуванню. Пояснюємо обстеження, тренування тазового дна та коли потрібен спеціаліст.",
+      "primary_query": "Нетримання сечі після пологів",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "incontinence",
+        "vlaserui"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/netrymannia-sechi-pislia-polohiv/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 240,
+      "article_word_count": 315,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 57,
+      "slug": "intymne-lazerne-omolodzhennia-dokazy",
+      "title": "Інтимне лазерне омолодження: що запитати про докази й альтернативи",
+      "seo_title": "Інтимне лазерне омолодження: що запитати про докази й альтернативи",
+      "meta_description": "Розбираємо, що означає назва «інтимне омолодження», які обмеження має вагінальний лазер та як обрати допомогу при сухості або нетриманні.",
+      "primary_query": "Інтимне лазерне омолодження",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "vlaser",
+        "vlaserui"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/intymne-lazerne-omolodzhennia-dokazy/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 259,
+      "article_word_count": 334,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 58,
+      "slug": "hiperplaziia-endometriiu",
+      "title": "Гіперплазія ендометрію: чому УЗД і гістологія дають різну інформацію",
+      "seo_title": "Гіперплазія ендометрію: чому УЗД і гістологія дають різну інформацію",
+      "meta_description": "Потовщений ендометрій на УЗД не є остаточним діагнозом. Пояснюємо гіперплазію, роль біопсії, атипії та подальшого спостереження.",
+      "primary_query": "Гіперплазія ендометрію",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/giperplaziya-endometriyu/",
+      "service_label": "Гіперплазія ендометрію",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "hyperplasia",
+        "heavy"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/hiperplaziia-endometriiu/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 234,
+      "article_word_count": 302,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 59,
+      "slug": "paipel-biopsiia-endometriiu",
+      "title": "Пайпель-біопсія ендометрію: підготовка, відчуття та результат",
+      "seo_title": "Пайпель-біопсія ендометрію: підготовка, відчуття та результат",
+      "meta_description": "Для чого беруть зразок ендометрію, що повідомити лікарю перед пайпель-біопсією, які відчуття можливі та коли потрібен контроль після процедури.",
+      "primary_query": "Пайпель-біопсія ендометрію",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "hyperplasia",
+        "colpo"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/paipel-biopsiia-endometriiu/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 309,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 60,
+      "slug": "analizy-na-ipssh",
+      "title": "Аналізи на ІПСШ: як обрати потрібні тести без зайвих панелей",
+      "seo_title": "Аналізи на ІПСШ: як обрати потрібні тести без зайвих панелей",
+      "meta_description": "Які аналізи на інфекції, що передаються статевим шляхом, потрібні після контакту або при симптомах, чому важливі строки й місце забору матеріалу.",
+      "primary_query": "Аналізи на ІПСШ",
+      "category": "Гінекологія",
+      "category_slug": "ginekologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-zahvoryuvan-shho-peredayutsya-statevym-shlyahom/",
+      "service_label": "Лікування захворювань, що передаються статевим шляхом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія",
+      "sources": [
+        "sti",
+        "pep"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/analizy-na-ipssh/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 256,
+      "article_word_count": 331,
+      "related_article_ids": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": 61,
+      "slug": "konsultatsiia-uroloha-pidhotovka",
+      "title": "Консультація уролога: коли звертатися і що підготувати",
+      "seo_title": "Консультація уролога: коли звертатися і що підготувати",
+      "meta_description": "Уролог допомагає жінкам і чоловікам із сечовими симптомами. Пояснюємо показання до прийому, підготовку та ситуації, коли потрібна термінова допомога.",
+      "primary_query": "Консультація уролога",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "service_label": "Урологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "uro",
+        "retention"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/konsultatsiia-uroloha-pidhotovka/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 254,
+      "article_word_count": 321,
+      "related_article_ids": [
+        62,
+        63
+      ]
+    },
+    {
+      "id": 62,
+      "slug": "slabkyi-strumin-sechi",
+      "title": "Слабкий струмінь сечі: коли причина не лише в простаті",
+      "seo_title": "Слабкий струмінь сечі: коли причина не лише в простаті",
+      "meta_description": "Сечовипускання стало повільним або переривчастим? Пояснюємо можливі причини, оцінку залишкової сечі та коли потрібно звертатися негайно.",
+      "primary_query": "Слабкий струмінь сечі",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "service_label": "Урологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "retention",
+        "bph"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/slabkyi-strumin-sechi/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 244,
+      "article_word_count": 312,
+      "related_article_ids": [
+        61,
+        63
+      ]
+    },
+    {
+      "id": 63,
+      "slug": "nichni-pokhody-v-tualet",
+      "title": "Нічні походи в туалет: чому це не завжди простата",
+      "seo_title": "Нічні походи в туалет: чому це не завжди простата",
+      "meta_description": "Часті пробудження для сечовипускання можуть бути пов’язані з міхуром, сном або іншими станами. Пояснюємо щоденник, обстеження й перші кроки.",
+      "primary_query": "Нічні походи в туалет",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "service_label": "Урологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "nocturia",
+        "bph"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/nichni-pokhody-v-tualet/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 241,
+      "article_word_count": 312,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 64,
+      "slug": "adenoma-prostaty-dhpz",
+      "title": "Аденома простати: коли потрібні ліки, а коли інша допомога",
+      "seo_title": "Аденома простати: коли потрібні ліки, а коли інша допомога",
+      "meta_description": "Доброякісне збільшення простати може порушувати сечовипускання. Пояснюємо оцінку симптомів, лікування, контроль і відмінність від раку простати.",
+      "primary_query": "Аденома простати",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-adenomy-peredmihurovoyi-zalozy/",
+      "service_label": "Лікування аденоми передміхурової залози",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "bph",
+        "psa"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/adenoma-prostaty-dhpz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 236,
+      "article_word_count": 309,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 65,
+      "slug": "prostatyt-chy-tazovyi-bil",
+      "title": "Простатит і хронічний тазовий біль: чому антибіотики потрібні не завжди",
+      "seo_title": "Простатит і хронічний тазовий біль | Haborets Clinic",
+      "meta_description": "Біль у промежині не завжди спричинений бактеріальним простатитом. Пояснюємо відмінності, обстеження та небезпечні симптоми гострої інфекції.",
+      "primary_query": "Простатит і хронічний тазовий біль",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-prostatytu/",
+      "service_label": "Лікування простатиту",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "prostatitis",
+        "uro"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/prostatyt-chy-tazovyi-bil/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 310,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 66,
+      "slug": "tsystyt-povertaietsia",
+      "title": "Цистит повторюється: що перевірити перед новим антибіотиком",
+      "seo_title": "Цистит повторюється: що перевірити перед новим антибіотиком",
+      "meta_description": "Печіння й часті позиви можуть бути циститом, але повторні епізоди потребують уточнення. Пояснюємо роль посіву, профілактики та тривожні симптоми.",
+      "primary_query": "Цистит повторюється",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-czystytu/",
+      "service_label": "Лікування циститу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "cystitis",
+        "uro"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/tsystyt-povertaietsia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 313,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 67,
+      "slug": "krov-u-sechi",
+      "title": "Кров у сечі: чому перевірка потрібна навіть без болю",
+      "seo_title": "Кров у сечі: чому перевірка потрібна навіть без болю",
+      "meta_description": "Видима кров або еритроцити в аналізі сечі потребують оцінки. Пояснюємо можливі причини, обстеження та коли звертатися по невідкладну допомогу.",
+      "primary_query": "Кров у сечі",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "service_label": "Урологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "hematuria",
+        "cystitis"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/krov-u-sechi/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 231,
+      "article_word_count": 299,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 68,
+      "slug": "piielonefryt-symptomy",
+      "title": "Пієлонефрит: температура і біль у боці потребують швидкої оцінки",
+      "seo_title": "Пієлонефрит: температура і біль у боці потребують швидкої оцінки",
+      "meta_description": "Інфекція нирки може починатися з гарячки, болю в боці й сечових симптомів. Пояснюємо терміновість, обстеження та чому домашнього прогрівання недостатньо.",
+      "primary_query": "Пієлонефрит",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-piyelonefrytu/",
+      "service_label": "Лікування пієлонефриту",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "pyelo",
+        "cystitis"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/piielonefryt-symptomy/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 235,
+      "article_word_count": 305,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 69,
+      "slug": "kameni-v-nyrkakh",
+      "title": "Камені в нирках: які симптоми небезпечні та як запобігати повторенню",
+      "seo_title": "Камені в нирках: які симптоми небезпечні та як запобігати повторенню",
+      "meta_description": "Камінь на УЗД не завжди потребує однакового лікування. Пояснюємо ниркову кольку, тривожні ознаки, обстеження та індивідуальну профілактику.",
+      "primary_query": "Камені в нирках",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "service_label": "Урологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "stones",
+        "pyelo"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/kameni-v-nyrkakh/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 235,
+      "article_word_count": 302,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 70,
+      "slug": "erektylna-dysfunktsiia",
+      "title": "Еректильна дисфункція: чому варто перевірити загальне здоров’я",
+      "seo_title": "Еректильна дисфункція: чому варто перевірити загальне здоров’я",
+      "meta_description": "Стійкі труднощі з ерекцією можуть мати судинні, гормональні або психологічні причини. Пояснюємо обстеження та безпечний вибір лікування.",
+      "primary_query": "Еректильна дисфункція",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-erektylnoyi-dysfunkcziyi/",
+      "service_label": "Лікування еректильної дисфункції",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "ed"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/erektylna-dysfunktsiia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 242,
+      "article_word_count": 308,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 71,
+      "slug": "balanopostyt-pochervoninnia",
+      "title": "Баланопостит: чому почервоніння не завжди означає інфекцію",
+      "seo_title": "Баланопостит: чому почервоніння не завжди означає інфекцію",
+      "meta_description": "Почервоніння, свербіж і набряк голівки або крайньої плоті потребують оцінки. Пояснюємо причини баланопоститу, аналізи та безпечний догляд.",
+      "primary_query": "Баланопостит",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-balanitu-ta-balanopostytu/",
+      "service_label": "Лікування баланіту та баланопоститу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "balanitis",
+        "sti"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/balanopostyt-pochervoninnia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 241,
+      "article_word_count": 311,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 72,
+      "slug": "fimoz-u-doroslykh",
+      "title": "Фімоз у дорослого: коли потрібне лікування",
+      "seo_title": "Фімоз у дорослого: коли потрібне лікування",
+      "meta_description": "Крайня плоть не відводиться або тріскається? Пояснюємо фімоз у дорослих, можливі причини, вибір лікування та небезпечний стан парафімозу.",
+      "primary_query": "Фімоз у дорослого",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-fimozu/",
+      "service_label": "Лікування фімозу",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "phimosis",
+        "balanitis"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/fimoz-u-doroslykh/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 238,
+      "article_word_count": 305,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 73,
+      "slug": "psa-pidvyshchenyi",
+      "title": "ПСА підвищений: чи означає це рак простати",
+      "seo_title": "ПСА підвищений: чи означає це рак простати",
+      "meta_description": "Підвищений ПСА потребує оцінки, але не встановлює рак. Пояснюємо можливі причини, підготовку до аналізу та подальші кроки з урологом.",
+      "primary_query": "ПСА підвищений",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "service_label": "Урологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "psa",
+        "bph"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/psa-pidvyshchenyi/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 245,
+      "article_word_count": 315,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 74,
+      "slug": "truzd-prostaty-pidhotovka",
+      "title": "ТРУЗД простати: навіщо призначають і як підготуватися",
+      "seo_title": "ТРУЗД простати: навіщо призначають і як підготуватися",
+      "meta_description": "Трансректальне УЗД допомагає оцінити будову простати. Пояснюємо підготовку, відчуття, межі методу та відмінність від біопсії.",
+      "primary_query": "ТРУЗД простати",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/uzd-prostaty-i-yayechok/",
+      "service_label": "УЗД простати, сім’яних пухирців і яєчок",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "trus",
+        "psa"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/truzd-prostaty-pidhotovka/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 227,
+      "article_word_count": 301,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 75,
+      "slug": "vyrosty-na-statevomu-chleni",
+      "title": "Вирости на статевому члені: кондиломи чи інша зміна",
+      "seo_title": "Вирости на статевому члені: кондиломи чи інша зміна",
+      "meta_description": "Не кожен горбик в інтимній зоні є ВПЛ. Пояснюємо, чому потрібен огляд уролога, коли можлива біопсія та як планують видалення утворень.",
+      "primary_query": "Вирости на статевому члені",
+      "category": "Урологія",
+      "category_slug": "urologiya",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom-v-zoni-statevyh-organiv/",
+      "service_label": "Видалення папілом у зоні статевих органів урологом",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи",
+      "sources": [
+        "wartsgen",
+        "pearly"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/vyrosty-na-statevomu-chleni/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 232,
+      "article_word_count": 306,
+      "related_article_ids": [
+        61,
+        62
+      ]
+    },
+    {
+      "id": 76,
+      "slug": "co2-lazerne-shlifuvannia",
+      "title": "CO2-шліфування обличчя: результат, відновлення та ризики",
+      "seo_title": "CO2-шліфування обличчя: результат, відновлення та ризики",
+      "meta_description": "Фракційне CO2-шліфування може покращувати текстуру шкіри й окремі рубці. Пояснюємо показання, підготовку, відновлення та реалістичні очікування.",
+      "primary_query": "CO2-шліфування обличчя",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/omolozhenie-kozhi-s-pomoshhyu-lazera/",
+      "service_label": "Омолодження лазером",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "lasermayo",
+        "laser"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/co2-lazerne-shlifuvannia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 233,
+      "article_word_count": 303,
+      "related_article_ids": [
+        77,
+        78
+      ]
+    },
+    {
+      "id": 77,
+      "slug": "rubtsi-postakne-lazer",
+      "title": "Рубці після акне: чому лазер підходить не для кожного типу",
+      "seo_title": "Рубці після акне: чому лазер підходить не для кожного типу",
+      "meta_description": "Рубці й плями після акне лікують по-різному. Пояснюємо оцінку рельєфу, можливості лазера, поєднання методів і підготовку до консультації.",
+      "primary_query": "Рубці після акне",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/vydalennya-rubcziv-za-dopomogoyu-lazera-haborets-clinic/",
+      "service_label": "Видалення рубців за допомогою лазера",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "acnescar",
+        "laser"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/rubtsi-postakne-lazer/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 316,
+      "related_article_ids": [
+        76,
+        78
+      ]
+    },
+    {
+      "id": 78,
+      "slug": "roztiiazhky-lazer",
+      "title": "Розтяжки на шкірі: що може змінити лазер",
+      "seo_title": "Розтяжки на шкірі: що може змінити лазер",
+      "meta_description": "Лазерна корекція може зменшити помітність стрій, але не гарантує повного зникнення. Пояснюємо вибір методу, підготовку та оцінку результату.",
+      "primary_query": "Розтяжки на шкірі",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/vydalennya-strij-za-dopomogoyu-lazera-haborets-clinic/",
+      "service_label": "Видалення стрій за допомогою лазера",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "striae",
+        "laser"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/roztiiazhky-lazer/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 315,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 79,
+      "slug": "lazerne-shlifuvannia-povik",
+      "title": "Лазерне шліфування повік: можливості та межі методу",
+      "seo_title": "Лазерне шліфування повік: можливості та межі методу",
+      "meta_description": "Лазерна процедура для повік не замінює будь-яку блефаропластику. Пояснюємо оцінку зморшок, надлишку шкіри, захист очей та ризики відновлення.",
+      "primary_query": "Лазерне шліфування повік",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/blefaroplastyka/",
+      "service_label": "Лазерна Безопераційна Блефаропластика",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "lasermayo"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/lazerne-shlifuvannia-povik/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 240,
+      "article_word_count": 307,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 80,
+      "slug": "sudynni-zirochky-oblychchia",
+      "title": "Судинні зірочки на обличчі: що потрібно знати перед видаленням",
+      "seo_title": "Судинні зірочки на обличчі: що потрібно знати перед видаленням",
+      "meta_description": "Видимі судини на носі й щоках можуть потребувати лазерної корекції. Пояснюємо діагностику, роль розацеа, підготовку та можливі повторні процедури.",
+      "primary_query": "Судинні зірочки на обличчі",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/udalenie-sosudistyh-defektov/",
+      "service_label": "Видалення судин",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "rosacealaser"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/sudynni-zirochky-oblychchia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 238,
+      "article_word_count": 307,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 81,
+      "slug": "botulotoksyn-zmorshky",
+      "title": "Ботулотоксин від зморшок: що важливо до першої процедури",
+      "seo_title": "Ботулотоксин від зморшок: що важливо до першої процедури",
+      "meta_description": "Як ботулотоксин впливає на мімічні зморшки, коли оцінюють результат і які ризики потрібно обговорити з лікарем перед ін’єкціями.",
+      "primary_query": "Ботулотоксин від зморшок",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/botox/",
+      "service_label": "Уколи краси",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "botox"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/botulotoksyn-zmorshky/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 241,
+      "article_word_count": 307,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 82,
+      "slug": "filery-hialuronova-kyslota",
+      "title": "Філери гіалуронової кислоти: результат і ризики, про які потрібно знати",
+      "seo_title": "Філери гіалуронової кислоти | Haborets Clinic",
+      "meta_description": "Контурна пластика потребує медичної оцінки. Пояснюємо вибір препарату, реалістичний об’єм, судинні ризики та симптоми для негайного звернення.",
+      "primary_query": "Філери гіалуронової кислоти",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/konturna-plastyka/",
+      "service_label": "Контурна пластика",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "fillers",
+        "botox"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/filery-hialuronova-kyslota/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 312,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 83,
+      "slug": "biorevitalizatsiia-shkiry",
+      "title": "Біоревіталізація: що уточнити про препарат і очікуваний ефект",
+      "seo_title": "Біоревіталізація: що уточнити про препарат і очікуваний ефект",
+      "meta_description": "Під назвою біоревіталізації пропонують різні ін’єкційні засоби. Пояснюємо вибір, межі очікувань, ризики та питання до косметолога перед курсом.",
+      "primary_query": "Біоревіталізація",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/biorevitalizacziya/",
+      "service_label": "Біоревіталізація",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "fillers"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/biorevitalizatsiia-shkiry/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 307,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 84,
+      "slug": "khimichnyi-pilinh-oblychchia",
+      "title": "Хімічний пілінг: як обрати глибину і не отримати опік",
+      "seo_title": "Хімічний пілінг: як обрати глибину і не отримати опік",
+      "meta_description": "Пілінги відрізняються за глибиною та ризиками. Пояснюємо показання, підготовку, догляд і чому сильне лущення не є головним показником ефективності.",
+      "primary_query": "Хімічний пілінг",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/dermatokosmetologiya/",
+      "service_label": "Дерматокосметологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "peel",
+        "acnetx"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/khimichnyi-pilinh-oblychchia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 236,
+      "article_word_count": 304,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "chystka-oblychchia-pry-akne",
+      "title": "Чистка обличчя при акне: коли вона доречна",
+      "seo_title": "Чистка обличчя при акне: коли вона доречна",
+      "meta_description": "Механічна, ультразвукова чи комбінована чистка не замінює лікування акне. Пояснюємо показання, обмеження та підготовку до консультації.",
+      "primary_query": "Чистка обличчя при акне",
+      "category": "Косметологія",
+      "category_slug": "kosmetologiya",
+      "service_url": "https://hclinic.com.ua/dermatokosmetologiya/",
+      "service_label": "Дерматокосметологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія",
+      "sources": [
+        "acne",
+        "acnetx"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/chystka-oblychchia-pry-akne/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 231,
+      "article_word_count": 297,
+      "related_article_ids": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": 86,
+      "slug": "uzd-maloho-taza-pidhotovka",
+      "title": "УЗД малого таза у жінок: день циклу й підготовка",
+      "seo_title": "УЗД малого таза у жінок: день циклу й підготовка",
+      "meta_description": "Як підготуватися до трансабдомінального або трансвагінального УЗД, чи потрібен наповнений міхур і чому день циклу залежить від мети обстеження.",
+      "primary_query": "УЗД малого таза у жінок",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "service_label": "Гінекологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "pelvic",
+        "cyst"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/uzd-maloho-taza-pidhotovka/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 237,
+      "article_word_count": 304,
+      "related_article_ids": [
+        87,
+        88
+      ]
+    },
+    {
+      "id": 87,
+      "slug": "uzd-molochnykh-zaloz",
+      "title": "УЗД молочних залоз: коли потрібне і чому не замінює мамографію",
+      "seo_title": "УЗД молочних залоз: коли потрібне і чому не замінює мамографію",
+      "meta_description": "УЗД грудей допомагає оцінювати певні ущільнення та інші зміни. Пояснюємо показання, підготовку, результати й відмінність від мамографії.",
+      "primary_query": "УЗД молочних залоз",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/uzd-molochnyh-zaloz/",
+      "service_label": "УЗД молочних залоз",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "breast"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/uzd-molochnykh-zaloz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 234,
+      "article_word_count": 300,
+      "related_article_ids": [
+        86,
+        88
+      ]
+    },
+    {
+      "id": 88,
+      "slug": "uzd-shchytopodibnoi-vuzly",
+      "title": "УЗД щитоподібної залози: що показують вузли й коли потрібна пункція",
+      "seo_title": "УЗД щитоподібної залози: що показують вузли й коли потрібна пункція",
+      "meta_description": "УЗД оцінює будову щитоподібної залози, а аналізи - її функцію. Пояснюємо вузли, ознаки ризику, показання до пункції та доцільність контролю.",
+      "primary_query": "УЗД щитоподібної залози",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/uzd-shchytopodibnoyi-zalozy/",
+      "service_label": "УЗД щитоподібної залози",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "thyroid"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/uzd-shchytopodibnoi-vuzly/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 232,
+      "article_word_count": 298,
+      "related_article_ids": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": 89,
+      "slug": "uzd-cherevnoi-porozhnyny-pidhotovka",
+      "title": "УЗД черевної порожнини: підготовка та межі дослідження",
+      "seo_title": "УЗД черевної порожнини: підготовка та межі дослідження",
+      "meta_description": "Що показує УЗД печінки, жовчного міхура й підшлункової, чи потрібне голодування та чому нормальний результат не пояснює всі причини болю.",
+      "primary_query": "УЗД черевної порожнини",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/uzd-cherevnoyi-porozhnyny/",
+      "service_label": "УЗД черевної порожнини",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "abdo",
+        "pelvic"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/uzd-cherevnoi-porozhnyny-pidhotovka/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 247,
+      "article_word_count": 316,
+      "related_article_ids": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": 90,
+      "slug": "uzd-nyrok-zalyshkova-secha",
+      "title": "УЗД нирок і сечового міхура: навіщо вимірюють залишкову сечу",
+      "seo_title": "УЗД нирок і сечового міхура: навіщо вимірюють залишкову сечу",
+      "meta_description": "УЗД сечовидільної системи допомагає оцінити структури та спорожнення міхура. Пояснюємо підготовку, залишкову сечу й межі діагностики каменів.",
+      "primary_query": "УЗД нирок і сечового міхура",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/uzd-sechovydilnoyi-systemy/",
+      "service_label": "УЗД сечовидільної системи",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "retention",
+        "stones"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/uzd-nyrok-zalyshkova-secha/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 243,
+      "article_word_count": 312,
+      "related_article_ids": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": 91,
+      "slug": "ekho-sertsia-uzd",
+      "title": "Ехо серця: що показує УЗД і чим відрізняється від ЕКГ",
+      "seo_title": "Ехо серця: що показує УЗД і чим відрізняється від ЕКГ",
+      "meta_description": "Ехокардіографія оцінює будову та роботу серця. Пояснюємо клапани, фракцію викиду, межі дослідження й підготовку до УЗД серця у Києві.",
+      "primary_query": "Ехо серця",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/uzd-serdczya/",
+      "service_label": "УЗД серця",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "echo"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/ekho-sertsia-uzd/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 234,
+      "article_word_count": 298,
+      "related_article_ids": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": 92,
+      "slug": "uzd-ven-nih-tromboz",
+      "title": "УЗД вен ніг: коли потрібно виключити тромбоз",
+      "seo_title": "УЗД вен ніг: коли потрібно виключити тромбоз",
+      "meta_description": "Однобічний набряк і біль у нозі потребують швидкої оцінки. Пояснюємо роль дуплексного УЗД, відмінність від обстеження артерій і термінові симптоми.",
+      "primary_query": "УЗД вен ніг",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/dopler-nizhnih-konechnostej/",
+      "service_label": "Доплерографія нижніх кінцівок",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "dvt"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/uzd-ven-nih-tromboz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 247,
+      "article_word_count": 314,
+      "related_article_ids": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": 93,
+      "slug": "uzd-kulshovykh-suhlobiv-nemovliaty",
+      "title": "УЗД кульшових суглобів немовляти: коли його призначають",
+      "seo_title": "УЗД кульшових суглобів немовляти: коли його призначають",
+      "meta_description": "Для чого немовляті УЗД кульшових суглобів, які фактори ризику враховують і чому результат потрібно оцінювати разом із педіатром або ортопедом.",
+      "primary_query": "УЗД кульшових суглобів немовляти",
+      "category": "УЗД",
+      "category_slug": "uzd",
+      "service_url": "https://hclinic.com.ua/dytyache-uzd/",
+      "service_label": "Дитяче УЗД ( 0-16 років) від 450 грн",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Доросла та дитяча ультразвукова діагностика",
+      "sources": [
+        "hips"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/uzd-kulshovykh-suhlobiv-nemovliaty/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 240,
+      "article_word_count": 313,
+      "related_article_ids": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": 94,
+      "slug": "vroslyi-nihot-likuvannia",
+      "title": "Врослий ніготь: коли обробки недостатньо",
+      "seo_title": "Врослий ніготь: коли обробки недостатньо",
+      "meta_description": "Біль, почервоніння й набряк біля нігтя можуть бути ознаками вростання. Пояснюємо допомогу подолога, показання до лікаря та профілактику повторення.",
+      "primary_query": "Врослий ніготь",
+      "category": "Подологія",
+      "category_slug": "podologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-vroslogo-nigtya/",
+      "service_label": "Лікування врослого нігтя",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп",
+      "sources": [
+        "ingrown",
+        "diabetic"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/vroslyi-nihot-likuvannia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 231,
+      "article_word_count": 302,
+      "related_article_ids": [
+        95,
+        96
+      ]
+    },
+    {
+      "id": 95,
+      "slug": "mozoli-natoptyshi",
+      "title": "Мозолі й натоптиші: чому вони повертаються після видалення",
+      "seo_title": "Мозолі й натоптиші: чому вони повертаються після видалення",
+      "meta_description": "Болісні ущільнення стопи часто пов’язані з тиском. Пояснюємо обробку, розвантаження, вибір взуття та ситуації, коли потрібен лікар.",
+      "primary_query": "Мозолі й натоптиші",
+      "category": "Подологія",
+      "category_slug": "podologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-mozoliv-ta-natoptyshiv/",
+      "service_label": "Лікування мозолів та натоптишів",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп",
+      "sources": [
+        "corn",
+        "diabetic"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/mozoli-natoptyshi/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 238,
+      "article_word_count": 311,
+      "related_article_ids": [
+        94,
+        96
+      ]
+    },
+    {
+      "id": 96,
+      "slug": "hrybok-nihtiv-analiz",
+      "title": "Грибок нігтів: чому лікування починають із підтвердження",
+      "seo_title": "Грибок нігтів: чому лікування починають із підтвердження",
+      "meta_description": "Жовтий або потовщений ніготь не завжди уражений грибком. Пояснюємо аналіз, вибір лікування, роль подологічної обробки та строки відростання.",
+      "primary_query": "Грибок нігтів",
+      "category": "Подологія",
+      "category_slug": "podologiya",
+      "service_url": "https://hclinic.com.ua/likuvannya-grybka/",
+      "service_label": "Лікування грибка (грибкові ураження шкіри)",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп",
+      "sources": [
+        "fungalnail",
+        "onycholysis"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/hrybok-nihtiv-analiz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 238,
+      "article_word_count": 309,
+      "related_article_ids": [
+        94,
+        95
+      ]
+    },
+    {
+      "id": 97,
+      "slug": "onikholizys-nihot-vidsharovuietsia",
+      "title": "Ніготь відшаровується: що таке оніхолізис",
+      "seo_title": "Ніготь відшаровується: що таке оніхолізис",
+      "meta_description": "Відшарування нігтя може виникати після травми, покриття або через захворювання. Пояснюємо діагностику, догляд і роль подологічної обробки.",
+      "primary_query": "Ніготь відшаровується",
+      "category": "Подологія",
+      "category_slug": "podologiya",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "service_label": "Подологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп",
+      "sources": [
+        "onycholysis",
+        "fungalnail"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/onikholizys-nihot-vidsharovuietsia/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 238,
+      "article_word_count": 305,
+      "related_article_ids": [
+        94,
+        95
+      ]
+    },
+    {
+      "id": 98,
+      "slug": "trishchyny-na-piatakh",
+      "title": "Тріщини на п’ятах: коли домашнього крему недостатньо",
+      "seo_title": "Тріщини на п’ятах: коли домашнього крему недостатньо",
+      "meta_description": "Глибокі тріщини стоп можуть боліти й інфікуватися. Пояснюємо причини, професійну обробку, догляд і особливості допомоги при діабеті.",
+      "primary_query": "Тріщини на п’ятах",
+      "category": "Подологія",
+      "category_slug": "podologiya",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "service_label": "Подологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп",
+      "sources": [
+        "heel",
+        "diabetic"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/trishchyny-na-piatakh/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 229,
+      "article_word_count": 298,
+      "related_article_ids": [
+        94,
+        95
+      ]
+    },
+    {
+      "id": 99,
+      "slug": "dohliad-za-stopamy-pry-diabeti",
+      "title": "Догляд за стопами при діабеті: коли потрібен лікар, а коли подолог",
+      "seo_title": "Догляд за стопами при діабеті: коли потрібен лікар, а коли подолог",
+      "meta_description": "При діабеті дрібна ранка стопи може мати серйозні наслідки. Пояснюємо щоденний огляд, безпечний догляд і симптоми для термінового звернення.",
+      "primary_query": "Догляд за стопами при діабеті",
+      "category": "Подологія",
+      "category_slug": "podologiya",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "service_label": "Подологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп",
+      "sources": [
+        "diabetic",
+        "ingrown"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/dohliad-za-stopamy-pry-diabeti/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 238,
+      "article_word_count": 307,
+      "related_article_ids": [
+        94,
+        95
+      ]
+    },
+    {
+      "id": 100,
+      "slug": "potovshchenyi-nihot-onikhohryfoz",
+      "title": "Потовщений деформований ніготь: як допомагає подолог",
+      "seo_title": "Потовщений деформований ніготь: як допомагає подолог",
+      "meta_description": "Дуже товстий або викривлений ніготь може бути оніхогрифозом. Пояснюємо причини, перевірку грибка, професійну обробку та подальший догляд.",
+      "primary_query": "Потовщений деформований ніготь",
+      "category": "Подологія",
+      "category_slug": "podologiya",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "service_label": "Подологія",
+      "booking_url": "https://hclinic.com.ua/contact/#fluentform_3",
+      "price_url": "https://hclinic.com.ua/zini/",
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп",
+      "sources": [
+        "thicknail",
+        "fungalnail"
+      ],
+      "proposed_static_url": "https://hclinic.com.ua/blog/potovshchenyi-nihot-onikhohryfoz/",
+      "editorial_status": "Підготовлено; перед публікацією потрібне погодження медичним редактором",
+      "draft_created": "2026-10-15",
+      "medical_reviewer": null,
+      "wordpress_status": "draft",
+      "core_word_count": 252,
+      "article_word_count": 319,
+      "related_article_ids": [
+        94,
+        95
+      ]
+    }
+  ]
+}

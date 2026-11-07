@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Біль унизу живота: коли можливе запалення органів малого таза",
+  "description": "Аднексит та інші запальні захворювання малого таза потребують своєчасної оцінки. Пояснюємо симптоми, обстеження та ситуації для невідкладної допомоги.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Біль унизу живота",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+    "https://www.nhs.uk/conditions/endometriosis/"
+  ]
+}

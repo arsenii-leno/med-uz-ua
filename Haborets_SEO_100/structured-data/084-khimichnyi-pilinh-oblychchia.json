@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Хімічний пілінг: як обрати глибину і не отримати опік",
+  "description": "Пілінги відрізняються за глибиною та ризиками. Пояснюємо показання, підготовку, догляд і чому сильне лущення не є головним показником ефективності.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Хімічний пілінг",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-faqs",
+    "https://www.nhs.uk/conditions/acne/treatment/"
+  ]
+}

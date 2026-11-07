@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Пайпель-біопсія ендометрію: підготовка, відчуття та результат",
+  "description": "Для чого беруть зразок ендометрію, що повідомити лікарю перед пайпель-біопсією, які відчуття можливі та коли потрібен контроль після процедури.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Пайпель-біопсія ендометрію",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/endometrial-hyperplasia/",
+    "https://www.nhs.uk/tests-and-treatments/colposcopy/"
+  ]
+}

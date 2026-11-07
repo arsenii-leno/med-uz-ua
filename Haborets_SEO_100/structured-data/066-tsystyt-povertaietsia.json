@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Цистит повторюється: що перевірити перед новим антибіотиком",
+  "description": "Печіння й часті позиви можуть бути циститом, але повторні епізоди потребують уточнення. Пояснюємо роль посіву, профілактики та тривожні симптоми.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Цистит повторюється",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases"
+  ]
+}

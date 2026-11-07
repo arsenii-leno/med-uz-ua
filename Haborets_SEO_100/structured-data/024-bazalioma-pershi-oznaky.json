@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Базаліома: ранні ознаки та правильний маршрут лікування",
+  "description": "Ранка, яка не загоюється, або вузлик із повторною кірочкою потребують огляду. Пояснюємо діагностику базаліоми, біопсію та вибір лікування.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Базаліома",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/basal-cell-carcinoma",
+    "https://dermnetnz.org/topics/skin-biopsy"
+  ]
+}

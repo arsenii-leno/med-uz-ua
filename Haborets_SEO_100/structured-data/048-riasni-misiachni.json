@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Рясні місячні: коли перевіряти анемію та причину кровотечі",
+  "description": "Рясні менструації можуть спричиняти дефіцит заліза. Пояснюємо ознаки значної крововтрати, обстеження та симптоми, з якими потрібна термінова допомога.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Рясні місячні",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/heavy-periods/",
+    "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/endometrial-hyperplasia/"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Камені в нирках: які симптоми небезпечні та як запобігати повторенню",
+  "description": "Камінь на УЗД не завжди потребує однакового лікування. Пояснюємо ниркову кольку, тривожні ознаки, обстеження та індивідуальну профілактику.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Камені в нирках",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis"
+  ]
+}

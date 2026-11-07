@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Пієлонефрит: температура і біль у боці потребують швидкої оцінки",
+  "description": "Інфекція нирки може починатися з гарячки, болю в боці й сечових симптомів. Пояснюємо терміновість, обстеження та чому домашнього прогрівання недостатньо.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Пієлонефрит",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Біоревіталізація: що уточнити про препарат і очікуваний ефект",
+  "description": "Під назвою біоревіталізації пропонують різні ін’єкційні засоби. Пояснюємо вибір, межі очікувань, ризики та питання до косметолога перед курсом.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Біоревіталізація",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers"
+  ]
+}

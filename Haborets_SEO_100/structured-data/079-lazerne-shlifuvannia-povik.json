@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Лазерне шліфування повік: можливості та межі методу",
+  "description": "Лазерна процедура для повік не замінює будь-яку блефаропластику. Пояснюємо оцінку зморшок, надлишку шкіри, захист очей та ризики відновлення.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Лазерне шліфування повік",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.mayoclinic.org/tests-procedures/laser-resurfacing/about/pac-20385114"
+  ]
+}

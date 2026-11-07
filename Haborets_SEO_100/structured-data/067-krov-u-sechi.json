@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Кров у сечі: чому перевірка потрібна навіть без болю",
+  "description": "Видима кров або еритроцити в аналізі сечі потребують оцінки. Пояснюємо можливі причини, обстеження та коли звертатися по невідкладну допомогу.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Кров у сечі",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/hematuria-blood-urine",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults"
+  ]
+}

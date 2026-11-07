@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "УЗД кульшових суглобів немовляти: коли його призначають",
+  "description": "Для чого немовляті УЗД кульшових суглобів, які фактори ризику враховують і чому результат потрібно оцінювати разом із педіатром або ортопедом.",
+  "inLanguage": "uk-UA",
+  "articleSection": "УЗД",
+  "dateCreated": "2026-10-15",
+  "keywords": "УЗД кульшових суглобів немовляти",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/"
+  ]
+}

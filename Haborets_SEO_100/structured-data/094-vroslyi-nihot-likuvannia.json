@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Врослий ніготь: коли обробки недостатньо",
+  "description": "Біль, почервоніння й набряк біля нігтя можуть бути ознаками вростання. Пояснюємо допомогу подолога, показання до лікаря та профілактику повторення.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Подологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Врослий ніготь",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/ingrown-toenail/",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Кольпоскопія: як підготуватися і що означає результат",
+  "description": "Коли призначають кольпоскопію, як проходить огляд шийки матки, навіщо беруть біопсію та які обмеження можливі після процедури.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Кольпоскопія",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/tests-and-treatments/colposcopy/",
+    "https://www.nhs.uk/conditions/cervical-screening/"
+  ]
+}

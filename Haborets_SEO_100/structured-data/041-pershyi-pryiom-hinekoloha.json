@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Перший прийом гінеколога: що підготувати та які обстеження потрібні",
+  "description": "Як підготуватися до гінеколога, що взяти на прийом і чи завжди потрібні УЗД та аналізи. Консультація в Haborets Clinic у Києві за записом.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Перший прийом гінеколога",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/cervical-screening/",
+    "https://www.nhs.uk/tests-and-treatments/colposcopy/"
+  ]
+}

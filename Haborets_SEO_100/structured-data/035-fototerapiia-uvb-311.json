@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Фототерапія UVB 311 нм: кому підходить і як проходить курс",
+  "description": "Що таке вузькосмугова UVB-фототерапія, при яких захворюваннях її застосовують, як контролюють дозу та чому вона відрізняється від солярію.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Фототерапія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Фототерапія UVB 311 нм",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.bad.org.uk/pils/phototherapy-nb-uvb",
+    "https://www.newcastle-hospitals.nhs.uk/services/dermatology/patient-dermatology-information-leaflets/narrowband-ultraviolet-b-uvb-treatment/"
+  ]
+}

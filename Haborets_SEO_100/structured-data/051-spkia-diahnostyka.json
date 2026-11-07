@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "СПКЯ: чому одного УЗД недостатньо для діагнозу",
+  "description": "Нерегулярний цикл, акне й зміни яєчників можуть потребувати оцінки СПКЯ. Пояснюємо діагностику, метаболічні ризики та вибір лікування за вашою метою.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "СПКЯ",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.monash.edu/medicine/mchri/pcos/guideline",
+    "https://www.nhs.uk/conditions/irregular-periods/"
+  ]
+}

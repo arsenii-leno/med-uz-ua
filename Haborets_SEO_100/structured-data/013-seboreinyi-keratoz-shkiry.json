@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Себорейний кератоз: чим вікова бляшка відрізняється від родимки",
+  "description": "Шорстка коричнева бляшка може бути себорейним кератозом. Пояснюємо ознаки, діагностику, показання до видалення та догляд після процедури.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Себорейний кератоз",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/seborrhoeic-keratosis",
+    "https://dermnetnz.org/topics/skin-biopsy"
+  ]
+}

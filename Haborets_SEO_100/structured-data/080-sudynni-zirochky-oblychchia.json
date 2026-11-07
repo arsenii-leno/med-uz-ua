@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Судинні зірочки на обличчі: що потрібно знати перед видаленням",
+  "description": "Видимі судини на носі й щоках можуть потребувати лазерної корекції. Пояснюємо діагностику, роль розацеа, підготовку та можливі повторні процедури.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Судинні зірочки на обличчі",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/diseases/rosacea/treatment/lasers-lights"
+  ]
+}

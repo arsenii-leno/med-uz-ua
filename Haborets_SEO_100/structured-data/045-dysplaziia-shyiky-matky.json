@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Дисплазія шийки матки: чому лікування залежить від ступеня змін",
+  "description": "Дисплазія шийки матки не дорівнює раку. Пояснюємо роль біопсії, спостереження й лікування та чому рішення не приймають лише за словом «ерозія».",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Дисплазія шийки матки",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/tests-and-treatments/colposcopy/",
+    "https://www.cdc.gov/std/treatment-guidelines/hpv.htm"
+  ]
+}

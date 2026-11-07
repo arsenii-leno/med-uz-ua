@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Потовщений деформований ніготь: як допомагає подолог",
+  "description": "Дуже товстий або викривлений ніготь може бути оніхогрифозом. Пояснюємо причини, перевірку грибка, професійну обробку та подальший догляд.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Подологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Потовщений деформований ніготь",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/onychogryphosis",
+    "https://www.nhs.uk/conditions/fungal-nail-infection/"
+  ]
+}

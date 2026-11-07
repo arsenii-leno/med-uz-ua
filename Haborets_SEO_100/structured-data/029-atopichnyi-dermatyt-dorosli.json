@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Атопічний дерматит у дорослих: як контролювати загострення",
+  "description": "Атопічний дерматит може турбувати й дорослих. Пояснюємо щоденний догляд, протизапальне лікування, показання до фототерапії та тривожні симптоми.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Атопічний дерматит у дорослих",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/atopic-eczema/",
+    "https://www.bad.org.uk/pils/phototherapy-nb-uvb"
+  ]
+}

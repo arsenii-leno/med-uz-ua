@@ -1,0 +1,807 @@
+{
+  "verified_on": "2026-10-15",
+  "clinic_contact_url": "https://hclinic.com.ua/contact/",
+  "price_url": "https://hclinic.com.ua/zini/",
+  "mapping": [
+    {
+      "article_id": 1,
+      "title": "Дерматоскопія родимок: кому потрібна і що показує огляд",
+      "service": "Дерматоскопія",
+      "service_url": "https://hclinic.com.ua/dermatoskopiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 2,
+      "title": "Родимка змінилася: які ознаки потребують огляду",
+      "service": "Дерматоскопія",
+      "service_url": "https://hclinic.com.ua/dermatoskopiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 3,
+      "title": "Зачепили родимку: що робити при травмі та кровотечі",
+      "service": "Дерматоскопія",
+      "service_url": "https://hclinic.com.ua/dermatoskopiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 4,
+      "title": "Видалення родимки: як обирають метод і коли потрібна гістологія",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 5,
+      "title": "Родимка на обличчі: як планувати видалення і зменшити ризик рубця",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 6,
+      "title": "Гістологія після видалення утворення: що показує аналіз",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 7,
+      "title": "Папіломи на тілі: чому не кожен виріст означає ВПЛ",
+      "service": "Видалення папілом",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 8,
+      "title": "Папіломи на шиї: що робити, якщо їх натирає одяг",
+      "service": "Видалення папілом",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 9,
+      "title": "Папілома на повіці: чому потрібен особливий підхід",
+      "service": "Видалення папілом",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 10,
+      "title": "Видалення багатьох папілом: як порівняти ціни й підготуватися",
+      "service": "Видалення папілом",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 11,
+      "title": "Червоні цятки на тілі: що таке вишневі ангіоми",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 12,
+      "title": "Червоне утворення кровить: коли потрібне видалення",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 13,
+      "title": "Себорейний кератоз: чим вікова бляшка відрізняється від родимки",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 14,
+      "title": "Актинічний кератоз: чому шорстку пляму після сонця варто перевірити",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 15,
+      "title": "Видалення бородавок азотом: як проходить кріотерапія",
+      "service": "Видалення бородавок азотом",
+      "service_url": "https://hclinic.com.ua/vydalennya-borodavok-azotom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 16,
+      "title": "Бородавка чи стрижневий мозоль: чому лікування різне",
+      "service": "Видалення бородавок на ногах азотом",
+      "service_url": "https://hclinic.com.ua/vydalennya-borodavok-na-nogah-azotom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 17,
+      "title": "Бородавки повертаються: коли потрібно змінювати план лікування",
+      "service": "Видалення бородавок азотом",
+      "service_url": "https://hclinic.com.ua/vydalennya-borodavok-azotom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 18,
+      "title": "Контагіозний молюск: коли спостерігати, а коли лікувати",
+      "service": "Дерматологія",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 19,
+      "title": "Видалення кондилом: що змінює процедура і чого вона не гарантує",
+      "service": "Видалення кондилом",
+      "service_url": "https://hclinic.com.ua/vydalennya-kondylom/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 20,
+      "title": "Ксантелазми на повіках: видалення та перевірка холестерину",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 21,
+      "title": "Міліуми: чому білі цятки на обличчі не варто видавлювати",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 22,
+      "title": "Гіперплазія сальних залоз: жовтуваті горбики на обличчі",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 23,
+      "title": "Піогенна гранульома: вузлик, який швидко росте й легко кровить",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 24,
+      "title": "Базаліома: ранні ознаки та правильний маршрут лікування",
+      "service": "Дерматоонколог - Перепелиця Олександр Петрович",
+      "service_url": "https://hclinic.com.ua/perepelicya-oleksandr-petrovich/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 25,
+      "title": "Догляд після видалення новоутворення: що допомагає загоєнню",
+      "service": "Видалення доброякісних новоутворень",
+      "service_url": "https://hclinic.com.ua/vydalennya-dobroyakisnyh-novoutvoren/",
+      "http_status": 200,
+      "price_section": "Послуги дерматоонколога; видалення новоутворень; гістологічне дослідження; знеболення"
+    },
+    {
+      "article_id": 26,
+      "title": "Акне у дорослих: коли догляду недостатньо",
+      "service": "Дерматологія",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 27,
+      "title": "Розацеа: чому обличчя червоніє і що справді потрібно лікувати",
+      "service": "Лікування розацеа",
+      "service_url": "https://hclinic.com.ua/likuvannya-rozaczea/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 28,
+      "title": "Екзема рук: що робити, коли шкіра сохне і тріскається",
+      "service": "Лікування екземи",
+      "service_url": "https://hclinic.com.ua/likuvannya-ekzemy/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 29,
+      "title": "Атопічний дерматит у дорослих: як контролювати загострення",
+      "service": "Лікування екземи",
+      "service_url": "https://hclinic.com.ua/likuvannya-ekzemy/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 30,
+      "title": "Псоріаз: як підібрати лікування і не пропустити ураження суглобів",
+      "service": "Лікування псоріазу",
+      "service_url": "https://hclinic.com.ua/likuvannya-psoriazu/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 31,
+      "title": "Псоріаз шкіри голови: чим відрізняється від лупи",
+      "service": "Лікування псоріазу",
+      "service_url": "https://hclinic.com.ua/likuvannya-psoriazu/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 32,
+      "title": "Вітіліго: що робити з білими плямами на шкірі",
+      "service": "Лікування вітіліго",
+      "service_url": "https://hclinic.com.ua/likuvannya-vitiligo/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 33,
+      "title": "Грибок шкіри чи дерматит: коли потрібен зішкріб",
+      "service": "Лікування мікозу",
+      "service_url": "https://hclinic.com.ua/likuvannya-mikozu/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 34,
+      "title": "Надмірна пітливість: коли це гіпергідроз і як його лікують",
+      "service": "Лікування гіпергідрозу",
+      "service_url": "https://hclinic.com.ua/gipergidroz/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 35,
+      "title": "Фототерапія UVB 311 нм: кому підходить і як проходить курс",
+      "service": "Фототерапія",
+      "service_url": "https://hclinic.com.ua/fototerapiya/",
+      "http_status": 200,
+      "price_section": "Фототерапія; фотопроба; локальне лікування окремих зон"
+    },
+    {
+      "article_id": 36,
+      "title": "Фототерапія при псоріазі: як оцінювати результат курсу",
+      "service": "Фототерапія",
+      "service_url": "https://hclinic.com.ua/fototerapiya/",
+      "http_status": 200,
+      "price_section": "Фототерапія; фотопроба; локальне лікування окремих зон"
+    },
+    {
+      "article_id": 37,
+      "title": "Фотопроба перед UVB: чому дозу не можна рахувати лише у хвилинах",
+      "service": "Фототерапія",
+      "service_url": "https://hclinic.com.ua/fototerapiya/",
+      "http_status": 200,
+      "price_section": "Фототерапія; фотопроба; локальне лікування окремих зон"
+    },
+    {
+      "article_id": 38,
+      "title": "Випадіння волосся: які питання вирішує консультація трихолога",
+      "service": "Дерматокосметологія",
+      "service_url": "https://hclinic.com.ua/dermatokosmetologiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 39,
+      "title": "Себорейний дерматит: чому лупа повертається",
+      "service": "Дерматологія",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 40,
+      "title": "Свербіж шкіри без висипу: з чого почати обстеження",
+      "service": "Дерматологія",
+      "service_url": "https://hclinic.com.ua/dermatologiya/",
+      "http_status": 200,
+      "price_section": "Послуги дерматовенеролога; консультація косметолога-трихолога"
+    },
+    {
+      "article_id": 41,
+      "title": "Перший прийом гінеколога: що підготувати та які обстеження потрібні",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 42,
+      "title": "ПАП-тест і тест на ВПЛ: у чому різниця",
+      "service": "Лікування шийки матки",
+      "service_url": "https://hclinic.com.ua/likuvannya-shyjky-matky/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 43,
+      "title": "ВПЛ високого ризику виявлено: що робити далі",
+      "service": "Лікування папіломавірусу",
+      "service_url": "https://hclinic.com.ua/likuvannya-papilomavirusu/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 44,
+      "title": "Кольпоскопія: як підготуватися і що означає результат",
+      "service": "Лікування шийки матки",
+      "service_url": "https://hclinic.com.ua/likuvannya-shyjky-matky/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 45,
+      "title": "Дисплазія шийки матки: чому лікування залежить від ступеня змін",
+      "service": "Лікування шийки матки",
+      "service_url": "https://hclinic.com.ua/likuvannya-shyjky-matky/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 46,
+      "title": "Кров після статевого акту: чому потрібен огляд гінеколога",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 47,
+      "title": "Нерегулярні місячні: які причини перевіряє гінеколог",
+      "service": "Лікування порушень менструального циклу",
+      "service_url": "https://hclinic.com.ua/likuvannya-porushen-menstrualnogo-czyklu/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 48,
+      "title": "Рясні місячні: коли перевіряти анемію та причину кровотечі",
+      "service": "Лікування порушень менструального циклу",
+      "service_url": "https://hclinic.com.ua/likuvannya-porushen-menstrualnogo-czyklu/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 49,
+      "title": "Болючі місячні: коли варто перевірити ендометріоз",
+      "service": "Лікування ендометріозу",
+      "service_url": "https://hclinic.com.ua/likuvannya-endometriozu/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 50,
+      "title": "Кіста яєчника на УЗД: коли можна спостерігати",
+      "service": "Лікування кісти яєчника",
+      "service_url": "https://hclinic.com.ua/likuvannya-kisty-yayechnyka/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 51,
+      "title": "СПКЯ: чому одного УЗД недостатньо для діагнозу",
+      "service": "Лікування дисфункції яєчників",
+      "service_url": "https://hclinic.com.ua/likuvannya-dysfunkcziyi-yayechnykiv/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 52,
+      "title": "Молочниця повертається: коли потрібно підтвердити діагноз",
+      "service": "Лікування молочниці",
+      "service_url": "https://hclinic.com.ua/likuvannya-molochnyczi/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 53,
+      "title": "Виділення з неприємним запахом: кандидоз чи бактеріальний вагіноз",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 54,
+      "title": "Біль унизу живота: коли можливе запалення органів малого таза",
+      "service": "Лікування аднекситу",
+      "service_url": "https://hclinic.com.ua/likuvannya-adneksytu/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 55,
+      "title": "Сухість піхви після менопаузи: які методи допомоги обговорити",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 56,
+      "title": "Нетримання сечі після пологів: з чого почати лікування",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 57,
+      "title": "Інтимне лазерне омолодження: що запитати про докази й альтернативи",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 58,
+      "title": "Гіперплазія ендометрію: чому УЗД і гістологія дають різну інформацію",
+      "service": "Гіперплазія ендометрію",
+      "service_url": "https://hclinic.com.ua/giperplaziya-endometriyu/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 59,
+      "title": "Пайпель-біопсія ендометрію: підготовка, відчуття та результат",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 60,
+      "title": "Аналізи на ІПСШ: як обрати потрібні тести без зайвих панелей",
+      "service": "Лікування захворювань, що передаються статевим шляхом",
+      "service_url": "https://hclinic.com.ua/likuvannya-zahvoryuvan-shho-peredayutsya-statevym-shlyahom/",
+      "http_status": 200,
+      "price_section": "Послуги з гінекології; УЗД малого таза; цитологія; кольпоскопія; біопсія"
+    },
+    {
+      "article_id": 61,
+      "title": "Консультація уролога: коли звертатися і що підготувати",
+      "service": "Урологія",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 62,
+      "title": "Слабкий струмінь сечі: коли причина не лише в простаті",
+      "service": "Урологія",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 63,
+      "title": "Нічні походи в туалет: чому це не завжди простата",
+      "service": "Урологія",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 64,
+      "title": "Аденома простати: коли потрібні ліки, а коли інша допомога",
+      "service": "Лікування аденоми передміхурової залози",
+      "service_url": "https://hclinic.com.ua/likuvannya-adenomy-peredmihurovoyi-zalozy/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 65,
+      "title": "Простатит і хронічний тазовий біль: чому антибіотики потрібні не завжди",
+      "service": "Лікування простатиту",
+      "service_url": "https://hclinic.com.ua/likuvannya-prostatytu/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 66,
+      "title": "Цистит повторюється: що перевірити перед новим антибіотиком",
+      "service": "Лікування циститу",
+      "service_url": "https://hclinic.com.ua/likuvannya-czystytu/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 67,
+      "title": "Кров у сечі: чому перевірка потрібна навіть без болю",
+      "service": "Урологія",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 68,
+      "title": "Пієлонефрит: температура і біль у боці потребують швидкої оцінки",
+      "service": "Лікування пієлонефриту",
+      "service_url": "https://hclinic.com.ua/likuvannya-piyelonefrytu/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 69,
+      "title": "Камені в нирках: які симптоми небезпечні та як запобігати повторенню",
+      "service": "Урологія",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 70,
+      "title": "Еректильна дисфункція: чому варто перевірити загальне здоров’я",
+      "service": "Лікування еректильної дисфункції",
+      "service_url": "https://hclinic.com.ua/likuvannya-erektylnoyi-dysfunkcziyi/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 71,
+      "title": "Баланопостит: чому почервоніння не завжди означає інфекцію",
+      "service": "Лікування баланіту та баланопоститу",
+      "service_url": "https://hclinic.com.ua/likuvannya-balanitu-ta-balanopostytu/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 72,
+      "title": "Фімоз у дорослого: коли потрібне лікування",
+      "service": "Лікування фімозу",
+      "service_url": "https://hclinic.com.ua/likuvannya-fimozu/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 73,
+      "title": "ПСА підвищений: чи означає це рак простати",
+      "service": "Урологія",
+      "service_url": "https://hclinic.com.ua/urologiya/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 74,
+      "title": "ТРУЗД простати: навіщо призначають і як підготуватися",
+      "service": "УЗД простати, сім’яних пухирців і яєчок",
+      "service_url": "https://hclinic.com.ua/uzd-prostaty-i-yayechok/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 75,
+      "title": "Вирости на статевому члені: кондиломи чи інша зміна",
+      "service": "Видалення папілом у зоні статевих органів урологом",
+      "service_url": "https://hclinic.com.ua/vydalennya-papilom-v-zoni-statevyh-organiv/",
+      "http_status": 200,
+      "price_section": "Послуги уролога; ТРУЗД; УЗД сечовидільної системи"
+    },
+    {
+      "article_id": 76,
+      "title": "CO2-шліфування обличчя: результат, відновлення та ризики",
+      "service": "Омолодження лазером",
+      "service_url": "https://hclinic.com.ua/omolozhenie-kozhi-s-pomoshhyu-lazera/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 77,
+      "title": "Рубці після акне: чому лазер підходить не для кожного типу",
+      "service": "Видалення рубців за допомогою лазера",
+      "service_url": "https://hclinic.com.ua/vydalennya-rubcziv-za-dopomogoyu-lazera-haborets-clinic/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 78,
+      "title": "Розтяжки на шкірі: що може змінити лазер",
+      "service": "Видалення стрій за допомогою лазера",
+      "service_url": "https://hclinic.com.ua/vydalennya-strij-za-dopomogoyu-lazera-haborets-clinic/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 79,
+      "title": "Лазерне шліфування повік: можливості та межі методу",
+      "service": "Лазерна Безопераційна Блефаропластика",
+      "service_url": "https://hclinic.com.ua/blefaroplastyka/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 80,
+      "title": "Судинні зірочки на обличчі: що потрібно знати перед видаленням",
+      "service": "Видалення судин",
+      "service_url": "https://hclinic.com.ua/udalenie-sosudistyh-defektov/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 81,
+      "title": "Ботулотоксин від зморшок: що важливо до першої процедури",
+      "service": "Уколи краси",
+      "service_url": "https://hclinic.com.ua/botox/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 82,
+      "title": "Філери гіалуронової кислоти: результат і ризики, про які потрібно знати",
+      "service": "Контурна пластика",
+      "service_url": "https://hclinic.com.ua/konturna-plastyka/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 83,
+      "title": "Біоревіталізація: що уточнити про препарат і очікуваний ефект",
+      "service": "Біоревіталізація",
+      "service_url": "https://hclinic.com.ua/biorevitalizacziya/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 84,
+      "title": "Хімічний пілінг: як обрати глибину і не отримати опік",
+      "service": "Дерматокосметологія",
+      "service_url": "https://hclinic.com.ua/dermatokosmetologiya/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 85,
+      "title": "Чистка обличчя при акне: коли вона доречна",
+      "service": "Дерматокосметологія",
+      "service_url": "https://hclinic.com.ua/dermatokosmetologiya/",
+      "http_status": 200,
+      "price_section": "Послуги косметолога; CO2-лазерна косметологія; дерматокосметологія"
+    },
+    {
+      "article_id": 86,
+      "title": "УЗД малого таза у жінок: день циклу й підготовка",
+      "service": "Гінекологія",
+      "service_url": "https://hclinic.com.ua/ginekologiya/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 87,
+      "title": "УЗД молочних залоз: коли потрібне і чому не замінює мамографію",
+      "service": "УЗД молочних залоз",
+      "service_url": "https://hclinic.com.ua/uzd-molochnyh-zaloz/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 88,
+      "title": "УЗД щитоподібної залози: що показують вузли й коли потрібна пункція",
+      "service": "УЗД щитоподібної залози",
+      "service_url": "https://hclinic.com.ua/uzd-shchytopodibnoyi-zalozy/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 89,
+      "title": "УЗД черевної порожнини: підготовка та межі дослідження",
+      "service": "УЗД черевної порожнини",
+      "service_url": "https://hclinic.com.ua/uzd-cherevnoyi-porozhnyny/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 90,
+      "title": "УЗД нирок і сечового міхура: навіщо вимірюють залишкову сечу",
+      "service": "УЗД сечовидільної системи",
+      "service_url": "https://hclinic.com.ua/uzd-sechovydilnoyi-systemy/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 91,
+      "title": "Ехо серця: що показує УЗД і чим відрізняється від ЕКГ",
+      "service": "УЗД серця",
+      "service_url": "https://hclinic.com.ua/uzd-serdczya/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 92,
+      "title": "УЗД вен ніг: коли потрібно виключити тромбоз",
+      "service": "Доплерографія нижніх кінцівок",
+      "service_url": "https://hclinic.com.ua/dopler-nizhnih-konechnostej/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 93,
+      "title": "УЗД кульшових суглобів немовляти: коли його призначають",
+      "service": "Дитяче УЗД ( 0-16 років) від 450 грн",
+      "service_url": "https://hclinic.com.ua/dytyache-uzd/",
+      "http_status": 200,
+      "price_section": "Доросла та дитяча ультразвукова діагностика"
+    },
+    {
+      "article_id": 94,
+      "title": "Врослий ніготь: коли обробки недостатньо",
+      "service": "Лікування врослого нігтя",
+      "service_url": "https://hclinic.com.ua/likuvannya-vroslogo-nigtya/",
+      "http_status": 200,
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп"
+    },
+    {
+      "article_id": 95,
+      "title": "Мозолі й натоптиші: чому вони повертаються після видалення",
+      "service": "Лікування мозолів та натоптишів",
+      "service_url": "https://hclinic.com.ua/likuvannya-mozoliv-ta-natoptyshiv/",
+      "http_status": 200,
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп"
+    },
+    {
+      "article_id": 96,
+      "title": "Грибок нігтів: чому лікування починають із підтвердження",
+      "service": "Лікування грибка (грибкові ураження шкіри)",
+      "service_url": "https://hclinic.com.ua/likuvannya-grybka/",
+      "http_status": 200,
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп"
+    },
+    {
+      "article_id": 97,
+      "title": "Ніготь відшаровується: що таке оніхолізис",
+      "service": "Подологія",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "http_status": 200,
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп"
+    },
+    {
+      "article_id": 98,
+      "title": "Тріщини на п’ятах: коли домашнього крему недостатньо",
+      "service": "Подологія",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "http_status": 200,
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп"
+    },
+    {
+      "article_id": 99,
+      "title": "Догляд за стопами при діабеті: коли потрібен лікар, а коли подолог",
+      "service": "Подологія",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "http_status": 200,
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп"
+    },
+    {
+      "article_id": 100,
+      "title": "Потовщений деформований ніготь: як допомагає подолог",
+      "service": "Подологія",
+      "service_url": "https://hclinic.com.ua/podologiya/",
+      "http_status": 200,
+      "price_section": "Послуги подолога; обробка нігтів і шкіри стоп"
+    }
+  ]
+}

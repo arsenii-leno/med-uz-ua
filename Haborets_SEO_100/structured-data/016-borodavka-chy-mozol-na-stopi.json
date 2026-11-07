@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Бородавка чи стрижневий мозоль: чому лікування різне",
+  "description": "Болюче ущільнення на підошві може бути бородавкою або мозолем. Пояснюємо відмінності, межі домашньої перевірки та вибір лікування в Києві.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Бородавка чи стрижневий мозоль",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "https://www.nhs.uk/conditions/corns-and-calluses/"
+  ]
+}

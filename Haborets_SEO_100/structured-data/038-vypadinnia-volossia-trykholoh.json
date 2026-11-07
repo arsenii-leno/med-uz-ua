@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Випадіння волосся: які питання вирішує консультація трихолога",
+  "description": "Волосся випадає або порідшало? Пояснюємо основні варіанти, показання до аналізів, тривожні ознаки та чому процедури обирають після діагностики.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Випадіння волосся",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/hair-loss/",
+    "https://dermnetnz.org/topics/scalp-psoriasis"
+  ]
+}

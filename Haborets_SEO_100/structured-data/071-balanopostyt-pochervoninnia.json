@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Баланопостит: чому почервоніння не завжди означає інфекцію",
+  "description": "Почервоніння, свербіж і набряк голівки або крайньої плоті потребують оцінки. Пояснюємо причини баланопоститу, аналізи та безпечний догляд.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Баланопостит",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/balanitis/",
+    "https://www.cdc.gov/std/treatment-guidelines/screening-recommendations.htm"
+  ]
+}

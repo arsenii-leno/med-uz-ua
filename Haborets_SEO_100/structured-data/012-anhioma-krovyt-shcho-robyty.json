@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Червоне утворення кровить: коли потрібне видалення",
+  "description": "Червоне утворення травмується або кровить без причини? Пояснюємо першу допомогу, можливі причини та коли необхідний огляд дерматоонколога.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Червоне утворення кровить",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/cherry-angioma",
+    "https://dermnetnz.org/topics/pyogenic-granuloma"
+  ]
+}

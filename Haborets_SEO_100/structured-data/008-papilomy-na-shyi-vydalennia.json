@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Папіломи на шиї: що робити, якщо їх натирає одяг",
+  "description": "Вирости на шиї чіпляються за ланцюжок або комір? Дізнайтеся, коли їх варто видаляти, як підготуватися і від чого залежить вартість процедури.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Папіломи на шиї",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/diseases/a-z/skin-tags",
+    "https://www.aad.org/public/diseases/a-z/mole-skin-tag-removal"
+  ]
+}

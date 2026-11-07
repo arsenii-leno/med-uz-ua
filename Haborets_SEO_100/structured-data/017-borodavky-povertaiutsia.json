@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Бородавки повертаються: коли потрібно змінювати план лікування",
+  "description": "Чому бородавка з’являється повторно після видалення, що перевірити при стійкому утворенні та як уникати травмування і поширення на інші ділянки.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Бородавки повертаються",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "https://dermnetnz.org/topics/cryotherapy"
+  ]
+}

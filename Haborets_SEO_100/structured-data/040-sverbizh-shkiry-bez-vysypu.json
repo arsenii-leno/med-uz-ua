@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Свербіж шкіри без висипу: з чого почати обстеження",
+  "description": "Постійний свербіж без помітного висипу потребує пошуку причини. Пояснюємо роль сухості шкіри, ліків, аналізів і симптоми для швидкого звернення.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Дерматологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Свербіж шкіри без висипу",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/itchy-skin/",
+    "https://www.nhs.uk/conditions/atopic-eczema/"
+  ]
+}

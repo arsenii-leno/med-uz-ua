@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Гіперплазія ендометрію: чому УЗД і гістологія дають різну інформацію",
+  "description": "Потовщений ендометрій на УЗД не є остаточним діагнозом. Пояснюємо гіперплазію, роль біопсії, атипії та подальшого спостереження.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Гіперплазія ендометрію",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/endometrial-hyperplasia/",
+    "https://www.nhs.uk/conditions/heavy-periods/"
+  ]
+}

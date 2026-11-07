@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Ніготь відшаровується: що таке оніхолізис",
+  "description": "Відшарування нігтя може виникати після травми, покриття або через захворювання. Пояснюємо діагностику, догляд і роль подологічної обробки.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Подологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Ніготь відшаровується",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/onycholysis",
+    "https://www.nhs.uk/conditions/fungal-nail-infection/"
+  ]
+}

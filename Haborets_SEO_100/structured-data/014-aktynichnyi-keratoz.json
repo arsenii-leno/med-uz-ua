@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Актинічний кератоз: чому шорстку пляму після сонця варто перевірити",
+  "description": "Шорстка ділянка на обличчі, вухах або кистях може бути актинічним кератозом. Пояснюємо ризики, діагностику й варіанти лікування у дерматолога.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Актинічний кератоз",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://dermnetnz.org/topics/actinic-keratosis",
+    "https://www.aad.org/public/diseases/skin-cancer/how-to-spot-skin-cancer"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Простатит і хронічний тазовий біль: чому антибіотики потрібні не завжди",
+  "description": "Біль у промежині не завжди спричинений бактеріальним простатитом. Пояснюємо відмінності, обстеження та небезпечні симптоми гострої інфекції.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Урологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Простатит і хронічний тазовий біль",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/prostatitis-inflammation-prostate",
+    "https://www.niddk.nih.gov/health-information/urologic-diseases"
+  ]
+}

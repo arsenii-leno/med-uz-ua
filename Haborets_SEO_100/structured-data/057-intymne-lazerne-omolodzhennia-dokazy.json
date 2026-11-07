@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Інтимне лазерне омолодження: що запитати про докази й альтернативи",
+  "description": "Розбираємо, що означає назва «інтимне омолодження», які обмеження має вагінальний лазер та як обрати допомогу при сухості або нетриманні.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Інтимне лазерне омолодження",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nice.org.uk/guidance/htg582/chapter/1-Recommendations",
+    "https://www.nice.org.uk/guidance/htg581/chapter/1-Recommendations"
+  ]
+}

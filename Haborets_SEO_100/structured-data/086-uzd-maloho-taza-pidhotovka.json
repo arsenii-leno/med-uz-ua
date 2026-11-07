@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "УЗД малого таза у жінок: день циклу й підготовка",
+  "description": "Як підготуватися до трансабдомінального або трансвагінального УЗД, чи потрібен наповнений міхур і чому день циклу залежить від мети обстеження.",
+  "inLanguage": "uk-UA",
+  "articleSection": "УЗД",
+  "dateCreated": "2026-10-15",
+  "keywords": "УЗД малого таза у жінок",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.radiologyinfo.org/en/info/pelvus",
+    "https://www.nhs.uk/conditions/ovarian-cyst/"
+  ]
+}

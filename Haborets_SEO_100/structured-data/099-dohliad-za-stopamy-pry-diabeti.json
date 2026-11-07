@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Догляд за стопами при діабеті: коли потрібен лікар, а коли подолог",
+  "description": "При діабеті дрібна ранка стопи може мати серйозні наслідки. Пояснюємо щоденний огляд, безпечний догляд і симптоми для термінового звернення.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Подологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Догляд за стопами при діабеті",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+    "https://www.nhs.uk/conditions/ingrown-toenail/"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Ехо серця: що показує УЗД і чим відрізняється від ЕКГ",
+  "description": "Ехокардіографія оцінює будову та роботу серця. Пояснюємо клапани, фракцію викиду, межі дослідження й підготовку до УЗД серця у Києві.",
+  "inLanguage": "uk-UA",
+  "articleSection": "УЗД",
+  "dateCreated": "2026-10-15",
+  "keywords": "Ехо серця",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/tests-and-treatments/echocardiogram/"
+  ]
+}

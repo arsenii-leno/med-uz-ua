@@ -25,7 +25,7 @@ export type ArticleEntry = CollectionEntry<"articles">;
  * structured data — that comes exclusively from an approved review record.
  */
 export const BLOG_EDITORIAL_POLICY = {
-  indexArticlesPendingReview: false,
+  indexArticlesPendingReview: true,
 } as const;
 
 const WORDS_PER_MINUTE = 180;

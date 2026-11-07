@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Родимка на обличчі: як планувати видалення і зменшити ризик рубця",
+  "description": "Видалення родимки на обличчі починається з діагностики. Пояснюємо вибір методу, можливі сліди, догляд і питання до дерматолога перед процедурою.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Новоутворення шкіри",
+  "dateCreated": "2026-10-15",
+  "keywords": "Родимка на обличчі",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/diseases/a-z/moles-overview",
+    "https://dermnetnz.org/topics/skin-biopsy"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Сухість піхви після менопаузи: які методи допомоги обговорити",
+  "description": "Сухість і біль під час близькості не потрібно терпіти. Пояснюємо огляд, зволожувальні засоби, місцеву терапію та обмеження лазерних процедур.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Гінекологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Сухість піхви після менопаузи",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.nhs.uk/conditions/vaginal-dryness/",
+    "https://www.nice.org.uk/guidance/htg582/chapter/1-Recommendations"
+  ]
+}

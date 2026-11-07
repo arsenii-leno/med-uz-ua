@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "УЗД щитоподібної залози: що показують вузли й коли потрібна пункція",
+  "description": "УЗД оцінює будову щитоподібної залози, а аналізи - її функцію. Пояснюємо вузли, ознаки ризику, показання до пункції та доцільність контролю.",
+  "inLanguage": "uk-UA",
+  "articleSection": "УЗД",
+  "dateCreated": "2026-10-15",
+  "keywords": "УЗД щитоподібної залози",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.radiologyinfo.org/en/info/us-thyroid"
+  ]
+}

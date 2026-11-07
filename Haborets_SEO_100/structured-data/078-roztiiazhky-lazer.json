@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Розтяжки на шкірі: що може змінити лазер",
+  "description": "Лазерна корекція може зменшити помітність стрій, але не гарантує повного зникнення. Пояснюємо вибір методу, підготовку та оцінку результату.",
+  "inLanguage": "uk-UA",
+  "articleSection": "Косметологія",
+  "dateCreated": "2026-10-15",
+  "keywords": "Розтяжки на шкірі",
+  "publisher": {
+    "@type": "MedicalClinic",
+    "name": "Haborets Clinic",
+    "url": "https://hclinic.com.ua/",
+    "telephone": "+380688681107",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Овруцька, 21",
+      "addressLocality": "Київ",
+      "addressCountry": "UA"
+    }
+  },
+  "citation": [
+    "https://www.aad.org/public/cosmetic/scars-stretch-marks/stretch-marks-why-appear",
+    "https://www.aad.org/public/cosmetic/scars-stretch-marks/laser-treatment-scar"
+  ]
+}
