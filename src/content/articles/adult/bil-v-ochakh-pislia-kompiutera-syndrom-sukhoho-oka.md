@@ -23,7 +23,12 @@ author:
   role: "Лікар-офтальмолог, засновниця клініки"
   url: "https://med.uz.ua/about/"
 medical_review:
-  status: pending
+  status: approved
+  reviewer:
+    name: "Мирослава Леньо"
+    role: "Лікар-офтальмолог, засновниця клініки"
+    url: "https://med.uz.ua/about/"
+  reviewed_at: 2026-11-07
 published_at: 2026-11-07
 condition:
   name: "Синдром сухого ока"
