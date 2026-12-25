@@ -1,4 +1,5 @@
 import {
+  MEDICAL_PRICE_ITEMS,
   MEDICAL_PRICE_LIST_META,
   type CanonicalMedicalPriceItem,
   type MedicalPriceId,
@@ -249,6 +250,23 @@ const localeTags: Readonly<Record<Locale, string>> = {
   hu: "hu-HU",
 };
 
+/** Service pages and summaries must quote the same tariff as the full list. */
+export function getMedicalPriceItem(id: MedicalPriceId): CanonicalMedicalPriceItem {
+  const item = MEDICAL_PRICE_ITEMS.find((entry) => entry.id === id);
+  if (!item) throw new Error(`Missing medical price item ${id}`);
+  return item;
+}
+
+export function formatMedicalStartingPrice(priceUah: number, locale: Locale): string {
+  const price = formatMedicalPrice(priceUah, locale);
+  return {
+    uk: `від ${price}`,
+    en: `from ${price}`,
+    sk: `od ${price}`,
+    hu: `${price}-tól`,
+  }[locale];
+}
+
 export function createMedicalPriceGroups(
   items: readonly CanonicalMedicalPriceItem[],
 ): readonly MedicalPriceGroup[] {
@@ -286,6 +304,9 @@ export function usesOfficialUkrainianNameFallback(_locale: Locale): boolean {
 }
 
 export function formatMedicalPrice(priceUah: number, locale: Locale): string {
+  if (locale === "uk") {
+    return `${new Intl.NumberFormat(localeTags.uk).format(priceUah)}\u00a0грн`;
+  }
   return new Intl.NumberFormat(localeTags[locale], {
     style: "currency",
     currency: MEDICAL_PRICE_LIST_META.currency,

@@ -47,23 +47,26 @@ const localeOptions = locales.map((candidateLocale) => ({
     {t(locale, "a11y.currentLanguage")}: {localeLabels[locale]}
   </span>
 
-  <details class="group relative sm:hidden">
+  <details class="group relative">
     <summary
-      class="focus-ring-primary inline-flex min-h-11 min-w-11 cursor-pointer list-none items-center justify-center rounded-lg border border-border bg-card px-2 text-[0.65rem] font-semibold tracking-[0.08em] text-primary transition-colors hover:bg-muted [&::-webkit-details-marker]:hidden"
+      class="focus-ring-primary inline-flex min-h-11 min-w-11 cursor-pointer list-none items-center justify-center gap-1 rounded-lg px-1.5 text-xs font-semibold tracking-[0.08em] text-primary transition-colors hover:bg-muted [&::-webkit-details-marker]:hidden"
     >
       <span aria-hidden="true">{localeShortLabels[locale]}</span>
+      <svg class="size-3.5 group-open:rotate-180" aria-hidden="true" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.7">
+        <path d="m3 6 5 5 5-5"/>
+      </svg>
       <span class="sr-only">
         {t(locale, "a11y.currentLanguage")}: {localeLabels[locale]}
       </span>
     </summary>
-    <div class="absolute right-0 top-[calc(100%+0.5rem)] z-50 min-w-40 border border-border bg-card p-1 shadow-concierge">
+    <div class="absolute right-0 top-[calc(100%+0.5rem)] z-50 min-w-40 rounded-xl border border-border bg-card p-1 shadow-concierge">
       <ul>
         {
           localeOptions.map((option) => (
             <li>
               <a
                 class:list={[
-                  "focus-ring-primary flex min-h-11 items-center px-3 text-sm font-medium transition-colors",
+                  "focus-ring-primary flex min-h-11 items-center rounded-lg px-3 text-sm font-medium transition-colors",
                   option.isCurrent
                     ? "bg-primary text-primary-foreground"
                     : "text-muted-foreground hover:bg-muted hover:text-primary",
@@ -82,32 +85,6 @@ const localeOptions = locales.map((candidateLocale) => ({
       </ul>
     </div>
   </details>
-
-  <ul class="hidden items-center rounded-lg border border-border bg-card p-0.5 sm:flex">
-    {
-      localeOptions.map((option) => (
-        <li>
-          <a
-            class:list={[
-              "focus-ring-primary inline-flex min-h-11 min-w-11 items-center justify-center rounded-md px-2 text-[0.65rem] font-semibold tracking-[0.08em] transition-colors",
-              option.isCurrent
-                ? "bg-primary text-primary-foreground"
-                : "text-muted-foreground hover:bg-muted hover:text-primary",
-            ]}
-            href={option.href}
-            data-locale-base-href={option.href.split("#", 1)[0]}
-            lang={option.locale}
-            hreflang={option.locale}
-            aria-current={option.isCurrent ? "page" : undefined}
-            title={localeLabels[option.locale]}
-          >
-            <span aria-hidden="true">{localeShortLabels[option.locale]}</span>
-            <span class="sr-only">{localeLabels[option.locale]}</span>
-          </a>
-        </li>
-      ))
-    }
-  </ul>
 </nav>
 
 <script>
@@ -132,6 +109,23 @@ const localeOptions = locales.map((candidateLocale) => ({
         }
       }
     };
+
+    const menu = switcher.querySelector("details");
+    const summary = menu?.querySelector("summary");
+    if (menu) {
+      document.addEventListener("click", (event) => {
+        if (event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
+      });
+      menu.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && menu.open) {
+          menu.open = false;
+          summary?.focus();
+        }
+      });
+      menu.addEventListener("focusout", (event) => {
+        if (event.relatedTarget instanceof Node && !menu.contains(event.relatedTarget)) menu.open = false;
+      });
+    }
 
     synchronizeHash();
     window.addEventListener("hashchange", synchronizeHash);

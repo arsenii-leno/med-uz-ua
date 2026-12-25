@@ -1,6 +1,8 @@
 ---
+import { clinicContact } from "../../lib/clinic";
 import {
   defaultLocale,
+  localizePath,
   t,
   type Locale,
 } from "../../lib/i18n";
@@ -31,65 +33,80 @@ const fieldErrorMessagesByLocale: Record<
     NAME_LENGTH: "Ім’я має містити від 2 до 80 символів.",
     NAME_FORMAT: "Використовуйте лише літери, пробіли, дефіси та апострофи.",
     PHONE_REQUIRED: "Вкажіть номер телефону.",
-    PHONE_LENGTH: "Номер телефону має містити від 8 до 15 цифр.",
-    PHONE_FORMAT: "Введіть український номер або міжнародний номер, що починається з +.",
-    PHONE_REPEATED: "Перевірте номер телефону: повторювані цифри не схожі на дійсний номер.",
+    PHONE_LENGTH: "Український номер має 10 цифр з початковим 0 або 12 із кодом +380. Для інших країн — 8–15 цифр.",
+    PHONE_FORMAT: "Введіть 10 цифр, починаючи з 0, або повний номер із кодом країни після +.",
+    PHONE_REPEATED: "Перевірте, чи правильно ви ввели цифри, які повторюються.",
   },
   en: {
     NAME_REQUIRED: "Enter your name.",
     NAME_LENGTH: "Your name must contain between 2 and 80 characters.",
     NAME_FORMAT: "Use letters, spaces, hyphens, and apostrophes only.",
     PHONE_REQUIRED: "Enter your phone number.",
-    PHONE_LENGTH: "The phone number must contain between 8 and 15 digits.",
-    PHONE_FORMAT: "Enter a Ukrainian number or an international number beginning with +.",
-    PHONE_REPEATED: "Check the phone number: repeated digits do not look valid.",
+    PHONE_LENGTH: "Use 10 digits starting with 0 or 12 digits including 380. For other countries, use 8–15 digits.",
+    PHONE_FORMAT: "Enter 10 digits starting with 0 or use + and the country code.",
+    PHONE_REPEATED: "Check the repeated digits in your phone number.",
   },
   hu: {
     NAME_REQUIRED: "Adja meg a nevét.",
     NAME_LENGTH: "A névnek 2–80 karakterből kell állnia.",
     NAME_FORMAT: "Csak betűket, szóközöket, kötőjeleket és aposztrófokat használjon.",
     PHONE_REQUIRED: "Adja meg a telefonszámát.",
-    PHONE_LENGTH: "A telefonszámnak 8–15 számjegyből kell állnia.",
-    PHONE_FORMAT: "Ukrán számot vagy + jellel kezdődő nemzetközi számot adjon meg.",
-    PHONE_REPEATED: "Ellenőrizze a telefonszámot: az ismétlődő számjegyek nem tűnnek érvényesnek.",
+    PHONE_LENGTH: "Ukrán szám esetén 0-val kezdve 10, +380-nal kezdve 12 számjegyet adjon meg. Más országok esetén 8–15 számjegyet.",
+    PHONE_FORMAT: "Adjon meg 10 számjegyet 0-val kezdve vagy írja be az országkódot a + jel után.",
+    PHONE_REPEATED: "Ellenőrizze az ismétlődő számjegyeket.",
   },
   sk: {
     NAME_REQUIRED: "Zadajte svoje meno.",
     NAME_LENGTH: "Meno musí obsahovať 2 až 80 znakov.",
     NAME_FORMAT: "Použite iba písmená, medzery, spojovníky a apostrofy.",
     PHONE_REQUIRED: "Zadajte svoje telefónne číslo.",
-    PHONE_LENGTH: "Telefónne číslo musí obsahovať 8 až 15 číslic.",
-    PHONE_FORMAT: "Zadajte ukrajinské číslo alebo medzinárodné číslo začínajúce znakom +.",
-    PHONE_REPEATED: "Skontrolujte telefónne číslo: opakované číslice nevyzerajú ako platné číslo.",
+    PHONE_LENGTH: "Ukrajinské číslo má 10 číslic od 0 alebo 12 číslic vrátane 380. Pre iné krajiny zadajte 8 až 15 číslic.",
+    PHONE_FORMAT: "Zadajte 10 číslic začínajúcich nulou alebo použite + a predvoľbu krajiny.",
+    PHONE_REPEATED: "Skontrolujte opakujúce sa číslice v telefónnom čísle.",
   },
 };
 
 const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
+const copy = {
+  uk: {
+    phoneHint: "Для номера за межами України додайте + і код країни.",
+    privacy: "Політика конфіденційності",
+  },
+  en: {
+    phoneHint: "For numbers outside Ukraine, include + and the country code.",
+    privacy: "Privacy policy",
+  },
+  hu: {
+    phoneHint: "Külföldi szám esetén a + jel után adja meg az országkódot.",
+    privacy: "Adatvédelmi tájékoztató",
+  },
+  sk: {
+    phoneHint: "Pri číslach mimo Ukrajiny uveďte + a predvoľbu krajiny.",
+    privacy: "Ochrana súkromia",
+  },
+}[locale];
+const inputClass =
+  "focus-ring-primary min-h-12 min-w-0 w-full scroll-my-28 rounded-lg border border-primary/50 bg-card px-3.5 py-3 text-base text-card-foreground transition-colors placeholder:text-muted-foreground focus:border-primary aria-invalid:border-danger";
 ---
 
 <section
   id="appointment-form"
-  class="scroll-mt-24 rounded-2xl border border-[#f2ebd9] bg-[#FDFBF7] p-6 text-card-foreground shadow-[0_8px_30px_rgb(243,235,217,0.35)] sm:scroll-mt-28 sm:p-8 lg:p-10"
+  class="min-w-0 scroll-mt-24 rounded-2xl border border-[#f2ebd9] bg-[#FDFBF7] p-5 text-card-foreground shadow-[0_8px_30px_rgb(6,44,48,0.06)] sm:scroll-mt-28 sm:p-8"
   tabindex="-1"
   aria-labelledby="appointment-panel-title"
 >
-  <header class="border-b border-[#f2ebd9] pb-7">
-    <p class="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-      {t(locale, "appointment.eyebrow")}
-    </p>
-    <h2 id="appointment-panel-title" class="mt-3 text-3xl font-medium leading-tight tracking-tight sm:text-4xl">
+  <header>
+    <h2 id="appointment-panel-title" class="text-balance text-3xl font-medium leading-tight tracking-tight text-primary sm:text-4xl">
       {t(locale, "appointment.title")}
     </h2>
-    <p class="mt-4 max-w-md text-sm leading-6 text-muted-foreground">
-      {t(locale, "appointment.description")}
-    </p>
   </header>
 
   <form
     id="appointment-request-form"
-    class="mt-8"
+    class="mt-2"
     method="post"
     action="/api/appointments"
+    hidden
     novalidate
     data-invalid-message={t(locale, "appointment.errorInvalid")}
     data-sending-message={t(locale, "appointment.sending")}
@@ -100,6 +117,9 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
     data-service-type={serviceType}
     data-content-id={contentId}
   >
+    <p class="mb-5 max-w-md text-base leading-6 text-muted-foreground">
+      {t(locale, "appointment.description")}
+    </p>
     <div
       class="pointer-events-none absolute -left-[10000px] h-px w-px overflow-hidden opacity-0"
       aria-hidden="true"
@@ -114,22 +134,24 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
       />
     </div>
 
-    <div class="grid gap-7">
-      <div class="grid gap-1.5">
+    <div class="grid gap-4">
+      <div class="grid min-w-0 gap-1.5">
         <label
-          class="text-xs font-semibold uppercase tracking-[0.14em] text-foreground/70"
+          class="text-base font-medium text-primary"
           for="appointment-name"
         >
           {t(locale, "appointment.nameLabel")}
         </label>
         <input
-          class="focus-ring-primary w-full rounded-none border-0 border-b border-foreground/50 bg-transparent px-0 py-3 text-base text-card-foreground outline-none transition-colors duration-200 placeholder:text-muted-foreground focus:border-primary focus:ring-0"
+          class={inputClass}
           id="appointment-name"
           name="name"
           type="text"
           minlength="2"
           maxlength="80"
           autocomplete="name"
+          autocapitalize="words"
+          enterkeyhint="next"
           placeholder={t(locale, "appointment.namePlaceholder")}
           aria-describedby="appointment-name-error"
           aria-invalid="false"
@@ -143,15 +165,15 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
         ></p>
       </div>
 
-      <div class="grid gap-1.5">
+      <div class="grid min-w-0 gap-1.5">
         <label
-          class="text-xs font-semibold uppercase tracking-[0.14em] text-foreground/70"
+          class="text-base font-medium text-primary"
           for="appointment-phone"
         >
           {t(locale, "appointment.phoneLabel")}
         </label>
         <input
-          class="focus-ring-primary w-full rounded-none border-0 border-b border-foreground/50 bg-transparent px-0 py-3 text-base text-card-foreground outline-none transition-colors duration-200 placeholder:text-muted-foreground focus:border-primary focus:ring-0"
+          class={inputClass}
           id="appointment-phone"
           name="phone"
           type="tel"
@@ -159,8 +181,9 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
           maxlength="40"
           autocomplete="tel"
           inputmode="tel"
+          enterkeyhint="send"
           placeholder={t(locale, "appointment.phonePlaceholder")}
-          aria-describedby="appointment-phone-error"
+          aria-describedby="appointment-phone-error appointment-phone-hint"
           aria-invalid="false"
           required
         />
@@ -170,10 +193,13 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
           data-field-error="phone"
           hidden
         ></p>
+        <p id="appointment-phone-hint" class="text-sm leading-5 text-muted-foreground">
+          {copy.phoneHint}
+        </p>
       </div>
 
       <button
-        class="focus-ring-primary mt-1 inline-flex min-h-13 w-full items-center justify-center rounded-lg bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground transition-colors duration-200 hover:bg-primary/90 disabled:cursor-wait disabled:opacity-60"
+        class="focus-ring-primary mt-1 inline-flex min-h-13 w-full scroll-my-28 items-center justify-center rounded-xl bg-primary px-4 py-3.5 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90 disabled:cursor-wait disabled:opacity-70"
         type="submit"
       >
         {t(locale, "appointment.submit")}
@@ -181,37 +207,68 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
     </div>
 
     <p
-      class="mt-5 text-sm leading-6 text-muted-foreground"
+      class="scroll-mt-28 scroll-mb-44 rounded-lg text-base leading-6 text-muted-foreground"
+      tabindex="-1"
       data-form-status
       data-state="idle"
       role="status"
       aria-live="polite"
       aria-atomic="true"
-      hidden
     ></p>
   </form>
+
+  <a
+    class="focus-ring-primary mt-4 flex min-h-12 flex-wrap items-center justify-center gap-x-2 rounded-xl border border-primary px-3 py-2 font-semibold text-primary hover:bg-muted"
+    href={clinicContact.phoneHref}
+    data-call-fallback
+    data-tracking-location="appointment_fallback"
+  >
+    {t(locale, "mobile.call")} <span class="whitespace-nowrap">{clinicContact.phoneDisplay}</span>
+  </a>
+  <div class="mt-3 text-center">
+    <a
+      class="focus-ring-primary inline-block py-1.5 text-sm text-muted-foreground underline underline-offset-4 hover:text-primary"
+      href={localizePath("/privacy", locale)}
+    >{copy.privacy}</a>
+  </div>
 </section>
 
 <script>
-  try {
-    const initParams = new URLSearchParams(window.location.search);
-    for (const k of [
-      "gclid",
-      "gbraid",
-      "wbraid",
-      "utm_source",
-      "utm_medium",
-      "utm_campaign",
-      "utm_term",
-      "utm_content",
-    ]) {
-      const v = initParams.get(k);
-      if (v) window.sessionStorage.setItem("med_" + k, v);
+  import { trackAppointmentError, trackAppointmentFormSuccess } from "../../lib/analytics";
+
+  // Metadata is optional. An oversized ad parameter must not invalidate a lead.
+  const params = new URLSearchParams(window.location.search);
+  function campaignValue(key: string, maxLength = 128): string | undefined {
+    const storageKey = `med_${key}`;
+    let value = params.get(key);
+    try {
+      if (!value) value = sessionStorage.getItem(storageKey);
+      else if (value.length <= maxLength) sessionStorage.setItem(storageKey, value);
+      else sessionStorage.removeItem(storageKey);
+    } catch {
+      // URL attribution still works when storage is unavailable.
     }
-  } catch {}
-  import {
-    trackAppointmentError,
-  } from "../../lib/analytics";
+    return value && value.length <= maxLength ? value : undefined;
+  }
+
+  const attribution = {
+    gclid: campaignValue("gclid", 256),
+    gbraid: campaignValue("gbraid", 256),
+    wbraid: campaignValue("wbraid", 256),
+    utmSource: campaignValue("utm_source"),
+    utmMedium: campaignValue("utm_medium"),
+    utmCampaign: campaignValue("utm_campaign"),
+    utmTerm: campaignValue("utm_term"),
+    utmContent: campaignValue("utm_content"),
+  };
+
+  function reportError(code: Parameters<typeof trackAppointmentError>[0]): void {
+    try {
+      trackAppointmentError(code);
+    } catch {
+      // Third-party tracking must never interfere with error recovery.
+    }
+  }
 
   const FIELD_ERROR_CODES = [
     "NAME_REQUIRED",
@@ -236,6 +293,9 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
 
   const form = document.querySelector<HTMLFormElement>(
     "#appointment-request-form",
+  );
+  const callFallback = document.querySelector<HTMLAnchorElement>(
+    "#appointment-form [data-call-fallback]",
   );
   const statusElement =
     form?.querySelector<HTMLElement>("[data-form-status]") ?? null;
@@ -282,32 +342,11 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
     }
 
     if (!isRecord(value)) return null;
-    const nameRequired = value.NAME_REQUIRED;
-    const nameLength = value.NAME_LENGTH;
-    const nameFormat = value.NAME_FORMAT;
-    const phoneRequired = value.PHONE_REQUIRED;
-    const phoneLength = value.PHONE_LENGTH;
-    const phoneFormat = value.PHONE_FORMAT;
-    const phoneRepeated = value.PHONE_REPEATED;
-    if (
-      typeof nameRequired !== "string" || nameRequired.length === 0 ||
-      typeof nameLength !== "string" || nameLength.length === 0 ||
-      typeof nameFormat !== "string" || nameFormat.length === 0 ||
-      typeof phoneRequired !== "string" || phoneRequired.length === 0 ||
-      typeof phoneLength !== "string" || phoneLength.length === 0 ||
-      typeof phoneFormat !== "string" || phoneFormat.length === 0 ||
-      typeof phoneRepeated !== "string" || phoneRepeated.length === 0
-    ) return null;
-
-    return {
-      NAME_REQUIRED: nameRequired,
-      NAME_LENGTH: nameLength,
-      NAME_FORMAT: nameFormat,
-      PHONE_REQUIRED: phoneRequired,
-      PHONE_LENGTH: phoneLength,
-      PHONE_FORMAT: phoneFormat,
-      PHONE_REPEATED: phoneRepeated,
-    };
+    for (const code of FIELD_ERROR_CODES) {
+      const message = value[code];
+      if (typeof message !== "string" || !message) return null;
+    }
+    return value as Record<FieldErrorCode, string>;
   }
 
   function isSuccessResponse(value: unknown): value is SuccessResponse {
@@ -404,24 +443,10 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
     return null;
   }
 
-  function showStatus(
-    message: string,
-    state: "pending" | "success" | "error",
-  ): void {
-    if (statusElement === null) return;
-    statusElement.textContent = message;
-    statusElement.dataset.state = state;
-    statusElement.hidden = false;
-
-    if (state === "success") {
-      statusElement.classList.add("med-form-success");
-    } else {
-      statusElement.classList.remove("med-form-success");
-    }
-  }
-
   if (
     form !== null &&
+    callFallback !== null &&
+    statusElement !== null &&
     submitButton !== null &&
     nameInput !== null &&
     phoneInput !== null &&
@@ -430,8 +455,6 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
     phoneError !== null &&
     form.dataset.appointmentBound !== "true"
   ) {
-    form.dataset.appointmentBound = "true";
-
     const defaultButtonText = submitButton.textContent ?? "";
     const invalidMessage = form.dataset.invalidMessage;
     const sendingMessage = form.dataset.sendingMessage;
@@ -462,6 +485,21 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
       throw new Error("APPOINTMENT_TRANSLATIONS_MISSING");
     }
 
+    const showStatus = (
+      message: string,
+      state: "idle" | "pending" | "success" | "error",
+      offerCall = false,
+    ): void => {
+      statusElement.dataset.state = state;
+      statusElement.textContent = message;
+      statusElement.classList.toggle("med-form-success", state === "success");
+      callFallback.hidden = !offerCall;
+      if (state === "success" || offerCall) {
+        statusElement.focus({ preventScroll: true });
+        statusElement.scrollIntoView({ block: "nearest" });
+      }
+    };
+
     const clearFieldError = (field: FieldName): void => {
       const input = fieldInputs[field];
       const errorElement = fieldErrorElements[field];
@@ -489,17 +527,25 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
     for (const field of ["name", "phone"] as const) {
       fieldInputs[field].addEventListener("input", () => {
         clearFieldError(field);
-        if (statusElement?.dataset.state === "error") {
-          statusElement.hidden = true;
-        }
+        if (statusElement.dataset.state !== "idle") showStatus("", "idle");
       });
     }
 
+    nameInput.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" && !event.isComposing && !phoneInput.value) {
+        event.preventDefault();
+        phoneInput.focus();
+      }
+    });
+
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
+      if (submitButton.disabled) return;
       clearAllFieldErrors();
 
       nameInput.value = normalizeName(nameInput.value);
+      // Phone numbers copied from contacts can contain non-breaking hyphens.
+      phoneInput.value = phoneInput.value.trim().replace(/[\u2010-\u2015\u2212]/g, "-");
       const clientErrors: FieldErrors = {};
       const nameCode = validateName(nameInput.value);
       const phoneCode = validatePhone(phoneInput.value);
@@ -515,7 +561,7 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
           if (code !== undefined) showFieldError(field, code);
         }
         showStatus(invalidMessage, "error");
-        trackAppointmentError("invalid_input");
+        reportError("invalid_input");
         fieldInputs[firstClientInvalidField].focus();
         return;
       }
@@ -528,32 +574,23 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
         Math.round(performance.now() - initializedAt),
       );
 
-      let gclid: string | undefined;
-      let gbraid: string | undefined;
-      let wbraid: string | undefined;
-      let utmSource: string | undefined;
-      let utmMedium: string | undefined;
-      let utmCampaign: string | undefined;
-      let utmTerm: string | undefined;
-      let utmContent: string | undefined;
-      try {
-        const urlParams = new URLSearchParams(window.location.search);
-        gclid = urlParams.get("gclid") ?? window.sessionStorage.getItem("med_gclid") ?? undefined;
-        gbraid = urlParams.get("gbraid") ?? window.sessionStorage.getItem("med_gbraid") ?? undefined;
-        wbraid = urlParams.get("wbraid") ?? window.sessionStorage.getItem("med_wbraid") ?? undefined;
-        utmSource = urlParams.get("utm_source") ?? window.sessionStorage.getItem("med_utm_source") ?? undefined;
-        utmMedium = urlParams.get("utm_medium") ?? window.sessionStorage.getItem("med_utm_medium") ?? undefined;
-        utmCampaign = urlParams.get("utm_campaign") ?? window.sessionStorage.getItem("med_utm_campaign") ?? undefined;
-        utmTerm = urlParams.get("utm_term") ?? window.sessionStorage.getItem("med_utm_term") ?? undefined;
-        utmContent = urlParams.get("utm_content") ?? window.sessionStorage.getItem("med_utm_content") ?? undefined;
-      } catch {}
+      const pagePath = window.location.pathname;
+      const payload = {
+        name, phone, website, elapsedMs,
+        pagePath: pagePath.length <= 256 ? pagePath : undefined,
+      };
+      let body = JSON.stringify({ ...payload, ...attribution });
+      // The endpoint's 4 KiB limit applies to UTF-8 bytes, not characters.
+      if (new TextEncoder().encode(body).length > 4096) body = JSON.stringify(payload);
 
-      const pagePath = typeof window !== "undefined" ? window.location.pathname : undefined;
-
+      nameInput.readOnly = true;
+      phoneInput.readOnly = true;
       submitButton.disabled = true;
       submitButton.textContent = sendingMessage;
       showStatus(pendingMessage, "pending");
 
+      const controller = new AbortController();
+      const timeout = window.setTimeout(() => controller.abort(), 20_000);
       let requestErrorCode: "request_failed" | "upstream_error" =
         "request_failed";
       try {
@@ -563,22 +600,10 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
             accept: "application/json",
             "content-type": "application/json",
           },
-          body: JSON.stringify({
-            name,
-            phone,
-            website,
-            elapsedMs,
-            gclid,
-            gbraid,
-            wbraid,
-            utmSource,
-            utmMedium,
-            utmCampaign,
-            utmTerm,
-            utmContent,
-            pagePath,
-          }),
+          body,
+          signal: controller.signal,
         });
+        if (response.status >= 500) requestErrorCode = "upstream_error";
         const responseBody: unknown = await response.json();
 
         if (response.status === 200 && isSuccessResponse(responseBody)) {
@@ -587,48 +612,12 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
           initializedAt = performance.now();
           showStatus(successMessage, "success");
 
-          const detectedService =
-            form.dataset.serviceType ||
-            (window.location.pathname.includes("/pediatric")
-              ? "pediatric"
-              : window.location.pathname.includes("/adult")
-                ? "adult"
-                : window.location.pathname.includes("/surgical")
-                  ? "surgical"
-                  : window.location.pathname.includes("/programs")
-                    ? "programs"
-                    : "general");
-
-          // Clean GTM event
-          const win = window as unknown as { dataLayer?: unknown[] };
-          win.dataLayer ??= [];
-          win.dataLayer.push({
-            event: "appointment_form_success",
-            form_id: "appointment_form",
-            form_name: "consultation_request",
-            service_type: detectedService,
-            page_location: window.location.href,
-            ...(form.dataset.contentId
-              ? { content_id: form.dataset.contentId }
-              : {}),
-          });
-
-          // WordPress CF7 compatibility
-          win.dataLayer.push({
-            event: "wpcf7mailsent",
-            form_id: "appointment_form",
-          });
-
+          // A broken GTM integration must never turn a successful request into a retry.
           try {
-            document.dispatchEvent(
-              new CustomEvent("wpcf7mailsent", {
-                bubbles: true,
-                detail: {
-                  status: "mail_sent",
-                  form_id: "appointment_form",
-                },
-              }),
-            );
+            trackAppointmentFormSuccess({
+              selectedService: form.dataset.serviceType,
+              contentId: form.dataset.contentId,
+            });
           } catch {}
 
           return;
@@ -636,7 +625,7 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
 
         if (response.status === 400) {
           const responseFieldErrors = readResponseFieldErrors(responseBody);
-          if (responseFieldErrors !== null) {
+          if (responseFieldErrors?.name || responseFieldErrors?.phone) {
             const firstServerInvalidField = (["name", "phone"] as const).find(
               (field) => responseFieldErrors[field] !== undefined,
             );
@@ -645,7 +634,7 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
               if (code !== undefined) showFieldError(field, code);
             }
             showStatus(invalidMessage, "error");
-            trackAppointmentError("invalid_input");
+            reportError("invalid_input");
             if (firstServerInvalidField !== undefined) {
               fieldInputs[firstServerInvalidField].focus();
             }
@@ -653,27 +642,43 @@ const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
           }
         }
 
-        if (response.status >= 500) requestErrorCode = "upstream_error";
-
         throw new Error("APPOINTMENT_REQUEST_FAILED");
       } catch {
-        showStatus(requestErrorMessage, "error");
-        trackAppointmentError(requestErrorCode);
+        showStatus(requestErrorMessage, "error", true);
+        reportError(requestErrorCode);
       } finally {
+        window.clearTimeout(timeout);
+        nameInput.readOnly = false;
+        phoneInput.readOnly = false;
         submitButton.disabled = false;
         submitButton.textContent = defaultButtonText;
       }
     });
 
+    // The endpoint only accepts JSON. Offer a direct call until JS is ready.
+    form.dataset.appointmentBound = "true";
+    callFallback.hidden = true;
+    form.hidden = false;
   }
 </script>
 
 <style>
+  [data-form-status]:not(:empty) {
+    margin-top: 1rem;
+    padding: 0.75rem;
+  }
+
   [data-form-status][data-state="success"] {
     color: var(--color-success);
+    background: #e8f5ed;
   }
 
   [data-form-status][data-state="error"] {
     color: var(--color-danger);
+    background: #fff1eb;
+  }
+
+  [data-field-error="phone"]:not([hidden]) + #appointment-phone-hint {
+    display: none;
   }
 </style>

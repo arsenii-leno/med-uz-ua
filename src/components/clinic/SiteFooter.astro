@@ -95,20 +95,23 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
         >
           <ClinicWordmark tone="ivory" />
         </a>
-        <p class="mt-3 max-w-xs text-xs uppercase leading-5 tracking-[0.16em] text-primary-foreground/50">
+        <p class="mt-3 max-w-xs text-xs uppercase leading-5 tracking-[0.16em] text-primary-foreground/70">
           {t(locale, "clinic.publicName")}
         </p>
         <p class="mt-5 max-w-sm text-sm leading-7 text-primary-foreground/65">
           {t(locale, "footer.tagline")}
         </p>
+        <p class="mt-5 text-sm font-semibold text-accent">{t(locale, "home.finalEyebrow")}</p>
+        <a class="inline-flex min-h-11 items-center font-serif text-2xl hover:underline" href={clinicContact.phoneHref} data-tracking-location="footer">
+          {clinicContact.phoneDisplay}
+        </a>
       </div>
 
       <div class="min-w-0 lg:col-span-2">
-        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/50">
-          {t(locale, "footer.contactHeading")}
+        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/70">
+          {legalConfig.shortLegalName}
         </h2>
         <address class="mt-5 text-sm not-italic leading-7 text-primary-foreground/75">
-          <span class="block">{legalConfig.legalName}</span>
           <span class="block">{legalConfig.taxIdLabel}: {legalConfig.taxId}</span>
           <span class="block">{legalConfig.actualAddress}</span>
           <a class="mt-2 inline-flex min-h-11 items-center border-b border-primary-foreground/25 transition-colors hover:border-accent hover:text-accent" href={clinicContact.mapHref} target="_blank" rel="noopener noreferrer">
@@ -117,7 +120,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
           <a
             class="mt-2 inline-flex min-h-11 items-center border-b border-primary-foreground/25 transition-colors hover:border-primary-foreground hover:text-primary-foreground"
             href={legalConfig.phoneHref}
-            data-tracking-location="footer"
+            data-tracking-location="footer_legal"
           >
             {legalConfig.phoneDisplay}
           </a>
@@ -131,7 +134,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
       </div>
 
       <nav class="min-w-0 lg:col-span-2" aria-label={t(locale, "a11y.footerNavigation")}>
-        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/50">
+        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/70">
           {t(locale, "footer.explore")}
         </h2>
         <ul class="mt-5 space-y-1 text-sm text-primary-foreground/75">
@@ -166,7 +169,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
       </div>
 
       <nav class="min-w-0 lg:col-span-2" aria-label={legalLabel.heading}>
-        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/50">
+        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/70">
           {legalLabel.heading}
         </h2>
         <ul class="mt-5 space-y-1 text-sm text-primary-foreground/75">
@@ -177,7 +180,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
       </nav>
     </div>
 
-    <div class="flex flex-col gap-3 pt-7 text-xs text-primary-foreground/50 sm:flex-row sm:items-center sm:justify-between">
+    <div class="flex flex-col gap-3 pt-7 text-xs text-primary-foreground/70 sm:flex-row sm:items-center sm:justify-between">
       <p>&copy; {currentYear} {legalConfig.shortLegalName}</p>
       <p>{t(locale, "footer.closing")}</p>
     </div>

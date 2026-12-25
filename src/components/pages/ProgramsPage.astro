@@ -155,7 +155,7 @@ const faqs: readonly FaqItem[] = [
             sizes="(min-width: 1024px) 38vw, 100vw"
           />
           <figcaption class="absolute bottom-0 inset-x-0 bg-primary/90 p-4 text-xs tracking-wider uppercase text-primary-foreground/80 backdrop-blur-sm">
-            {clinicContact.city} · {clinicContact.streetAddress}
+            {t(locale, "clinic.city")} · {t(locale, "clinic.streetAddress")}
           </figcaption>
         </figure>
       </div>
@@ -238,6 +238,14 @@ const faqs: readonly FaqItem[] = [
         <p class="font-medium text-foreground">
           {t(locale, "programs.pricingNote")}
         </p>
+        <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+          <a class="focus-ring-primary inline-flex min-h-12 items-center rounded-xl bg-primary px-6 font-semibold text-primary-foreground hover:bg-primary/90" href={appointmentHref}>
+            {t(locale, "actions.bookConsultation")}
+          </a>
+          <a class="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4" href={clinicContact.phoneHref} data-tracking-location="programs_pricing" aria-label={callAriaLabel}>
+            {clinicContact.phoneDisplay}
+          </a>
+        </div>
       </div>
     </Container>
   </section>

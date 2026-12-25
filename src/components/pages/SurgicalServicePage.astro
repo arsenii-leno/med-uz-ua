@@ -13,6 +13,7 @@ import {
   t,
   type Locale,
 } from "../../lib/i18n";
+import { formatMedicalPrice, getMedicalPriceItem } from "../../lib/medical-prices";
 import { getAppointmentHref } from "../../lib/navigation";
 
 interface Props {
@@ -28,22 +29,22 @@ const callAriaLabel = t(locale, "services.callAria", {
 const procedures = [
   {
     titleKey: "surgical.lacrimal1Title",
-    priceKey: "surgical.lacrimal1Price",
+    priceId: 30,
     descKey: "surgical.lacrimal1Desc",
   },
   {
     titleKey: "surgical.lacrimal2Title",
-    priceKey: "surgical.lacrimal2Price",
+    priceId: 31,
     descKey: "surgical.lacrimal2Desc",
   },
   {
     titleKey: "surgical.chalazionTitle",
-    priceKey: "surgical.chalazionPrice",
+    priceId: 28,
     descKey: "surgical.chalazionDesc",
   },
   {
     titleKey: "surgical.foreignBodyTitle",
-    priceKey: "surgical.foreignBodyPrice",
+    priceId: 24,
     descKey: "surgical.foreignBodyDesc",
   },
 ] as const;
@@ -170,7 +171,7 @@ const faqs: readonly FaqItem[] = [
             sizes="(min-width: 1024px) 38vw, 100vw"
           />
           <figcaption class="absolute bottom-0 inset-x-0 bg-primary/90 p-4 text-xs tracking-wider uppercase text-primary-foreground/80 backdrop-blur-sm">
-            {clinicContact.city} · {clinicContact.streetAddress}
+            {t(locale, "clinic.city")} · {t(locale, "clinic.streetAddress")}
           </figcaption>
         </figure>
       </div>
@@ -199,7 +200,7 @@ const faqs: readonly FaqItem[] = [
               <div class="flex flex-wrap items-baseline justify-between gap-3">
                 <span class="size-2 rounded-full bg-accent" aria-hidden="true"></span>
                 <span class="font-serif text-2xl font-bold tabular-nums text-primary">
-                  {t(locale, proc.priceKey)}
+                  {formatMedicalPrice(getMedicalPriceItem(proc.priceId).priceUah, locale)}
                 </span>
               </div>
               <h3 class="mt-4 font-serif text-xl font-medium leading-snug text-foreground sm:text-2xl">
@@ -211,6 +212,14 @@ const faqs: readonly FaqItem[] = [
             </div>
           </article>
         ))}
+      </div>
+      <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a class="focus-ring-primary inline-flex min-h-12 items-center rounded-xl bg-primary px-6 text-sm font-semibold text-primary-foreground hover:bg-primary/90" href={clinicContact.phoneHref} data-tracking-location="surgical_pricing" aria-label={callAriaLabel}>
+          {clinicContact.phoneDisplay}
+        </a>
+        <a class="inline-flex min-h-11 items-center text-sm font-semibold text-primary underline underline-offset-4" href={localizePath("/services#prices-procedures", locale)}>
+          {t(locale, "services.listEyebrow")}
+        </a>
       </div>
     </Container>
   </section>

@@ -2,6 +2,7 @@
 import { clinicContact } from "../../lib/clinic";
 import {
   defaultLocale,
+  stripLocalePrefix,
   t,
   type Locale,
 } from "../../lib/i18n";
@@ -13,6 +14,7 @@ interface Props {
 
 const { locale = defaultLocale } = Astro.props;
 const bookingHref = getAppointmentHref(Astro.url.pathname, locale);
+const showCart = /^\/(shop|checkout)(\/|$)/.test(stripLocalePrefix(Astro.url.pathname));
 const initialCartLabel = t(locale, "a11y.openCartMany").replace(
   "{count}",
   "0",
@@ -33,46 +35,53 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
     class="mx-auto max-w-md px-3 py-2"
     aria-label={t(locale, "mobile.actionsLabel")}
   >
-    <ul class="grid min-w-0 grid-cols-3 gap-1.5 sm:gap-2">
+    <ul class:list={["grid min-w-0 gap-2", showCart ? "grid-cols-[1fr_1fr_3rem]" : "grid-cols-2"]}>
       <li class="min-w-0">
         <a
-          class="focus-ring-primary inline-flex min-h-13 w-full min-w-0 items-center justify-center border border-border bg-card px-1.5 text-center text-xs font-semibold leading-tight text-primary transition-colors duration-200 hover:border-primary hover:bg-muted sm:px-2 sm:text-sm"
+          class="focus-ring-primary inline-flex min-h-13 w-full min-w-0 items-center justify-center gap-1.5 rounded-xl border border-primary/40 bg-card px-1 text-center text-sm font-semibold leading-tight text-primary max-[385px]:text-xs transition-colors duration-200 hover:border-primary hover:bg-muted sm:px-2 sm:text-sm"
           href={clinicContact.phoneHref}
           data-tracking-location="mobile_action_bar"
           aria-label={t(locale, "a11y.callClinic", {
             phone: clinicContact.phoneDisplay,
           })}
         >
+          <svg class="size-4 shrink-0 max-[480px]:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8.3 3.5 10.1 8 7.8 9.7a15 15 0 0 0 6.5 6.5l1.7-2.3 4.5 1.8v3.4a1.4 1.4 0 0 1-1.4 1.4A15.6 15.6 0 0 1 3.5 4.9a1.4 1.4 0 0 1 1.4-1.4h3.4Z" />
+          </svg>
           {t(locale, "mobile.call")}
         </a>
       </li>
       <li class="min-w-0">
         <a
-          class="focus-ring-primary inline-flex min-h-13 w-full min-w-0 items-center justify-center bg-primary px-1.5 text-center text-xs font-semibold leading-tight text-primary-foreground transition-colors duration-200 hover:bg-primary/90 sm:px-2 sm:text-sm"
+          class="focus-ring-primary inline-flex min-h-13 w-full min-w-0 items-center justify-center gap-1.5 rounded-xl bg-primary px-1 text-center text-sm font-semibold leading-tight text-primary-foreground transition-colors duration-200 hover:bg-primary/90 sm:px-2 sm:text-sm"
           href={bookingHref}
         >
           {t(locale, "mobile.book")}
         </a>
       </li>
-      <li class="min-w-0">
-        <button
-          class="focus-ring-primary relative inline-flex min-h-13 w-full min-w-0 items-center justify-center gap-1 border border-border bg-card px-1.5 text-center text-xs font-semibold leading-tight text-primary transition-colors duration-200 hover:border-primary hover:bg-muted sm:gap-2 sm:px-2 sm:text-sm"
-          type="button"
-          aria-label={initialCartLabel}
-          aria-haspopup="dialog"
-          aria-controls="cart-dialog"
-          data-cart-trigger
-          data-cart-label-one={t(locale, "a11y.openCartOne")}
-          data-cart-label-many={t(locale, "a11y.openCartMany")}
-        >
-          <span>{t(locale, "mobile.cart")}</span>
-          <span
-            class="inline-flex min-h-5 min-w-5 items-center justify-center rounded-full bg-accent px-1 text-[0.65rem] font-bold leading-none text-primary"
-            data-mobile-cart-count
-            aria-hidden="true"
-          >0</span>
-        </button>
-      </li>
+      {showCart && (
+        <li class="min-w-0">
+          <button
+            class="focus-ring-primary relative inline-flex min-h-13 w-full min-w-0 items-center justify-center gap-1 rounded-xl border border-border bg-card px-1.5 text-center text-xs font-semibold leading-tight text-primary transition-colors duration-200 hover:border-primary hover:bg-muted sm:gap-2 sm:px-2 sm:text-sm"
+            type="button"
+            aria-label={initialCartLabel}
+            aria-haspopup="dialog"
+            aria-controls="cart-dialog"
+            data-cart-trigger
+            data-cart-label-one={t(locale, "a11y.openCartOne")}
+            data-cart-label-many={t(locale, "a11y.openCartMany")}
+          >
+            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M6.75 8.25h10.5l-.75 10.5h-9l-.75-10.5Z M9 8.25V6a3 3 0 0 1 6 0v2.25"/>
+            </svg>
+            <span
+              class="absolute -right-1 -top-1 inline-flex min-h-5 min-w-5 items-center justify-center rounded-full bg-accent px-1 text-[0.65rem] font-bold leading-none text-primary"
+              data-mobile-cart-count
+              aria-hidden="true"
+            >0</span>
+          </button>
+        </li>
+      )}
     </ul>
   </nav>
 </mobile-action-bar>
@@ -80,6 +89,11 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
 <style>
   .mobile-action-bar {
     padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* Keep the on-screen keyboard and quick actions from covering the fields. */
+  :global(body:has(#appointment-form input:focus)) .mobile-action-bar {
+    visibility: hidden;
   }
 
   .mobile-action-bar-spacer {

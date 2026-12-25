@@ -1,4 +1,5 @@
 ---
+import AppointmentForm from "../clinic/AppointmentForm.astro";
 import Container from "../ui/Container.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import {
@@ -7,13 +8,14 @@ import {
 } from "../../data/medical-prices";
 import { getSpecializations } from "../../data/specializations";
 import { clinicImageAssets } from "../../lib/assets";
-import { chiefPhysician, clinicContact } from "../../lib/clinic";
+import { clinicContact } from "../../lib/clinic";
 import { localizePath, t, type Locale } from "../../lib/i18n";
 import { getAppointmentHref } from "../../lib/navigation";
 import {
   createMedicalPriceGroups,
   formatMedicalPrice,
   formatMedicalPriceApprovalDate,
+  getMedicalPriceItem,
   getMedicalServiceDisplayName,
   getMedicalServiceDisplayNote,
   usesOfficialUkrainianNameFallback,
@@ -30,16 +32,20 @@ const callAriaLabel = t(locale, "services.callAria").replace(
   "{phone}",
   clinicContact.phoneDisplay,
 );
-const allMedicalPriceGroups = createMedicalPriceGroups(MEDICAL_PRICE_ITEMS);
-const chiefConsultation = MEDICAL_PRICE_ITEMS.find(item => item.id === 1);
-const medicalPriceGroups = allMedicalPriceGroups.map(group => ({
-  ...group,
-  items: group.items.filter(item => item.id !== 1)
-})).filter(group => group.items.length > 0);
+const medicalPriceGroups = createMedicalPriceGroups(MEDICAL_PRICE_ITEMS)
+  .filter(group => group.items.length > 0);
+const chiefConsultation = getMedicalPriceItem(1);
+const consultationPrices = [getMedicalPriceItem(3), getMedicalPriceItem(4), chiefConsultation];
+const priceCopy = {
+  uk: { view: "Усі ціни", title: "Вартість послуг", back: "До категорій" },
+  en: { view: "All prices", title: "Service prices", back: "Back to categories" },
+  sk: { view: "Všetky ceny", title: "Ceny služieb", back: "Späť na kategórie" },
+  hu: { view: "Teljes árlista", title: "Szolgáltatások árai", back: "Vissza a kategóriákhoz" },
+}[locale];
 
 const premiumCopy = {
   uk: {
-    badge: "Все включено • Без доплат",
+    badge: "Що входить у прийом",
     title: "Комплексний первинний огляд",
     subtitle: "Консультація головного лікаря. Включає повну апаратну діагностику зору.",
     includes: [
@@ -52,7 +58,7 @@ const premiumCopy = {
     ]
   },
   en: {
-    badge: "All Inclusive • No Extra Fees",
+    badge: "What’s included",
     title: "Comprehensive Initial Examination",
     subtitle: "Chief Physician Consultation. Includes full hardware vision diagnostics.",
     includes: [
@@ -65,7 +71,7 @@ const premiumCopy = {
     ]
   },
   sk: {
-    badge: "Všetko v cene • Bez doplatkov",
+    badge: "Čo je v cene",
     title: "Komplexné vstupné vyšetrenie",
     subtitle: "Konzultácia hlavného lekára. Zahŕňa kompletnú prístrojovú diagnostiku.",
     includes: [
@@ -78,7 +84,7 @@ const premiumCopy = {
     ]
   },
   hu: {
-    badge: "Minden benne van • Nincs felár",
+    badge: "Mit tartalmaz az ár?",
     title: "Átfogó első vizsgálat",
     subtitle: "Főorvosi konzultáció. Tartalmazza a teljes műszeres diagnosztikát.",
     includes: [
@@ -156,31 +162,32 @@ const approvedOnDisplay = formatMedicalPriceApprovalDate(locale);
 const showTranslationFallback = usesOfficialUkrainianNameFallback(locale);
 const appointmentHref = getAppointmentHref(Astro.url.pathname, locale);
 const specializations = getSpecializations(locale);
+const physicianName = t(locale, "clinic.chiefName");
 
 const specializationCopy = {
   uk: {
-    eyebrow: "Напрямки допомоги",
-    title: "Клінічна увага та турбота про зір",
+    eyebrow: "Для дітей і дорослих",
+    title: "Оберіть потрібну послугу",
     intro:
-      "Від первинного огляду немовлят і школярів до високої апаратної діагностики, зорової терапії та хірургічного супроводу.",
+      "На сторінці кожного напряму можна дізнатися, як проходить прийом, і залишити заявку на консультацію.",
   },
   en: {
-    eyebrow: "Clinical Care",
-    title: "Dedicated Attention at Every Stage",
+    eyebrow: "For children and adults",
+    title: "Choose a service",
     intro:
-      "From pediatric vision screening to advanced hardware diagnostics, vision therapy, and surgical care pathways.",
+      "Open a service to see what to expect during your visit and request a consultation.",
   },
   sk: {
-    eyebrow: "Oblasti starostlivosti",
-    title: "Klinická pozornosť v každej fáze",
+    eyebrow: "Pre deti aj dospelých",
+    title: "Vyberte si službu",
     intro:
-      "Od preventívnych vyšetrení detí po pokročilú prístrojovú diagnostiku, zrakovú terapiu a chirurgický manažment.",
+      "Na stránke každej služby sa dozviete, ako prebieha návšteva, a môžete sa objednať na konzultáciu.",
   },
   hu: {
-    eyebrow: "Szakterületek",
-    title: "Szakértő gondoskodás minden szakaszban",
+    eyebrow: "Gyermekeknek és felnőtteknek",
+    title: "Válasszon szolgáltatást",
     intro:
-      "A gyermekek látásvizsgálatától a korszerű műszeres szemészeti diagnosztikáig, látásterápiáig és sebészeti ellátásig.",
+      "Az egyes szolgáltatások oldalán megismerheti a vizsgálat menetét, és konzultációs időpontot kérhet.",
   },
 } as const;
 const specializationHeading = specializationCopy[locale];
@@ -188,51 +195,43 @@ const specializationHeading = specializationCopy[locale];
 const physicianCollageCopy = {
   uk: {
     eyebrow: "Головний лікар",
-    title: chiefPhysician.name,
     badge: "Понад 20 років досвіду",
     role: "Засновниця та провідний лікар-офтальмолог",
     body: "Понад 20 років щоденної лікарської практики в офтальмології (з 2004 року). Поєднання академічного клінічного досвіду, сучасних європейських протоколів діагностики та щирої персональної турботи про зір кожного пацієнта.",
     feature1: "Експертна дитяча та доросла діагностика",
     feature2: "Складна оптична корекція та контроль міопії",
     feature3: "Індивідуальний супровід та консультації",
-    portraitAlt: `${chiefPhysician.name}, головний лікар клініки`,
-    contextAlt: "Мирослава Леньо під час консультативного прийому в кабінеті",
+    portraitAlt: `${physicianName}, головний лікар клініки`,
   },
   en: {
     eyebrow: "Chief Physician",
-    title: chiefPhysician.name,
     badge: "Over 20 years of practice",
     role: "Founder & Lead Ophthalmologist",
     body: "More than 20 years of continuous clinical ophthalmology practice since 2004. Combining deep medical expertise, advanced European diagnostic standards, and attentive patient care.",
     feature1: "Expert pediatric and adult eye diagnostics",
     feature2: "Precision optical correction & myopia management",
     feature3: "Tailored treatment plan for every patient",
-    portraitAlt: `${chiefPhysician.name}, Chief Physician`,
-    contextAlt: "Dr. Miroslava Leno in the clinical office",
+    portraitAlt: `${physicianName}, Chief Physician`,
   },
   sk: {
     eyebrow: "Hlavná lekárka",
-    title: chiefPhysician.name,
     badge: "Viac ako 20 rokov praxe",
     role: "Zakladateľka a vedúca oftalmologička",
     body: "Viac ako 20 rokov lekárskej praxe v oftalmológii (od roku 2004). Spojenie odbornej expertízy, moderných európskych diagnostických štandardov a osobného prístupu.",
     feature1: "Odborná detská a dospelá diagnostika",
     feature2: "Zložitá optická korekcia a kontrola krátkozrakosti",
     feature3: "Individuálny prístup ku každému pacientovi",
-    portraitAlt: `${chiefPhysician.name}, hlavná lekárka`,
-    contextAlt: "Dr. Miroslava Leno v ambulancii",
+    portraitAlt: `${physicianName}, hlavná lekárka`,
   },
   hu: {
     eyebrow: "Főorvos",
-    title: chiefPhysician.name,
     badge: "Több mint 20 év tapasztalat",
     role: "Alapító és vezető szemészorvos",
     body: "Több mint 20 év folyamatos szemészeti gyakorlat (2004 óta). A szakmai tapasztalat, a modern európai diagnosztika és a páciensközpontú gondoskodás ötvözete.",
     feature1: "Szakértő gyermek- és felnőtt szemészeti vizsgálat",
     feature2: "Precíziós optikai korrekció és kezelés",
     feature3: "Személyre szabott terápiás terv",
-    portraitAlt: `${chiefPhysician.name}, főorvos`,
-    contextAlt: "Dr. Miroszlava Lényó a rendelőben",
+    portraitAlt: `${physicianName}, főorvos`,
   },
 } as const;
 const physicianCopy = physicianCollageCopy[locale];
@@ -245,40 +244,64 @@ const physicianCopy = physicianCollageCopy[locale];
 >
   <!-- Hero Header -->
   <header class="border-b border-primary-foreground/15 bg-primary text-primary-foreground">
-    <Container class="grid gap-10 py-16 sm:py-20 lg:grid-cols-12 lg:gap-16 lg:py-24" data-reveal>
-      <div class="lg:col-span-7">
-        <span class="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.22em] text-accent">
-          <span class="size-1.5 rounded-full bg-accent animate-pulse" aria-hidden="true"></span>
-          {t(locale, "services.heroEyebrow")}
-        </span>
-        <h1 class="mt-6 text-balance font-serif text-4xl font-medium leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+    <Container class="grid gap-8 py-10 sm:py-16 lg:grid-cols-12 lg:items-center lg:gap-12 lg:py-20">
+      <div class="min-w-0 lg:col-span-7">
+        <p class="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
+          {t(locale, "services.heroEyebrow")} · {t(locale, "clinic.city")}
+        </p>
+        <h1 class="mt-4 text-balance font-serif text-4xl font-medium leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
           {t(locale, "services.heroTitle")}
         </h1>
+        <div class="mt-7 flex flex-wrap items-center gap-3">
+          <a
+            class="inline-flex min-h-12 items-center justify-center rounded-xl bg-accent px-5 text-sm font-semibold text-primary transition-colors hover:bg-primary-foreground focus-visible:outline-white"
+            href={appointmentHref}
+          >
+            {t(locale, "actions.bookShort")}
+          </a>
+          <a
+            class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-primary-foreground/50 px-4 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10"
+            href="#prices"
+          >
+            {priceCopy.view}
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
       </div>
 
-      <div class="flex flex-col justify-end border-t border-primary-foreground/20 pt-7 lg:col-span-5 lg:border-t-0 lg:border-l lg:border-primary-foreground/15 lg:pl-10 lg:pt-0">
-        <p class="font-serif text-xl leading-relaxed text-primary-foreground/90 sm:text-2xl">
-          {t(locale, "services.heroIntro")}
-        </p>
+      <div class="min-w-0 lg:col-span-5 lg:border-l lg:border-primary-foreground/20 lg:pl-10">
+        <dl class="divide-y divide-primary-foreground/20 border-y border-primary-foreground/20">
+          {consultationPrices.map((item) => (
+            <div class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 py-3 sm:py-4">
+              <dt class="text-sm leading-snug text-primary-foreground/90 sm:text-base">
+                {getMedicalServiceDisplayName(item, locale)}
+              </dt>
+              <dd class="whitespace-nowrap font-semibold tabular-nums text-accent sm:text-lg">
+                {formatMedicalPrice(item.priceUah, locale)}
+              </dd>
+            </div>
+          ))}
+        </dl>
         {SHOW_SPECIAL_PROGRAMS && (
           <a
-            class="focus-ring-primary mt-6 inline-flex min-h-11 items-center border-b border-primary-foreground/40 text-sm font-semibold text-primary-foreground transition-colors hover:border-accent hover:text-accent"
+            class="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary-foreground transition-colors hover:text-accent"
             href={localizePath("/services/programs", locale)}
           >
             {t(locale, "services.programsLink")}
+            <span aria-hidden="true">→</span>
           </a>
         )}
       </div>
     </Container>
   </header>
 
-  <!-- Три напрямки допомоги -->
+  <!-- Напрями допомоги -->
   <section
-    class="border-b border-[#f2ebd9] bg-[#FDFBF7] py-16 sm:py-20 lg:py-28"
+    class="border-b border-[#f2ebd9] bg-[#FDFBF7] py-10 sm:py-14 lg:py-16"
     aria-labelledby="specializations-heading"
   >
     <Container>
-      <div class="grid min-w-0 gap-8 lg:grid-cols-12 lg:items-end lg:gap-14" data-reveal>
+      <div class="grid min-w-0 gap-4 lg:grid-cols-12 lg:items-end lg:gap-14" data-reveal>
         <div class="min-w-0 lg:col-span-8">
           <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary/80">
             {specializationHeading.eyebrow}
@@ -295,7 +318,7 @@ const physicianCopy = physicianCollageCopy[locale];
         </p>
       </div>
 
-      <div class="mt-12 grid min-w-0 gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+      <div class="mt-8 grid min-w-0 gap-6 sm:grid-cols-2 lg:mt-10 xl:grid-cols-4">
         {
           specializations.map((specialization, index) => {
             const cardHref = localizePath(specialization.href, locale);
@@ -318,7 +341,7 @@ const physicianCopy = physicianCollageCopy[locale];
                 </figure>
 
                 <div class="flex flex-1 flex-col p-6 sm:p-7">
-                  <h3 class="font-serif text-xl font-medium leading-snug text-foreground sm:text-2xl">
+                  <h3 class="font-serif text-xl font-medium leading-snug text-foreground [overflow-wrap:anywhere] sm:text-2xl">
                     <a
                       href={cardHref}
                       class="focus-ring-primary transition-colors hover:text-primary after:absolute after:inset-0 after:z-10"
@@ -375,11 +398,11 @@ const physicianCopy = physicianCollageCopy[locale];
 
       <!-- Інформаційний блок -->
       <div class="min-w-0 lg:col-span-7 lg:pl-6" data-reveal>
-        <p class="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
+        <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary/80">
           {physicianCopy.eyebrow}
         </p>
         <h2 id="services-physician-heading" class="mt-3 font-serif text-3xl font-medium tracking-tight text-primary sm:text-4xl lg:text-5xl">
-          {physicianCopy.title}
+          {physicianName}
         </h2>
         <p class="mt-1 text-sm font-semibold text-foreground/70">
           {physicianCopy.role}
@@ -411,6 +434,19 @@ const physicianCopy = physicianCollageCopy[locale];
           </li>
         </ul>
 
+        <details class="mt-6 rounded-xl border border-[#e5dbc2] bg-[#FDFBF7] px-5">
+          <summary class="cursor-pointer py-4 font-semibold text-primary">
+            {premiumCopy[locale].badge} · {formatMedicalPrice(chiefConsultation.priceUah, locale)}
+          </summary>
+          <h3 class="font-serif text-xl font-medium text-primary">{premiumCopy[locale].title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-foreground/80">
+            {premiumCopy[locale].subtitle}
+          </p>
+          <ul class="mt-4 list-disc space-y-2 pb-5 pl-5 text-sm text-foreground/85 marker:text-primary">
+            {premiumCopy[locale].includes.map((item) => <li>{item}</li>)}
+          </ul>
+        </details>
+
         <div class="mt-8 flex flex-wrap gap-4">
           <a
             class="focus-ring-primary inline-flex min-h-12 items-center justify-center rounded-xl bg-primary px-6 text-sm font-semibold text-primary-foreground shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary/95 hover:shadow-lg active:translate-y-0"
@@ -431,9 +467,8 @@ const physicianCopy = physicianCollageCopy[locale];
     </Container>
   </section>
 
-  <!-- Прайс-лист: Повнорозмірний смарагдовий банер -->
-  <section class="border-y border-primary-foreground/15 bg-primary py-12 sm:py-16 text-primary-foreground" aria-labelledby="price-list-heading">
-    <Container data-reveal>
+  <section id="prices" class="scroll-mt-20 bg-primary py-8 text-primary-foreground sm:py-10" aria-labelledby="price-list-heading">
+    <Container>
       <p class="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
         {t(locale, "services.listEyebrow")}
       </p>
@@ -441,13 +476,24 @@ const physicianCopy = physicianCollageCopy[locale];
         id="price-list-heading"
         class="mt-2 font-serif text-3xl font-medium tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl"
       >
-        {t(locale, "services.listTitle")}
+        {priceCopy.title}
       </h2>
+      <nav class="mt-5 flex flex-wrap gap-x-6 gap-y-1" aria-labelledby="price-list-heading">
+        {medicalPriceGroups.map((group) => (
+          <a
+            class="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary-foreground underline decoration-accent/60 underline-offset-4 transition-colors hover:text-accent"
+            href={`#prices-${group.category}`}
+          >
+            {t(locale, group.titleKey)}
+            <span class="text-accent" aria-hidden="true">↓</span>
+          </a>
+        ))}
+      </nav>
     </Container>
   </section>
 
   <!-- Прайс-лист: Каталог послуг на теплому фоні Ivory -->
-  <section class="border-b border-[#f2ebd9] bg-[#FDFBF7] py-16 sm:py-20 lg:py-28" aria-label={t(locale, "services.listTitle")}>
+  <section class="border-b border-[#f2ebd9] bg-[#FDFBF7] pb-16 sm:pb-20 lg:pb-28" aria-label={t(locale, "services.listTitle")}>
     <Container>
       {
         showTranslationFallback && (
@@ -457,48 +503,13 @@ const physicianCopy = physicianCollageCopy[locale];
         )
       }
 
-      
-      {/* Флагманський блок головного лікаря */}
-      {chiefConsultation && (
-        <div class="mb-12 overflow-hidden rounded-2xl border border-[#f2ebd9] bg-[#faf6ee] shadow-[0_8px_30px_rgb(243,235,217,0.35)] ring-1 ring-accent/15 sm:p-10 p-6 lg:flex lg:items-center lg:gap-12" data-reveal>
-          <div class="flex-1">
-            <span class="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">
-              <svg class="size-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-              {premiumCopy[locale].badge}
-            </span>
-            <h3 class="mt-4 font-serif text-2xl font-medium tracking-tight text-primary sm:text-3xl">
-              {premiumCopy[locale].title}
-            </h3>
-            <p class="mt-2 text-sm leading-relaxed text-foreground/70 sm:text-base">
-              {premiumCopy[locale].subtitle}
-            </p>
-            <ul class="mt-6 grid gap-x-6 gap-y-3 sm:grid-cols-2 text-sm text-foreground/80">
-              {premiumCopy[locale].includes.map(inc => (
-                <li class="flex items-start gap-3">
-                  <svg class="mt-0.5 size-4 shrink-0 text-accent/80" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
-                  <span>{inc}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div class="mt-8 border-t border-[#f2ebd9] pt-8 lg:mt-0 lg:shrink-0 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
-            <div class="text-center lg:text-left">
-              <p class="text-3xl font-bold tabular-nums text-primary">{formatMedicalPrice(chiefConsultation?.priceUah ?? 800, locale)}</p>
-              <a href={appointmentHref} class="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-xl bg-primary px-8 text-sm font-semibold text-primary-foreground shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary/95 hover:shadow-lg active:translate-y-0">
-                {t(locale, "actions.bookConsultation")}
-              </a>
-            </div>
-          </div>
-        </div>
-      )}
-
       <div class="min-w-0 divide-y divide-[#f2ebd9]">
         {
           medicalPriceGroups.map((group, groupIndex) => (
             <section
-              class="grid gap-7 py-10 sm:py-12 lg:grid-cols-12 lg:gap-12"
+              id={`prices-${group.category}`}
+              class="grid scroll-mt-20 gap-5 py-8 sm:py-10 lg:grid-cols-12 lg:gap-x-12"
               aria-labelledby={`service-group-${groupIndex}`}
-              data-reveal
             >
               <div class="lg:col-span-4">
                 <p class="text-xs font-semibold tabular-nums tracking-[0.18em] text-primary/70">
@@ -512,39 +523,49 @@ const physicianCopy = physicianCollageCopy[locale];
                 </h3>
               </div>
 
-              <dl class="divide-y divide-[#f2ebd9] border-t border-[#f2ebd9] lg:col-span-8">
+              <dl class="min-w-0 divide-y divide-[#f2ebd9] border-t border-[#f2ebd9] lg:col-span-8">
                 {group.items.map((item) => (
                   <div
                     data-medical-price-id={item.id}
-                    class="group grid min-w-0 gap-2 py-4.5 transition-colors hover:bg-[#faf5ea]/80 px-3 -mx-3 rounded-lg sm:grid-cols-[minmax(0,1fr)_auto] sm:items-baseline sm:gap-8"
+                    class="group -mx-3 grid min-w-0 grid-cols-[minmax(0,1fr)_auto] items-baseline gap-3 rounded-lg px-3 py-4 transition-colors hover:bg-[#faf5ea]/80 sm:gap-8"
                   >
                     <dt class="min-w-0 text-sm font-medium leading-6 text-foreground sm:text-base">
                       <span class="flex min-w-0 items-baseline gap-3">
                         <span
-                          class="shrink-0 text-[0.6875rem] font-semibold tabular-nums tracking-[0.12em] text-primary/60"
+                          class="hidden shrink-0 text-[0.6875rem] font-semibold tabular-nums tracking-[0.12em] text-primary/70 sm:inline"
                           aria-hidden="true"
                         >
                           #{String(item.id).padStart(2, "0")}
                         </span>
-                        <span class="min-w-0 break-words group-hover:text-primary transition-colors">
+                        <span class="min-w-0 [overflow-wrap:anywhere] group-hover:text-primary transition-colors">
                           {getMedicalServiceDisplayName(item, locale)}
                         </span>
                       </span>
                       {
                         getMedicalServiceDisplayNote(item, locale) && (
-                          <span class="mt-1 block break-words pl-8 text-xs font-normal leading-5 text-foreground/70">
+                          <span class="mt-1 block break-words text-xs font-normal leading-5 text-foreground/70 sm:pl-8">
                             {getMedicalServiceDisplayNote(item, locale)}
                           </span>
                         )
                       }
                     </dt>
-                    <dd class="whitespace-nowrap pl-8 text-sm font-bold leading-6 tabular-nums text-primary sm:pl-0 sm:text-right sm:text-base">
+                    <dd class="whitespace-nowrap text-right text-sm font-bold leading-6 tabular-nums text-primary sm:text-base">
                       <span class="sr-only">{t(locale, "services.priceLabel")}: </span>
                       {formatMedicalPrice(item.priceUah, locale)}
                     </dd>
                   </div>
                 ))}
               </dl>
+              <div class="flex flex-wrap items-center justify-between gap-3 lg:col-span-8 lg:col-start-5">
+                <a href="#prices" class="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-primary underline underline-offset-4">
+                  <span aria-hidden="true">↑</span>
+                  {priceCopy.back}
+                </a>
+                <a href={appointmentHref} class="inline-flex min-h-11 items-center gap-2 rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-ring-primary">
+                  {t(locale, "actions.bookShort")}
+                  <span class="text-accent" aria-hidden="true">→</span>
+                </a>
+              </div>
             </section>
           ))
         }
@@ -611,7 +632,7 @@ const physicianCopy = physicianCollageCopy[locale];
         <div class="mx-auto max-w-3xl">
           <div class="text-center mb-10">
             <span class="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3.5 py-1 text-xs font-bold tracking-wider text-primary uppercase">
-              Прозорість цін
+              {priceCopy.title}
             </span>
             <h3 id="faq-heading" class="mt-3 font-serif text-2xl font-semibold tracking-tight text-primary sm:text-3xl">
               {faqCopy[locale].title}
@@ -648,9 +669,9 @@ const physicianCopy = physicianCollageCopy[locale];
   </section>
 
   <!-- Заклик до дії -->
-  <section class="bg-primary py-16 text-primary-foreground sm:py-20" aria-labelledby="services-action-heading">
-    <Container class="grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-16">
-      <div class="lg:col-span-7">
+  <section id="appointment" class="scroll-mt-20 bg-primary py-12 text-primary-foreground sm:py-20" aria-labelledby="services-action-heading">
+    <Container class="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-16">
+      <div class="min-w-0 lg:col-span-5">
         <p class="text-xs font-semibold uppercase tracking-[0.22em] text-accent">
           {t(locale, "services.nextEyebrow")}
         </p>
@@ -660,6 +681,14 @@ const physicianCopy = physicianCollageCopy[locale];
         >
           {t(locale, "services.nextTitle")}
         </h2>
+        <a
+          class="mt-6 inline-flex min-h-12 items-center justify-center rounded-xl border border-primary-foreground/50 px-6 font-semibold text-primary-foreground transition-colors hover:border-accent hover:text-accent"
+          href={clinicContact.phoneHref}
+          data-tracking-location="services_cta"
+          aria-label={callAriaLabel}
+        >
+          {clinicContact.phoneDisplay}
+        </a>
         <p class="mt-5 max-w-xl text-sm leading-6 text-primary-foreground/75">
           {t(locale, "services.shopPrompt")}{" "}
           <a
@@ -671,21 +700,8 @@ const physicianCopy = physicianCollageCopy[locale];
         </p>
       </div>
 
-      <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:col-span-5 lg:justify-end">
-        <a
-          class="focus-ring-primary inline-flex min-h-12 items-center justify-center bg-primary-foreground px-6 text-sm font-semibold text-primary transition-colors hover:bg-accent hover:text-foreground"
-          href={appointmentHref}
-        >
-          {t(locale, "services.book")}
-        </a>
-        <a
-          class="inline-flex min-h-12 items-center justify-center border border-primary-foreground/45 px-6 text-sm font-semibold text-primary-foreground transition-colors hover:border-accent hover:text-accent"
-          href={clinicContact.phoneHref}
-          data-tracking-location="services_cta"
-          aria-label={callAriaLabel}
-        >
-          {t(locale, "services.call")}
-        </a>
+      <div class="min-w-0 lg:col-span-7">
+        <AppointmentForm locale={locale} />
       </div>
     </Container>
   </section>

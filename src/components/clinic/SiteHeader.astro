@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import logoMarkImg from "../../assets/critical/logo_oft1.png";
+import logoMarkImg from "../../assets/critical/logo-icon.jpeg";
 import { clinicContact } from "../../lib/clinic";
 import {
   defaultLocale,
@@ -15,7 +15,6 @@ import {
   type NavigationItem,
 } from "../../lib/navigation";
 import Container from "../ui/Container.astro";
-import ClinicWordmark from "./ClinicWordmark.astro";
 import LanguageSwitcher from "./LanguageSwitcher.astro";
 
 interface Props {
@@ -33,12 +32,8 @@ const {
 const pathname = Astro.url.pathname;
 const currentPath = `${pathname}${Astro.url.search}`;
 const bookingHref = getAppointmentHref(pathname, locale);
-const brandHomeLabel = {
-  uk: "European Ophthalmological Clinic — головна",
-  en: "European Ophthalmological Clinic home",
-  sk: "European Ophthalmological Clinic — domov",
-  hu: "European Ophthalmological Clinic — kezdőlap",
-} as const;
+const clinicName = t(locale, "clinic.publicName");
+const [brand, ...specialty] = clinicName.split(" ");
 
 const SHOW_SPECIAL_PROGRAMS = false;
 
@@ -103,28 +98,31 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
   data-site-header
   data-scrolled="false"
 >
-  <Container class="flex h-20 items-center justify-between gap-3 transition-[height] duration-200 group-data-[scrolled=true]:h-16 xl:gap-5">
+  <Container class="flex h-17 items-center justify-between gap-2 sm:h-20 min-[1360px]:gap-5">
     <a
-      class="focus-ring-primary inline-flex min-h-12 min-w-0 shrink items-center gap-2.5 text-primary sm:gap-3.5"
+      class="focus-ring-primary inline-flex min-h-12 min-w-0 shrink items-center gap-1.5 text-primary sm:gap-3"
       href={localizePath("/", locale)}
-      aria-label={brandHomeLabel[locale]}
+      aria-label={clinicName + " – " + t(locale, "breadcrumbs.home")}
       data-logo-mark
     >
       <Image
         src={logoMarkImg}
         alt=""
         aria-hidden="true"
-        width={80}
+        width={144}
         quality={85}
         format="webp"
         loading="eager"
         decoding="async"
-        class="h-9 w-auto shrink-0 object-contain sm:h-10"
+        class="h-7 w-auto shrink-0 object-contain mix-blend-multiply sm:h-10"
       />
-      <ClinicWordmark compact />
+      <span class="leading-tight max-[370px]:hidden">
+        <span class="block font-serif text-[1.1rem] tracking-tight sm:text-[1.45rem]">{brand}</span>
+        <span class="block text-[0.58rem] font-medium sm:text-[0.75rem] sm:whitespace-nowrap">{specialty.join(" ")}</span>
+      </span>
     </a>
 
-    <div class="flex min-w-0 shrink-0 items-center gap-2 sm:gap-2.5 xl:gap-3.5">
+    <div class="flex min-w-0 shrink-0 items-center gap-1 sm:gap-2.5 min-[1360px]:gap-3">
       <!-- Десктопна навігація -->
       <nav class="hidden xl:block" aria-label={t(locale, "a11y.primaryNavigation")}>
         <ul class="flex items-center gap-1">
@@ -137,7 +135,7 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
                 <li>
                   <a
                     class:list={[
-                      "focus-ring-primary inline-flex min-h-12 items-center border-b-2 px-3 text-sm font-medium transition-colors duration-200 2xl:px-4 2xl:text-base",
+                      "focus-ring-primary inline-flex min-h-12 items-center border-b-2 px-2 text-sm font-medium transition-colors duration-200 min-[1360px]:px-3 min-[1360px]:text-base 2xl:px-4",
                       isActive
                         ? "border-accent text-primary"
                         : "border-transparent text-foreground/75 hover:border-border hover:text-primary",
@@ -164,7 +162,7 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
 
       <!-- Кнопка дзвінка -->
       <a
-        class="focus-ring-primary hidden size-12 2xl:size-[3.25rem] shrink-0 items-center justify-center rounded-xl border border-border/80 bg-card text-primary shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-primary hover:bg-primary hover:text-primary-foreground hover:shadow-md active:translate-y-0 xl:inline-flex"
+        class="focus-ring-primary hidden min-h-12 shrink-0 items-center justify-center gap-2 px-3 font-semibold text-primary transition-colors hover:text-[#24675f] md:inline-flex"
         href={clinicContact.phoneHref}
         data-tracking-location="header_desktop"
         aria-label={t(locale, "a11y.callClinic", { phone: clinicContact.phoneDisplay })}
@@ -182,11 +180,12 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
         >
           <path d="M8.3 3.5 10.1 8 7.8 9.7a15 15 0 0 0 6.5 6.5l1.7-2.3 4.5 1.8v3.4a1.4 1.4 0 0 1-1.4 1.4A15.6 15.6 0 0 1 3.5 4.9a1.4 1.4 0 0 1 1.4-1.4h3.4Z"></path>
         </svg>
+        <span class="hidden lg:inline">{clinicContact.phoneDisplay}</span>
       </a>
 
       <!-- Кнопка кошика -->
       <button
-        class="focus-ring-primary relative inline-flex size-12 2xl:size-[3.25rem] shrink-0 items-center justify-center rounded-xl border border-border/80 bg-card text-primary shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-primary hover:bg-muted hover:shadow-md active:translate-y-0"
+        class="focus-ring-primary relative inline-flex size-11 shrink-0 items-center justify-center rounded-xl text-primary transition-colors hover:bg-muted"
         type="button"
         aria-label={initialCartLabel}
         aria-haspopup="dialog"
@@ -210,24 +209,24 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
           <path d="M9 8.25V6a3 3 0 0 1 6 0v2.25"></path>
         </svg>
         <span
-          class="absolute -right-1 -top-1 inline-flex min-h-5.5 min-w-5.5 items-center justify-center rounded-full bg-accent px-1.5 text-xs font-bold leading-none text-primary shadow-xs"
+          class="absolute right-0 top-0 inline-flex min-h-5.5 min-w-5.5 items-center justify-center rounded-full bg-accent px-1.5 text-xs font-bold leading-none text-primary shadow-xs empty:hidden"
           data-cart-count
           aria-hidden="true"
-        >0</span>
+        ></span>
       </button>
 
       <!-- Головна кнопка CTA -->
       <a
-        class="focus-ring-primary hidden min-h-12 2xl:min-h-[3.25rem] shrink-0 items-center justify-center rounded-xl bg-primary px-5 xl:px-6 2xl:px-8 text-center text-sm font-semibold text-primary-foreground shadow-md shadow-primary/15 transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary/95 hover:shadow-lg hover:shadow-primary/25 active:translate-y-0 xl:inline-flex 2xl:text-base"
+        class="focus-ring-primary hidden min-h-12 2xl:min-h-[3.25rem] shrink-0 items-center justify-center rounded-xl bg-primary px-5 xl:px-6 2xl:px-8 text-center text-sm font-semibold text-primary-foreground shadow-md shadow-primary/15 transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary/95 hover:shadow-lg hover:shadow-primary/25 active:translate-y-0 md:inline-flex lg:text-base"
         href={bookingHref}
       >
-        <span>{t(locale, "actions.bookConsultation")}</span>
+        <span>{t(locale, "actions.bookShort")}</span>
       </a>
 
       <!-- Бургер -->
       <button
         type="button"
-        class="focus-ring-primary inline-flex size-12 items-center justify-center rounded-xl border border-border bg-card text-primary shadow-xs transition-colors duration-200 hover:bg-muted xl:hidden"
+        class="focus-ring-primary inline-flex size-11 items-center justify-center rounded-xl text-primary transition-colors duration-200 hover:bg-muted xl:hidden"
         aria-label={t(locale, "a11y.toggleNavigation")}
         aria-expanded="false"
         aria-controls="mobile-navigation-drawer"
@@ -280,15 +279,15 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
             class="size-7 shrink-0 object-contain"
           />
           <span class="font-serif text-xs sm:text-sm font-medium tracking-wide text-white line-clamp-2">
-            Європейська офтальмологічна клініка
+            {clinicName}
           </span>
         </div>
 
         <button
           type="button"
-          class="flex size-11 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-accent hover:bg-accent hover:text-[#062c30] focus:outline-none"
+          class="flex size-11 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:border-accent hover:bg-accent hover:text-[#062c30]"
           data-drawer-close
-          aria-label="Закрити меню"
+          aria-label={t(locale, "a11y.toggleNavigation")}
         >
           <svg class="size-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -405,12 +404,20 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
       document.body.appendChild(drawer);
     }
 
+    const background: HTMLElement[] = [];
+    let closeTimer: number | undefined;
     function openMenu() {
       if (!drawer || !backdrop || !panel) return;
+      window.clearTimeout(closeTimer);
       drawer.classList.remove("hidden");
-      
-      // Примусовий reflow перед запуском CSS-анімації
-      /* reflow decoupled */
+      drawer.inert = false;
+
+      for (const child of document.body.children) {
+        if (child instanceof HTMLElement && child !== drawer && !child.inert) {
+          child.inert = true;
+          background.push(child);
+        }
+      }
 
       backdrop.classList.remove("opacity-0");
       backdrop.classList.add("opacity-100");
@@ -422,31 +429,34 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
       closeBtn?.focus({ preventScroll: true });
     }
 
-    function closeMenu() {
+    function closeMenu(restoreFocus = true) {
       if (!drawer || !backdrop || !panel) return;
       backdrop.classList.remove("opacity-100");
       backdrop.classList.add("opacity-0");
       panel.classList.remove("translate-x-0");
       panel.classList.add("translate-x-full");
 
-      setTimeout(() => {
+      document.body.style.overflow = "";
+      for (const child of background.splice(0)) child.inert = false;
+      drawer.inert = true;
+      if (restoreFocus) trigger?.focus({ preventScroll: true });
+      closeTimer = window.setTimeout(() => {
         drawer.classList.add("hidden");
-        document.body.style.overflow = "";
       }, 300);
 
       trigger?.setAttribute("aria-expanded", "false");
     }
 
     trigger.onclick = openMenu;
-    if (closeBtn) closeBtn.onclick = closeMenu;
-    backdrop.onclick = closeMenu;
+    if (closeBtn) closeBtn.onclick = () => closeMenu();
+    backdrop.onclick = () => closeMenu();
 
     drawerLinks.forEach((link) => {
-      link.onclick = closeMenu;
+      link.onclick = () => closeMenu(false);
     });
 
     window.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && !drawer.classList.contains("hidden")) {
+      if (event.key === "Escape" && trigger.getAttribute("aria-expanded") === "true") {
         closeMenu();
       }
     });
@@ -457,7 +467,7 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
 
   $cartCount.subscribe((count) => {
     for (const element of countElements) {
-      element.textContent = String(count);
+      element.textContent = count > 0 ? String(count) : "";
     }
     for (const trigger of cartTriggers) {
       const labelTemplate = count === 1 ? trigger.dataset.cartLabelOne : trigger.dataset.cartLabelMany;

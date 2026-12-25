@@ -1,24 +1,19 @@
 ---
-import AppointmentForm from "../clinic/AppointmentForm.astro";
-import HeroSlider from "../clinic/HeroSlider.astro";
-import ServiceCard from "../clinic/ServiceCard.astro";
-import ReviewsPanel from "../clinic/ReviewsPanel.astro";
-import Wayfinding from "../clinic/Wayfinding.astro";
-import SocialLinks from "../clinic/SocialLinks.astro";
-import Container from "../ui/Container.astro";
-import BaseLayout from "../../layouts/BaseLayout.astro";
 import { Image } from "astro:assets";
-import { siteImageAssets } from "../../lib/assets";
-import heroRefractionImg from "../../assets/critical/hero-refraction-light.jpg";
-import shopEditorialImg from "../../assets/critical/shop-editorial-eyewear.jpg";
-import {
-  clinicContact,
-  OPHTHALMOLOGY_SINCE,
-  PATIENT_TRUST_COUNT,
-} from "../../lib/clinic";
+import doctorPhoto from "../../assets/articles/clinic-doctor-at-slit-lamp.jpg";
+import shopPhoto from "../../assets/critical/shop-editorial-eyewear.jpg";
+import { getSpecializations } from "../../data/specializations";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { clinicContact } from "../../lib/clinic";
 import type { ServiceDetail } from "../../lib/cms";
 import { localizePath, t, type Locale } from "../../lib/i18n";
+import { formatMedicalPrice, getMedicalPriceItem } from "../../lib/medical-prices";
 import { getAppointmentHref } from "../../lib/navigation";
+import BookingSection from "../clinic/BookingSection.astro";
+import ReviewsPanel from "../clinic/ReviewsPanel.astro";
+import ServiceCard from "../clinic/ServiceCard.astro";
+import Wayfinding from "../clinic/Wayfinding.astro";
+import Container from "../ui/Container.astro";
 import { localizeServiceDetail } from "./localize-service";
 
 interface Props {
@@ -27,17 +22,14 @@ interface Props {
 }
 
 const { locale, services } = Astro.props;
-const localizedServices = services
-  .map((service) => localizeServiceDetail(service, locale))
-  .slice(0, 3);
+const localizedServices = services.map((service) => localizeServiceDetail(service, locale));
+const programs = getSpecializations(locale).find((item) => item.id === "programs");
 const appointmentHref = getAppointmentHref(Astro.url.pathname, locale);
-const worldLabels = {
-  uk: { clinic: "Клініка", shop: "Оптика" },
-  en: { clinic: "Clinic", shop: "Optical shop" },
-  sk: { clinic: "Klinika", shop: "Optika" },
-  hu: { clinic: "Klinika", shop: "Optika" },
-} as const;
-const worldLabel = worldLabels[locale];
+const fees = [
+  { id: 3, title: "home.firstAdult", href: "/services/adult" },
+  { id: 4, title: "home.firstChild", href: "/services/pediatric" },
+  { id: 1, title: "home.chiefVisit", href: "/about/#chief-physician-heading" },
+] as const;
 ---
 
 <BaseLayout
@@ -45,377 +37,145 @@ const worldLabel = worldLabels[locale];
   description={t(locale, "seo.home.description")}
   locale={locale}
 >
-  <!-- 1. Hero Слайдер на самому початку сторінки -->
-  <HeroSlider locale={locale} />
-
-  <!-- 2. Блок із текстом клініки та фото -->
-  <header class="relative min-w-0 bg-primary text-primary-foreground">
-    <Container class="grid min-h-[calc(100svh-5rem)] grid-cols-1 lg:grid-cols-12">
-      <div
-        class="relative z-10 flex min-w-0 flex-col justify-center py-16 sm:py-20 lg:col-span-7 lg:py-24 lg:pr-14 xl:pr-20"
-        data-reveal
-      >
-        <p class="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
+  <header class="relative bg-[#f8f6ef] text-primary">
+    <Container>
+      <div class="min-w-0 py-7 sm:py-12 md:flex md:min-h-[32rem] md:w-[52%] md:flex-col md:justify-center md:pr-6 lg:min-h-[34rem] lg:py-12 xl:min-h-[clamp(35rem,66vh,40rem)]">
+        <p class="flex items-center gap-3 text-[0.69rem] font-semibold uppercase leading-relaxed tracking-[0.13em] text-[#34615d] lg:text-xs lg:tracking-[0.17em]">
+          <span class="h-px w-8 shrink-0 bg-[#a7824a] lg:w-12" aria-hidden="true"></span>
           {t(locale, "home.heroEyebrow")}
         </p>
-        <h1 class="mt-6 max-w-[12ch] break-words text-balance font-serif text-[clamp(2.6rem,12.5vw,6.75rem)] font-medium leading-[0.94] tracking-[-0.035em] sm:text-[clamp(3.25rem,7vw,6.75rem)] sm:leading-[0.91] sm:tracking-[-0.045em]">
+        <h1 class="mt-5 font-serif text-[clamp(2.5rem,11.5vw,4.5rem)] font-normal leading-[1.02] tracking-[-0.04em] md:text-[clamp(2.7rem,6.3vw,5.8rem)] lg:mt-7">
           {t(locale, "home.heroTitle")}
+          <span class="block italic text-[#24675f]">{t(locale, "home.heroTitleEmphasis")}</span>
         </h1>
-        <p class="mt-7 max-w-xl text-base font-light leading-7 text-primary-foreground/72 sm:text-lg sm:leading-8">
+        <p class="mt-5 max-w-[29rem] text-base leading-relaxed text-[#395351] sm:text-lg lg:mt-6 lg:text-xl lg:leading-8">
           {t(locale, "home.heroIntro")}
         </p>
-
-        <div class="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <div class="mt-6 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 sm:mt-8 sm:justify-start sm:gap-x-6 lg:gap-x-8">
           <a
-            class="inline-flex min-h-13 items-center justify-center bg-primary-foreground px-6 text-sm font-semibold text-primary transition-colors hover:bg-accent hover:text-foreground"
+            class="focus-ring-primary inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#185551] max-[365px]:w-full sm:gap-3 sm:px-5 sm:text-base lg:min-h-14 lg:px-7"
             href={appointmentHref}
-            data-pointer-depth
           >
-            {t(locale, "actions.bookConsultation")}
+            <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="3" />
+              <path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4" />
+            </svg>
+            <span class="min-[366px]:max-sm:hidden">{t(locale, "actions.bookConsultation")}</span>
+            <span class="hidden min-[366px]:max-sm:block">{t(locale, "actions.bookShort")}</span>
           </a>
           <a
-            class="inline-flex min-h-13 items-center justify-center border border-primary-foreground/40 px-6 text-sm font-semibold text-primary-foreground transition-colors hover:border-accent hover:text-accent"
-            href={localizePath("/services", locale)}
+            class="group inline-flex min-h-11 items-center gap-2 text-sm font-semibold max-[365px]:mx-auto sm:text-base"
+            href={localizePath("/services/#prices", locale)}
           >
-            {t(locale, "home.servicesLink")}
-          </a>
-          <a
-            class="inline-flex min-h-13 items-center justify-center px-3 text-sm font-semibold text-primary-foreground/72 underline decoration-primary-foreground/35 underline-offset-4 transition-colors hover:text-accent"
-            href={localizePath("/shop", locale)}
-          >
-            {t(locale, "home.shopLink")}
+            <span class="underline decoration-[#a7824a] underline-offset-6 group-hover:decoration-primary">{t(locale, "nav.services")}</span>
+            <span class="text-lg motion-safe:transition-transform motion-safe:group-hover:translate-x-1" aria-hidden="true">→</span>
           </a>
         </div>
-
-        <p class="mt-10 text-xs uppercase tracking-[0.16em] text-primary-foreground/50">
-          {t(locale, "clinic.publicName")} · {t(locale, "clinic.city")}
-        </p>
-      </div>
-
-      <figure
-        class="relative -mx-5 min-h-[26rem] overflow-hidden sm:-mx-8 lg:absolute lg:inset-y-0 lg:right-0 lg:mx-0 lg:w-[38vw] xl:w-[40vw] 2xl:w-[42vw]"
-        data-reveal
-      >
-        <div
-          class="absolute inset-0 overflow-hidden"
-          data-focus-field
-          data-soft-sharp
-        >
-          <Image
-            src={heroRefractionImg}
-            widths={[480, 768, 1024, 1440]}
-            sizes="(min-width: 1024px) 45vw, 100vw"
-            format="webp"
-            quality={80}
-            alt={t(locale, "home.heroImageAlt")}
-            loading="lazy"
-            decoding="async"
-            class="size-full object-cover"
-          />
-          <div class="absolute inset-0 bg-primary/15" aria-hidden="true"></div>
-        </div>
-        <figcaption class="absolute bottom-0 left-0 z-10 border-t border-r border-primary-foreground/25 bg-primary/88 px-5 py-4 text-xs uppercase tracking-[0.16em] text-primary-foreground/70 backdrop-blur-sm">
-          {t(locale, "home.heroCaption")}
-        </figcaption>
-      </figure>
-    </Container>
-  </header>
-
-  <!-- 3. Плашка зі статистикою клініки -->
-  <section class="border-b border-border bg-background" aria-label={t(locale, "home.trustLabel")}>
-    <Container>
-      <dl class="grid divide-y divide-border md:grid-cols-3 md:divide-x md:divide-y-0">
-        <div class="grid grid-cols-[max-content_1fr] items-center gap-5 py-7 md:block md:px-7 md:py-9 md:first:pl-0 lg:grid lg:grid-cols-[max-content_1fr] lg:px-10">
-          <dt class="font-serif text-3xl text-primary sm:text-4xl">{OPHTHALMOLOGY_SINCE}</dt>
-          <dd class="text-xs uppercase leading-5 tracking-[0.14em] text-muted-foreground">
-            {t(locale, "home.trustSince")}
-          </dd>
-        </div>
-        <div class="grid grid-cols-[max-content_1fr] items-center gap-5 py-7 md:block md:px-7 md:py-9 lg:grid lg:grid-cols-[max-content_1fr] lg:px-10">
-          <dt class="font-serif text-3xl text-primary sm:text-4xl">{PATIENT_TRUST_COUNT}</dt>
-          <dd class="text-xs uppercase leading-5 tracking-[0.14em] text-muted-foreground">
-            {t(locale, "home.trustPatients")}
-          </dd>
-        </div>
-        <div class="grid grid-cols-[max-content_1fr] items-center gap-5 py-7 md:block md:px-7 md:py-9 md:last:pr-0 lg:grid lg:grid-cols-[max-content_1fr] lg:px-10">
-          <dt class="font-serif text-3xl text-primary sm:text-4xl">{t(locale, "clinic.city")}</dt>
-          <dd class="text-xs uppercase leading-5 tracking-[0.14em] text-muted-foreground">
-            {t(locale, "home.trustLocal")}
-          </dd>
-        </div>
-      </dl>
-    </Container>
-  </section>
-
-  <section class="min-w-0 bg-background py-20 sm:py-24 lg:py-32" aria-labelledby="two-worlds-heading">
-    <Container>
-      <div class="grid gap-8 lg:grid-cols-12 lg:items-end" data-reveal>
-        <div class="lg:col-span-8">
-          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
-            <a
-              href={localizePath("/services", locale)}
-              class="transition-colors hover:text-accent hover:underline"
-            >
-              {worldLabel.clinic}
-            </a>
-            <span class="mx-1.5 text-muted-foreground/50">|</span>
-            <a
-              href={localizePath("/shop", locale)}
-              class="transition-colors hover:text-accent hover:underline"
-            >
-              {worldLabel.shop}
-            </a>
-          </p>
-
-          <h2 id="two-worlds-heading" class="mt-5 max-w-4xl text-balance text-4xl font-medium leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-            {t(locale, "home.worldsTitle")}
-          </h2>
-        </div>
-
-        <p class="max-w-md text-sm leading-7 text-muted-foreground lg:col-span-4 lg:justify-self-end">
-          {t(locale, "home.worldsIntro")}
-        </p>
-      </div>
-
-      <div
-        class="relative mt-12 grid border border-border md:grid-cols-2 lg:mt-16"
-        data-reveal
-      >
-        <article class="flex min-h-[28rem] flex-col bg-primary p-7 text-primary-foreground sm:p-10 lg:min-h-[34rem] lg:p-12">
-          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
-            {t(locale, "home.clinicWorldEyebrow")}
-          </p>
-          <h3 class="mt-auto max-w-md pt-24 text-4xl font-medium leading-tight sm:text-5xl">
-            {t(locale, "home.clinicWorldTitle")}
-          </h3>
-          <p class="mt-5 max-w-md text-sm leading-7 text-primary-foreground/68 sm:text-base">
-            {t(locale, "home.clinicWorldBody")}
-          </p>
-          <a class="mt-8 inline-flex min-h-11 w-fit items-center border-b border-accent text-sm font-semibold text-primary-foreground" href={localizePath("/services", locale)}>
-            {t(locale, "home.clinicWorldLink")} <span class="ml-3" aria-hidden="true">→</span>
+        <address class="mt-4 flex max-w-fit flex-wrap items-center gap-x-3 sm:gap-x-6 border-t border-primary/15 pt-2 text-sm font-medium not-italic sm:mt-7 sm:pt-4 lg:text-base">
+          <a class="inline-flex min-h-10 items-center gap-2 hover:underline" href={clinicContact.phoneHref} data-tracking-location="home_hero">
+            <svg class="size-5 text-[#24675f]" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" fill="none" stroke-width="1.7" aria-hidden="true">
+              <path d="M8.3 3.5 10.1 8 7.8 9.7a15 15 0 0 0 6.5 6.5l1.7-2.3 4.5 1.8v3.4a1.4 1.4 0 0 1-1.4 1.4A15.6 15.6 0 0 1 3.5 4.9a1.4 1.4 0 0 1 1.4-1.4h3.4Z" />
+            </svg>
+            {clinicContact.phoneDisplay}
           </a>
-        </article>
-
-        <article
-          class="relative flex min-h-[28rem] flex-col overflow-hidden bg-muted p-7 sm:p-10 lg:min-h-[34rem] lg:p-12"
-          data-soft-sharp
-        >
-          <Image
-            src={shopEditorialImg}
-            widths={[480, 768, 1024, 1440]}
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            format="webp"
-            quality={80}
-            alt=""
-            loading="lazy"
-            decoding="async"
-            class="absolute inset-0 size-full object-cover"
-          />
-          <div class="absolute inset-0 bg-foreground/60" aria-hidden="true"></div>
-          <p class="relative text-xs font-semibold uppercase tracking-[0.24em] text-primary-foreground/80">
-            {t(locale, "home.shopWorldEyebrow")}
-          </p>
-          <div class="relative mt-auto pt-24 text-primary-foreground">
-            <h3 class="max-w-md text-4xl font-medium leading-tight sm:text-5xl">
-              {t(locale, "home.shopWorldTitle")}
-            </h3>
-            <p class="mt-5 max-w-md text-sm leading-7 text-primary-foreground/75 sm:text-base">
-              {t(locale, "home.shopWorldBody")}
-            </p>
-            <a class="mt-8 inline-flex min-h-11 w-fit items-center border-b border-accent text-sm font-semibold" href={localizePath("/shop", locale)}>
-              {t(locale, "home.shopWorldLink")} <span class="ml-3" aria-hidden="true">→</span>
-            </a>
-          </div>
-        </article>
-      </div>
-    </Container>
-  </section>
-
-  <section class="min-w-0 bg-muted py-20 sm:py-24 lg:py-32" aria-labelledby="services-heading">
-    <Container>
-      <div class="grid gap-8 lg:grid-cols-12 lg:items-end" data-reveal>
-        <div class="lg:col-span-8">
-          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
-            {t(locale, "home.servicesEyebrow")}
-          </p>
-          <h2 id="services-heading" class="mt-5 max-w-4xl text-balance text-4xl font-medium leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-            {t(locale, "home.servicesTitle")}
-          </h2>
-        </div>
-        <a class="inline-flex min-h-11 w-fit items-center border-b border-primary text-sm font-semibold text-primary lg:col-span-4 lg:justify-self-end" href={localizePath("/services", locale)}>
-          {t(locale, "home.servicesLink")}
-        </a>
-      </div>
-
-      {
-        localizedServices.length > 0 ? (
-          <ul
-            class="mt-12 grid min-w-0 gap-px border border-border bg-border lg:mt-16 lg:grid-cols-3"
-            data-reveal
-            data-reveal-sequence
-          >
-            {localizedServices.map((service, index) => (
-              <li class="min-w-0">
-                <ServiceCard
-                  service={service}
-                  number={String(index + 1).padStart(2, "0")}
-                  class="min-h-[25rem]"
-                  locale={locale}
-                />
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p class="mt-12 border-y border-border py-8 text-sm text-muted-foreground">
-            {t(locale, "services.pending")}
-          </p>
-        )
-      }
-    </Container>
-  </section>
-
-  <section class="min-w-0 bg-background py-20 sm:py-24 lg:py-32" aria-labelledby="founder-heading">
-    <Container class="grid gap-8 lg:grid-cols-12 lg:items-stretch lg:gap-8 xl:gap-12">
-      <!-- Чисте фото з м якою тінню та скругленням без тексту -->
-      <div
-        class="group relative overflow-hidden rounded-2xl lg:rounded-3xl border border-border/80 bg-muted/40 shadow-xl shadow-primary/5 transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10 lg:col-span-6 min-h-[28rem] lg:min-h-[42rem]"
-        data-reveal
-      >
-        <figure class="size-full overflow-hidden">
-          <img
-            class="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-            src={siteImageAssets.miroslavaLeno.src}
-            width={siteImageAssets.miroslavaLeno.width}
-            height={siteImageAssets.miroslavaLeno.height}
-            alt={t(locale, "home.founderImageAlt")}
-            loading="lazy"
-            decoding="async"
-          />
-        </figure>
-      </div>
-
-      <!-- Текстова частина -->
-      <div
-        class="flex flex-col justify-center rounded-2xl lg:rounded-3xl border border-border/80 bg-card/50 p-8 sm:p-10 lg:col-span-6 lg:p-12 xl:p-16 shadow-lg shadow-primary/[0.03]"
-        data-reveal
-      >
-        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
-          {t(locale, "home.founderEyebrow")}
-        </p>
-        <h2 id="founder-heading" class="mt-4 max-w-xl text-balance font-serif text-3xl font-medium leading-tight tracking-tight sm:text-4xl lg:text-5xl">
-          {t(locale, "clinic.chiefName")}
-        </h2>
-        <p class="mt-3 font-serif text-lg leading-snug text-primary sm:text-xl">
-          {t(locale, "clinic.chiefRole")}
-        </p>
-        <p class="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
-          {t(locale, "home.founderBody")}
-        </p>
-        <p class="mt-6 border-l-2 border-accent pl-4 text-xs sm:text-sm font-semibold uppercase leading-6 tracking-[0.14em] text-foreground">
-          {t(locale, "clinic.chiefExperience")}
-        </p>
-        <div class="mt-8">
-          <a
-            class="group inline-flex min-h-12 items-center gap-2.5 rounded-xl bg-primary/10 px-6 text-sm font-semibold text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground active:scale-98"
-            href={localizePath("/about", locale)}
-          >
-            <span>{t(locale, "home.aboutLink")}</span>
-            <span class="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+          <a class="inline-flex min-h-10 items-center gap-2 hover:underline" href="#location">
+            <svg class="size-5 text-[#24675f]" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" aria-hidden="true">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.8" />
+            </svg>
+            {t(locale, "clinic.street")}
           </a>
-        </div>
-      </div>
-    </Container>
-  </section>
-
-  <section class="min-w-0 bg-primary py-20 text-primary-foreground sm:py-24 lg:py-32" aria-labelledby="social-heading">
-    <Container class="grid gap-12 lg:grid-cols-12 lg:items-end">
-      <div class="lg:col-span-7">
-        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-accent">
-          {locale === "uk" ? "Соціальні мережі" : locale === "en" ? "Social networks" : locale === "sk" ? "Sociálne siete" : "Közösségi oldalak"}
-        </p>
-        <h2 id="social-heading" class="mt-5 max-w-3xl text-balance text-4xl font-medium leading-tight tracking-tight sm:text-5xl">
-          {t(locale, "home.socialTitle")}
-        </h2>
-        <p class="mt-6 max-w-2xl text-sm leading-7 text-primary-foreground/68 sm:text-base">
-          {t(locale, "home.socialBody")}
-        </p>
-      </div>
-
-      <div class="lg:col-span-5">
-        <SocialLinks locale={locale} tone="light" />
-      </div>
-    </Container>
-  </section>
-
-  <section class="min-w-0 bg-background py-20 sm:py-24 lg:py-32" aria-labelledby="location-heading">
-    <Container>
-      <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
-        <div class="lg:col-span-8">
-          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
-            {t(locale, "home.visitEyebrow")}
-          </p>
-          <h2 id="location-heading" class="mt-5 max-w-3xl text-balance text-4xl font-medium leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-            {t(locale, "home.visitTitle")}
-          </h2>
-        </div>
-        <address class="not-italic text-sm leading-7 text-muted-foreground lg:col-span-4 lg:justify-self-end">
-          <span class="block text-foreground">{t(locale, "clinic.city")}</span>
-          <span class="block">{t(locale, "clinic.street")}</span>
-          <span class="block">{t(locale, "clinic.floor")}</span>
         </address>
       </div>
-
-      <div class="mt-12 lg:mt-16">
-        <Wayfinding locale={locale} />
-      </div>
-      <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-        <a
-          class="group inline-flex min-h-14 items-center justify-center gap-3 rounded-xl bg-primary px-8 text-base font-semibold text-primary-foreground shadow-md shadow-primary/15 transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/95 hover:shadow-lg hover:shadow-primary/25 active:translate-y-0"
-          href={localizePath("/contacts", locale)}
-        >
-          <svg class="size-5 text-accent transition-transform duration-300 group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
-          </svg>
-          <span>{t(locale, "home.contactLink")}</span>
-          <span class="text-accent transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+    </Container>
+    <figure class="relative aspect-[4/3] max-h-[30rem] overflow-hidden md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:max-h-none md:w-[48%]">
+      <Image
+        src={doctorPhoto}
+        widths={[400, 640, 800, 960]}
+        sizes="(min-width: 768px) 48vw, 100vw"
+        format="webp"
+        quality={85}
+        alt={t(locale, "home.heroImageAlt")}
+        loading="eager"
+        fetchpriority="high"
+        class="size-full object-cover object-[50%_37%]"
+      />
+      <figcaption class="absolute inset-x-0 bottom-0 bg-linear-to-t from-[#042629]/95 via-[#042629]/55 to-transparent px-5 pt-16 pb-6 text-white sm:px-8 lg:px-12 lg:pt-28 lg:pb-9">
+        <a href={localizePath("/about/#chief-physician-heading", locale)} class="group inline-flex max-w-full items-center gap-5">
+          <span>
+            <span class="block font-serif text-2xl lg:text-3xl">{t(locale, "clinic.chiefName")}</span>
+            <span class="mt-1 block text-sm lg:text-base">{t(locale, "clinic.chiefExperience")}</span>
+          </span>
+          <span class="grid size-11 shrink-0 place-items-center rounded-full border border-white/65 text-xl transition-colors group-hover:bg-white group-hover:text-primary" aria-hidden="true">↗</span>
         </a>
+      </figcaption>
+    </figure>
+  </header>
 
-        <a
-          class="group inline-flex min-h-14 items-center justify-center gap-3 rounded-xl border-2 border-primary/20 bg-background/80 px-8 text-base font-semibold text-primary backdrop-blur-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:bg-primary hover:text-primary-foreground hover:shadow-md active:translate-y-0"
-          href={clinicContact.phoneHref}
-          data-tracking-location="home_contact_banner"
-        >
-          <svg class="size-5 transition-transform duration-300 group-hover:rotate-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
-          </svg>
-          <span>{clinicContact.phoneDisplay}</span>
-        </a>
-      </div>
+  <section class="bg-primary text-white" aria-label={t(locale, "home.pricesLabel")}>
+    <Container>
+      <ul class="grid divide-y divide-white/20 py-2 md:grid-cols-3 md:divide-x md:divide-y-0 md:py-6 lg:py-7">
+        {fees.map(({id, title, href}) => (
+          <li class="md:px-5 md:first:pl-0 md:last:pr-0 lg:px-9 xl:px-12">
+            <a class="group flex h-full items-center justify-between gap-2 py-4 hover:text-[#ebd5b8] md:py-1" href={localizePath(href, locale)}>
+              <span class="flex flex-1 items-center justify-between gap-3 md:block">
+                <span class="block text-sm leading-snug text-white/90 lg:text-base">{t(locale, title)}</span>
+                <span class="block whitespace-nowrap font-serif text-xl md:mt-1 md:text-3xl lg:text-4xl">
+                  {formatMedicalPrice(getMedicalPriceItem(id).priceUah, locale)}
+                </span>
+              </span>
+              <span class="text-xl text-accent motion-safe:transition-transform motion-safe:group-hover:translate-x-1 md:text-2xl" aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </Container>
   </section>
 
+  <section class="py-12 sm:py-16 lg:py-20" aria-labelledby="services-heading">
+    <Container>
+      <div class="flex flex-wrap items-center justify-between gap-x-5 gap-y-2 text-primary">
+        <h2 id="services-heading" class="text-4xl tracking-tight lg:text-5xl">{t(locale, "home.servicesTitle")}</h2>
+        <a class="inline-flex min-h-11 items-center gap-3 font-semibold underline decoration-accent underline-offset-6 hover:decoration-primary" href={localizePath("/services", locale)}>
+          {t(locale, "home.servicesLink")} <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:mt-9 lg:grid-cols-4 lg:gap-5">
+        {localizedServices.map((service) => (
+          <li class="min-w-0"><ServiceCard slug={service.slug} title={service.title} locale={locale} /></li>
+        ))}
+        {programs && !localizedServices.some(({slug}) => slug === "programs") && (
+          <li class="min-w-0"><ServiceCard slug="programs" title={programs.title} locale={locale} /></li>
+        )}
+      </ul>
+      <a class="group mt-5 flex min-h-24 items-center justify-between gap-4 overflow-hidden rounded-2xl border border-border bg-[#f8f6ef] pr-5 text-primary sm:pr-8" href={localizePath("/shop", locale)}>
+        <Image src={shopPhoto} width={380} format="webp" alt="" loading="lazy" class="hidden h-26 w-48 object-cover sm:block" />
+        <div class="flex-1 py-5 pl-5">
+          <p class="text-xs font-semibold uppercase tracking-[0.13em]">{t(locale, "home.shopWorldEyebrow")}</p>
+          <h3 class="mt-1 text-2xl lg:text-3xl">{t(locale, "home.shopWorldTitle")}</h3>
+        </div>
+        <span class="text-2xl motion-safe:transition-transform motion-safe:group-hover:translate-x-1" aria-hidden="true">→</span>
+      </a>
+    </Container>
+  </section>
+
+  <BookingSection locale={locale} />
   <ReviewsPanel locale={locale} />
 
-  <section class="min-w-0 border-t border-border bg-muted py-20 sm:py-24 lg:py-32" aria-labelledby="final-action-heading">
-    <Container
-      class="grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16"
-      data-reveal
-    >
-      <div class="lg:col-span-5 lg:pt-8">
-        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
-          {t(locale, "home.finalEyebrow")}
-        </p>
-        <h2 id="final-action-heading" class="mt-5 max-w-xl text-balance text-4xl font-medium leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-          {t(locale, "home.finalTitle")}
-        </h2>
-        <p class="mt-6 max-w-lg text-base leading-7 text-muted-foreground">
-          {t(locale, "home.finalBody")}
-        </p>
+  <section id="location" class="scroll-mt-20 border-t border-border bg-[#f8f6ef] py-12 sm:py-16 lg:py-20" aria-labelledby="location-heading">
+    <Container>
+      <div class="mb-8 flex flex-wrap items-center justify-between gap-5 text-primary">
+        <div>
+          <h2 id="location-heading" class="text-4xl tracking-tight lg:text-5xl">{t(locale, "home.visitTitle")}</h2>
+          <address class="mt-3 text-base not-italic sm:text-lg">
+            {t(locale, "clinic.city")}, {t(locale, "clinic.street")}, {t(locale, "clinic.floor")}
+          </address>
+        </div>
+        <a class="inline-flex min-h-12 items-center gap-3 rounded-xl bg-primary px-6 font-semibold text-white hover:bg-[#185551]" href={localizePath("/contacts", locale)}>
+          {t(locale, "home.contactLink")} <span aria-hidden="true">→</span>
+        </a>
       </div>
-      <div class="lg:col-span-7 xl:pl-8">
-        <AppointmentForm locale={locale} />
-      </div>
+      <Wayfinding locale={locale} />
     </Container>
   </section>
 </BaseLayout>

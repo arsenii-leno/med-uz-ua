@@ -35,7 +35,6 @@ const total = certificates.length;
             <button
               type="button"
               class="group relative block w-full overflow-hidden rounded-2xl border border-border/80 bg-card p-3.5 text-left shadow-md shadow-primary/[0.03] transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 focus-visible:border-primary sm:p-5"
-              aria-label={`${t(locale, "about.certificateOpen")}. ${position}`}
               data-certificate-open
               data-certificate-src={certificate.src}
               data-certificate-width={String(certificate.width)}
@@ -47,23 +46,23 @@ const total = certificates.length;
                   src={certificate.src}
                   width={certificate.width}
                   height={certificate.height}
-                  alt={t(locale, "about.certificateImageAlt")}
+                  alt=""
                   loading="lazy"
                   decoding="async"
                 />
-                <div class="absolute inset-0 bg-primary/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
+                <div aria-hidden="true" class="absolute inset-0 bg-primary/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100 flex items-center justify-center">
                   <span class="rounded-full bg-primary/90 px-3.5 py-1.5 text-xs font-semibold text-primary-foreground shadow-sm backdrop-blur-xs">
                     {t(locale, "about.certificateOpen")} 🔍
                   </span>
                 </div>
               </div>
 
-              <div class="mt-4 flex items-center justify-between">
+              <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
                 <span class="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                   {position}
                 </span>
                 <span class="text-xs font-bold text-primary group-hover:underline">
-                  Переглянути →
+                  {t(locale, "about.certificateOpen")} <span aria-hidden="true">→</span>
                 </span>
               </div>
             </button>

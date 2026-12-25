@@ -76,12 +76,16 @@ export function createLeadDispatcher(
     const leadApiUrl = environment.LEAD_API_URL?.trim();
     const leadApiToken = environment.LEAD_API_TOKEN?.trim();
 
-    let delivered = false;
+    const deliveries: Promise<Response>[] = [];
+    // Some adapters throw synchronously. Each channel must still get its
+    // own attempt, with a single timeout window for the patient's request.
+    const send = async (url: string, options: RequestInit) =>
+      fetcher(url, { ...options, signal: AbortSignal.timeout(8_000) });
 
     // 1. Пряма відправка в Telegram
     if (botToken && chatId) {
       const telegramUrl = `https://api.telegram.org/bot${botToken}/sendMessage`;
-      const response = await fetcher(telegramUrl, {
+      deliveries.push(send(telegramUrl, {
         method: "POST",
         headers: {
           "content-type": "application/json",
@@ -91,34 +95,24 @@ export function createLeadDispatcher(
           text: formatTelegramMessage(appointment),
           parse_mode: "HTML",
         }),
-        signal: AbortSignal.timeout(8_000),
-      });
-
-      if (response.ok) {
-        delivered = true;
-      }
+      }));
     }
 
     // 2. Резервна відправка в Lead CRM API (якщо налаштовано)
     if (leadApiUrl && leadApiToken) {
-      try {
-        const response = await fetcher(leadApiUrl, {
-          method: "POST",
-          headers: {
-            accept: "application/json",
-            authorization: `Bearer ${leadApiToken}`,
-            "content-type": "application/json",
-          },
-          body: JSON.stringify(appointment),
-          signal: AbortSignal.timeout(8_000),
-        });
-        if (response.ok) delivered = true;
-      } catch {
-        // ігноруємо помилку, якщо Telegram уже доставив
-      }
+      deliveries.push(send(leadApiUrl, {
+        method: "POST",
+        headers: {
+          accept: "application/json",
+          authorization: `Bearer ${leadApiToken}`,
+          "content-type": "application/json",
+        },
+        body: JSON.stringify(appointment),
+      }));
     }
 
-    if (!delivered) {
+    const results = await Promise.allSettled(deliveries);
+    if (!results.some((result) => result.status === "fulfilled" && result.value.ok)) {
       throw new Error("LEAD_DISPATCH_FAILED");
     }
   };

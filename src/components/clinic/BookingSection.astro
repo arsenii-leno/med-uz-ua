@@ -1,0 +1,31 @@
+---
+import { clinicContact } from "../../lib/clinic";
+import { localizePath, t, type Locale } from "../../lib/i18n";
+import Container from "../ui/Container.astro";
+import AppointmentForm from "./AppointmentForm.astro";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<section class="bg-primary py-10 text-white sm:py-16" aria-labelledby="booking-help">
+  <Container class="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
+    <div class="max-w-lg">
+      <h2 id="booking-help" class="text-balance text-4xl tracking-tight lg:text-5xl">{t(locale, "home.finalTitle")}</h2>
+      <p class="mt-4 text-base leading-relaxed text-white/85 sm:text-lg">{t(locale, "home.finalBody")}</p>
+      <p class="mt-8 text-xs font-semibold uppercase tracking-[0.15em] text-accent">{t(locale, "home.finalEyebrow")}</p>
+      <a class="inline-flex min-h-12 items-center font-serif text-3xl hover:underline sm:text-4xl" href={clinicContact.phoneHref} data-tracking-location="booking_section">
+        {clinicContact.phoneDisplay}
+      </a>
+      <div class="mt-4 border-t border-white/25 pt-3">
+        <a class="inline-flex min-h-11 items-center gap-3 hover:underline" href={localizePath("/contacts", locale)}>
+          {t(locale, "clinic.city")}, {t(locale, "clinic.street")} <span class="text-accent" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+    <AppointmentForm locale={locale} />
+  </Container>
+</section>

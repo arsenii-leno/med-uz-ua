@@ -53,7 +53,7 @@ export function isNavigationItemActive(
 export function routeHasAppointmentForm(pathname: string): boolean {
   const routePath = normalizePathname(stripLocalePrefix(pathname));
 
-  if (routePath === "/" || routePath === "/blog") {
+  if (["/", "/blog", "/services", "/contacts", "/about"].includes(routePath)) {
     return true;
   }
 

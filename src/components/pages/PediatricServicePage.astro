@@ -14,7 +14,11 @@ import {
   t,
   type Locale,
 } from "../../lib/i18n";
-import { formatMedicalPrice } from "../../lib/medical-prices";
+import {
+  formatMedicalPrice,
+  formatMedicalStartingPrice,
+  getMedicalPriceItem,
+} from "../../lib/medical-prices";
 import { getAppointmentHref } from "../../lib/navigation";
 
 interface Props {
@@ -23,6 +27,8 @@ interface Props {
 
 const { locale = defaultLocale } = Astro.props;
 const appointmentHref = getAppointmentHref(Astro.url.pathname, locale);
+const initialPrice = formatMedicalPrice(getMedicalPriceItem(4).priceUah, locale);
+const fittingPrices = ([20, 21, 22] as const).map((id) => getMedicalPriceItem(id).priceUah);
 const callAriaLabel = t(locale, "services.callAria", {
   phone: clinicContact.phoneDisplay,
 });
@@ -96,9 +102,13 @@ const faqs: readonly FaqItem[] = [
         <p class="mt-6 max-w-2xl text-base font-light leading-relaxed text-primary-foreground/80 sm:text-lg">
           {t(locale, "pediatric.heroIntro")}
         </p>
+        <a class="mt-5 inline-flex min-h-11 flex-wrap items-baseline gap-x-3 gap-y-1 py-2 text-sm text-primary-foreground underline decoration-accent/70 underline-offset-4 hover:text-accent" href="#pediatric-pricing-heading">
+          {t(locale, "pediatric.itemInitial")}
+          <strong class="whitespace-nowrap text-base tabular-nums text-accent">{initialPrice}</strong>
+        </a>
 
         <!-- CTAs -->
-        <div class="mt-8 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
+        <div class="mt-4 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
           <a
             class="focus-ring-primary inline-flex min-h-13 items-center justify-center rounded-xl bg-accent px-7 text-sm font-semibold text-primary shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent/90 hover:shadow-lg active:translate-y-0"
             href={appointmentHref}
@@ -134,7 +144,7 @@ const faqs: readonly FaqItem[] = [
             sizes="(min-width: 1024px) 42vw, 100vw"
           />
           <figcaption class="absolute bottom-0 inset-x-0 bg-primary/90 p-4 text-xs tracking-wider uppercase text-primary-foreground/80 backdrop-blur-sm">
-            {clinicContact.city} · {clinicContact.streetAddress}
+            {t(locale, "clinic.city")} · {t(locale, "clinic.streetAddress")}
           </figcaption>
         </figure>
       </div>
@@ -166,7 +176,7 @@ const faqs: readonly FaqItem[] = [
         <span class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
           {t(locale, "pediatric.pricingEyebrow")}
         </span>
-        <h2 id="pediatric-pricing-heading" class="mt-3 font-serif text-3xl font-medium tracking-tight text-foreground sm:text-4xl">
+        <h2 id="pediatric-pricing-heading" class="mt-3 scroll-mt-28 font-serif text-3xl font-medium tracking-tight text-foreground sm:text-4xl">
           {t(locale, "pediatric.pricingTitle")}
         </h2>
         <p class="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
@@ -179,7 +189,7 @@ const faqs: readonly FaqItem[] = [
         <!-- Consultation Card -->
         <article class="flex flex-col justify-between rounded-2xl border border-accent/30 bg-[#FDFBF7] p-6 shadow-[0_4px_20px_rgb(243,235,217,0.3)] transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:border-accent/50 hover:bg-[#faf5ea] hover:shadow-xl hover:shadow-accent/[0.04] sm:p-7">
           <div>
-            <span class="text-xs font-semibold tracking-wider text-accent uppercase">
+            <span class="text-xs font-semibold tracking-wider text-primary uppercase">
               {t(locale, "services.groupConsultations")}
             </span>
             <h3 class="mt-2 font-serif text-xl font-medium leading-snug text-foreground">
@@ -188,7 +198,7 @@ const faqs: readonly FaqItem[] = [
           </div>
           <div class="mt-6 border-t border-[#f2ebd9] pt-4">
             <p class="font-serif text-3xl font-semibold tabular-nums text-primary">
-              {formatMedicalPrice(700, locale)}
+              {initialPrice}
             </p>
           </div>
         </article>
@@ -205,7 +215,7 @@ const faqs: readonly FaqItem[] = [
           </div>
           <div class="mt-6 border-t border-[#f2ebd9] pt-4">
             <p class="font-serif text-3xl font-semibold tabular-nums text-primary">
-              {formatMedicalPrice(600, locale)}
+              {formatMedicalPrice(getMedicalPriceItem(5).priceUah, locale)}
             </p>
           </div>
         </article>
@@ -222,7 +232,7 @@ const faqs: readonly FaqItem[] = [
           </div>
           <div class="mt-6 border-t border-[#f2ebd9] pt-4">
             <p class="font-serif text-3xl font-semibold tabular-nums text-primary">
-              {formatMedicalPrice(200, locale)}
+              {formatMedicalPrice(getMedicalPriceItem(7).priceUah, locale)}
             </p>
           </div>
         </article>
@@ -239,10 +249,19 @@ const faqs: readonly FaqItem[] = [
           </div>
           <div class="mt-6 border-t border-[#f2ebd9] pt-4">
             <p class="font-serif text-2xl font-semibold tabular-nums text-primary">
-              {t(locale, "adult.packagePrice").replace("700", "300")}
+              {formatMedicalStartingPrice(Math.min(...fittingPrices), locale)}
             </p>
           </div>
         </article>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a class="focus-ring-primary inline-flex min-h-12 items-center rounded-xl bg-primary px-6 text-sm font-semibold text-primary-foreground hover:bg-primary/90" href={appointmentHref}>
+          {t(locale, "pediatric.bookCta")}
+        </a>
+        <a class="inline-flex min-h-11 items-center text-sm font-semibold text-primary underline underline-offset-4" href={localizePath("/services#prices", locale)}>
+          {t(locale, "services.listEyebrow")}
+        </a>
       </div>
 
       <!-- Kindergarten / School Vision Screening Feature Box -->

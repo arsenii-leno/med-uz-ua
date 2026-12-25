@@ -483,6 +483,7 @@ export function trackPhoneClick(placement: PhonePlacement): boolean {
 }
 
 export interface AppointmentSuccessOptions {
+  readonly contentId?: string;
   readonly selectedService?: string;
   readonly formId?: string;
   readonly formName?: string;
@@ -506,6 +507,7 @@ export function trackAppointmentFormSuccess(options?: AppointmentSuccessOptions)
     form_name: formName,
     service_type: serviceType,
     page_location: pageLocation,
+    ...(options?.contentId ? { content_id: options.contentId } : {}),
   });
 
   // 2. WordPress CF7 compatibility

@@ -13,7 +13,12 @@ import {
   t,
   type Locale,
 } from "../../lib/i18n";
-import { formatMedicalPrice } from "../../lib/medical-prices";
+import {
+  formatMedicalPrice,
+  formatMedicalStartingPrice,
+  getMedicalPriceItem,
+  getMedicalServiceDisplayName,
+} from "../../lib/medical-prices";
 import { getAppointmentHref } from "../../lib/navigation";
 
 interface Props {
@@ -22,6 +27,8 @@ interface Props {
 
 const { locale = defaultLocale } = Astro.props;
 const appointmentHref = getAppointmentHref(Astro.url.pathname, locale);
+const packagePrice = formatMedicalStartingPrice(getMedicalPriceItem(2).priceUah, locale);
+const otherPrices = ([1, 6, 7, 14] as const).map(getMedicalPriceItem);
 const callAriaLabel = t(locale, "services.callAria", {
   phone: clinicContact.phoneDisplay,
 });
@@ -102,7 +109,7 @@ const faqs: readonly FaqItem[] = [
               {t(locale, "adult.packageBadge")}
             </span>
             <span class="font-serif text-2xl font-bold tabular-nums text-accent sm:text-3xl">
-              {t(locale, "adult.packagePrice")}
+              {packagePrice}
             </span>
           </div>
           <p class="mt-3 font-serif text-xl font-medium text-primary-foreground sm:text-2xl">
@@ -150,7 +157,7 @@ const faqs: readonly FaqItem[] = [
             sizes="(min-width: 1024px) 38vw, 100vw"
           />
           <figcaption class="absolute bottom-0 inset-x-0 bg-primary/90 p-4 text-xs tracking-wider uppercase text-primary-foreground/80 backdrop-blur-sm">
-            {clinicContact.city} · {clinicContact.streetAddress}
+            {t(locale, "clinic.city")} · {t(locale, "clinic.streetAddress")}
           </figcaption>
         </figure>
       </div>
@@ -246,57 +253,29 @@ const faqs: readonly FaqItem[] = [
               </span>
             </dt>
             <dd class="font-serif text-xl font-bold tabular-nums text-primary sm:text-2xl">
-              {t(locale, "adult.packagePrice")}
+              {packagePrice}
             </dd>
           </div>
 
-          <div class="grid items-baseline gap-2 p-5 sm:grid-cols-[1fr_auto] sm:p-6 transition-colors hover:bg-[#faf5ea]/80">
-            <dt class="min-w-0">
-              <span class="font-serif text-lg font-medium text-foreground sm:text-xl">
-                {t(locale, "services.itemChiefPhysician")}
-              </span>
-              <span class="mt-1 block text-xs text-muted-foreground sm:text-sm">
-                {t(locale, "doctor.role")}
-              </span>
-            </dt>
-            <dd class="font-serif text-xl font-bold tabular-nums text-primary sm:text-2xl">
-              {formatMedicalPrice(800, locale)}
-            </dd>
-          </div>
-
-          <div class="grid items-baseline gap-2 p-5 sm:grid-cols-[1fr_auto] sm:p-6 transition-colors hover:bg-[#faf5ea]/80">
-            <dt class="min-w-0">
-              <span class="font-serif text-lg font-medium text-foreground sm:text-xl">
-                {t(locale, "services.itemAdult")} — {t(locale, "pediatric.itemFollowup").replace("дитячого ", "")}
-              </span>
-            </dt>
-            <dd class="font-serif text-xl font-bold tabular-nums text-primary sm:text-2xl">
-              {formatMedicalPrice(600, locale)}
-            </dd>
-          </div>
-
-          <div class="grid items-baseline gap-2 p-5 sm:grid-cols-[1fr_auto] sm:p-6 transition-colors hover:bg-[#faf5ea]/80">
-            <dt class="min-w-0">
-              <span class="font-serif text-lg font-medium text-foreground sm:text-xl">
-                {t(locale, "services.itemAutorefractometry")} (2 ока)
-              </span>
-            </dt>
-            <dd class="font-serif text-xl font-bold tabular-nums text-primary sm:text-2xl">
-              {formatMedicalPrice(200, locale)}
-            </dd>
-          </div>
-
-          <div class="grid items-baseline gap-2 p-5 sm:grid-cols-[1fr_auto] sm:p-6 transition-colors hover:bg-[#faf5ea]/80">
-            <dt class="min-w-0">
-              <span class="font-serif text-lg font-medium text-foreground sm:text-xl">
-                {t(locale, "services.itemVolk")} (2 ока)
-              </span>
-            </dt>
-            <dd class="font-serif text-xl font-bold tabular-nums text-primary sm:text-2xl">
-              {formatMedicalPrice(300, locale)}
-            </dd>
-          </div>
+          {otherPrices.map((item) => (
+            <div class="grid items-baseline gap-2 p-5 sm:grid-cols-[1fr_auto] sm:p-6 transition-colors hover:bg-[#faf5ea]/80">
+              <dt class="min-w-0 break-words font-serif text-lg font-medium text-foreground sm:text-xl">
+                {getMedicalServiceDisplayName(item, locale)}
+              </dt>
+              <dd class="font-serif text-xl font-bold tabular-nums text-primary sm:text-2xl">
+                {formatMedicalPrice(item.priceUah, locale)}
+              </dd>
+            </div>
+          ))}
         </dl>
+      </div>
+      <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a class="focus-ring-primary inline-flex min-h-12 items-center rounded-xl bg-primary px-6 text-sm font-semibold text-primary-foreground hover:bg-primary/90" href={appointmentHref}>
+          {t(locale, "actions.bookConsultation")}
+        </a>
+        <a class="inline-flex min-h-11 items-center text-sm font-semibold text-primary underline underline-offset-4" href={localizePath("/services#prices", locale)}>
+          {t(locale, "services.listEyebrow")}
+        </a>
       </div>
     </Container>
   </section>
