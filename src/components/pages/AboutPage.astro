@@ -2,7 +2,8 @@
 import Container from "../ui/Container.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CertificateGallery from "../clinic/CertificateGallery.astro";
-import { certificateAssets, siteImageAssets } from "../../lib/assets";
+import PhysicianPortrait from "../clinic/PhysicianPortrait.astro";
+import { certificateAssets } from "../../lib/assets";
 import {
   localizePath,
   t,
@@ -37,62 +38,29 @@ const philosophyThemes: readonly CopyCard[] = [
   locale={locale}
 >
   <article>
-    <!-- Hero Header -->
-    <header class="border-b border-primary-foreground/15 bg-primary text-primary-foreground">
-      <Container class="grid gap-10 py-16 sm:py-20 lg:grid-cols-12 lg:gap-16 lg:py-24">
-        <div class="lg:col-span-7">
-          <span class="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.22em] text-accent">
-            <span class="size-1.5 rounded-full bg-accent animate-pulse" aria-hidden="true"></span>
-            {t(locale, "about.clinicIdentity")}
-          </span>
-          <h1 class="mt-6 text-balance font-serif text-4xl font-medium leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-            {t(locale, "about.heroTitle")}
-          </h1>
-        </div>
 
-        <div class="flex flex-col justify-end border-t border-primary-foreground/20 pt-7 lg:col-span-5 lg:border-t-0 lg:border-l lg:border-primary-foreground/15 lg:pl-10 lg:pt-0">
-          <p class="font-serif text-xl leading-relaxed text-primary-foreground/90 sm:text-2xl">
-            "{t(locale, "about.heroQuote")}"
-          </p>
-          <p class="mt-5 text-sm font-light leading-relaxed text-primary-foreground/75 sm:text-base">
-            {t(locale, "about.heroIntro")}
-          </p>
-        </div>
-      </Container>
+    <header class="shell pt-10 sm:pt-16">
+      <p class="kicker text-muted-foreground">{t(locale,"about.clinicIdentity")}</p>
+      <h1 class="display max-w-4xl mt-4">{t(locale,"about.heroTitle")}</h1>
+      <p class="intro mt-5 max-w-4xl">{t(locale,"about.heroIntro")}</p>
     </header>
-
     <!-- Головна лікарка та експертиза -->
     <section
-      class="border-b border-border bg-background py-16 sm:py-20 lg:py-28"
+      class="border-b border-border bg-background py-12 lg:py-16"
       aria-labelledby="chief-physician-heading"
     >
       <Container class="grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
-        <!-- Фотографія лікаря з м'якою тінню та скругленням -->
-        <figure class="lg:col-span-5">
-          <div class="group relative overflow-hidden rounded-2xl border border-border/80 bg-muted/40 shadow-xl shadow-primary/5 transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10 lg:rounded-3xl">
-            <img
-              class="aspect-[4/5] size-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-              src={siteImageAssets.miroslavaLeno.src}
-              width={siteImageAssets.miroslavaLeno.width}
-              height={siteImageAssets.miroslavaLeno.height}
-              alt={t(locale, "about.portraitAlt")}
-              loading="eager"
-              decoding="async"
-              sizes="(min-width: 1024px) 38vw, 100vw"
-            />
-          </div>
-        </figure>
-
+        <div class="lg:col-span-5"><PhysicianPortrait locale={locale}/></div>
         <!-- Текстовий блок лікаря -->
         <div class="flex flex-col justify-center lg:col-span-7">
           <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-primary">
-            <span class="size-2 rounded-full bg-primary" aria-hidden="true"></span>
+
             {t(locale, "about.doctorEyebrow")}
           </div>
 
           <h2
             id="chief-physician-heading"
-            class="mt-4 font-serif text-3xl font-medium tracking-tight sm:text-4xl lg:text-5xl"
+            class="display mt-4"
           >
             {t(locale, "clinic.chiefName")}
           </h2>
@@ -102,8 +70,8 @@ const philosophyThemes: readonly CopyCard[] = [
           </p>
 
           <!-- Картки характеристик -->
-          <dl class="mt-8 grid gap-4 sm:grid-cols-2">
-            <div class="rounded-2xl border border-border/80 bg-card p-5 sm:p-6 shadow-xs">
+          <dl class="mt-8 grid gap-4 sm:grid-cols-2 border-y border-border py-6">
+            <div class="min-w-0">
               <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 {t(locale, "about.roleLabel")}
               </dt>
@@ -111,7 +79,7 @@ const philosophyThemes: readonly CopyCard[] = [
                 {t(locale, "clinic.chiefRole")}
               </dd>
             </div>
-            <div class="rounded-2xl border border-border/80 bg-card p-5 sm:p-6 shadow-xs">
+            <div class="min-w-0">
               <dt class="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 {t(locale, "about.experienceLabel")}
               </dt>
@@ -128,7 +96,7 @@ const philosophyThemes: readonly CopyCard[] = [
               href={appointmentHref}
             >
               <span>{t(locale, "about.book")}</span>
-              <span class="text-accent" aria-hidden="true">→</span>
+
             </a>
 
             <a

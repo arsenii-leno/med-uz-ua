@@ -16,6 +16,7 @@ import {
 } from "../../lib/navigation";
 import Container from "../ui/Container.astro";
 import ClinicWordmark from "./ClinicWordmark.astro";
+import ContactPhones from "./ContactPhones.astro";
 import SocialLinks from "./SocialLinks.astro";
 
 interface Props {
@@ -32,13 +33,6 @@ const legalLabels = {
   hu: { heading: "Jogi információ", offer: "Nyilvános ajánlat", privacy: "Adatvédelem", map: "Térkép megnyitása", analytics: "Analitikai beállítások" },
 } as const;
 const legalLabel = legalLabels[locale];
-const brandHomeLabel = {
-  uk: "European Ophthalmological Clinic — головна",
-  en: "European Ophthalmological Clinic home",
-  sk: "European Ophthalmological Clinic — domov",
-  hu: "European Ophthalmological Clinic — kezdőlap",
-} as const;
-
 function getNavigationLabel(href: string): string {
   switch (href) {
     case "/services":
@@ -86,25 +80,22 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
 
 <footer class="bg-primary text-primary-foreground">
   <Container class="py-16 sm:py-20 lg:py-24">
-    <div class="grid min-w-0 gap-10 border-b border-primary-foreground/15 pb-14 sm:grid-cols-2 lg:grid-cols-12 lg:gap-12">
-      <div class="min-w-0 sm:col-span-2 lg:col-span-4">
+    <div class="grid min-w-0 gap-10 border-b border-primary-foreground/15 pb-14 sm:grid-cols-2 lg:grid-cols-12 lg:gap-7">
+      <div class="min-w-0 sm:col-span-2 lg:col-span-3">
         <a
           class="focus-ring-primary inline-flex min-h-11 min-w-0 items-center"
           href={localizePath("/", locale)}
-          aria-label={brandHomeLabel[locale]}
         >
-          <ClinicWordmark tone="ivory" />
+          <ClinicWordmark tone="ivory" locale={locale} />
         </a>
-        <p class="mt-3 max-w-xs text-xs uppercase leading-5 tracking-[0.16em] text-primary-foreground/50">
-          {t(locale, "clinic.publicName")}
-        </p>
-        <p class="mt-5 max-w-sm text-sm leading-7 text-primary-foreground/65">
+
+        <p class="mt-5 max-w-sm text-sm leading-7 text-primary-foreground/85">
           {t(locale, "footer.tagline")}
         </p>
       </div>
 
-      <div class="min-w-0 lg:col-span-2">
-        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/50">
+      <div class="min-w-0 lg:col-span-3">
+        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/80">
           {t(locale, "footer.contactHeading")}
         </h2>
         <address class="mt-5 text-sm not-italic leading-7 text-primary-foreground/75">
@@ -114,13 +105,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
           <a class="mt-2 inline-flex min-h-11 items-center border-b border-primary-foreground/25 transition-colors hover:border-accent hover:text-accent" href={clinicContact.mapHref} target="_blank" rel="noopener noreferrer">
             {legalLabel.map}
           </a>
-          <a
-            class="mt-2 inline-flex min-h-11 items-center border-b border-primary-foreground/25 transition-colors hover:border-primary-foreground hover:text-primary-foreground"
-            href={legalConfig.phoneHref}
-            data-tracking-location="footer"
-          >
-            {legalConfig.phoneDisplay}
-          </a>
+          <div class="mt-4 text-white"><ContactPhones locale={locale}/></div>
           <a
             class="mt-2 inline-flex min-h-11 max-w-full items-center break-all border-b border-primary-foreground/25 transition-colors hover:border-primary-foreground hover:text-primary-foreground"
             href={`mailto:${legalConfig.email}`}
@@ -131,7 +116,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
       </div>
 
       <nav class="min-w-0 lg:col-span-2" aria-label={t(locale, "a11y.footerNavigation")}>
-        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/50">
+        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/80">
           {t(locale, "footer.explore")}
         </h2>
         <ul class="mt-5 space-y-1 text-sm text-primary-foreground/75">
@@ -166,7 +151,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
       </div>
 
       <nav class="min-w-0 lg:col-span-2" aria-label={legalLabel.heading}>
-        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/50">
+        <h2 class="break-words font-sans text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/80">
           {legalLabel.heading}
         </h2>
         <ul class="mt-5 space-y-1 text-sm text-primary-foreground/75">
@@ -177,7 +162,7 @@ function isFooterItemCurrent(item: NavigationItem): boolean {
       </nav>
     </div>
 
-    <div class="flex flex-col gap-3 pt-7 text-xs text-primary-foreground/50 sm:flex-row sm:items-center sm:justify-between">
+    <div class="flex flex-col gap-3 pt-7 text-xs text-primary-foreground/80 sm:flex-row sm:items-center sm:justify-between">
       <p>&copy; {currentYear} {legalConfig.shortLegalName}</p>
       <p>{t(locale, "footer.closing")}</p>
     </div>

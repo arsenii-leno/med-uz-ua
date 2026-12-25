@@ -80,14 +80,14 @@ const faqs: readonly FaqItem[] = [
 
   <!-- Hero Section -->
   <header class="bg-primary text-primary-foreground">
-    <Container class="grid gap-12 py-16 sm:py-20 lg:grid-cols-12 lg:items-center lg:gap-16 lg:py-24">
-      <div class="min-w-0 lg:col-span-7" data-reveal>
-        <span class="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.22em] text-accent">
-          <span class="size-1.5 rounded-full bg-accent animate-pulse" aria-hidden="true"></span>
+    <Container class="grid gap-10 py-10 sm:py-14 lg:grid-cols-12 lg:items-center lg:gap-16 lg:py-16">
+      <div class="min-w-0 lg:col-span-7">
+        <span class="kicker text-accent">
+
           {t(locale, "adult.heroEyebrow")}
         </span>
 
-        <h1 class="mt-6 text-balance font-serif text-3xl font-medium leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+        <h1 class="display mt-5 !text-white">
           {t(locale, "adult.heroTitle")}
         </h1>
 
@@ -137,7 +137,7 @@ const faqs: readonly FaqItem[] = [
       </div>
 
       <!-- Photography Column -->
-      <div class="relative min-w-0 lg:col-span-5" data-reveal>
+      <div class="relative min-w-0 lg:col-span-5">
         <figure class="group relative overflow-hidden rounded-2xl border border-primary-foreground/20 bg-muted/40 shadow-2xl transition-all duration-500 hover:shadow-primary/20 lg:rounded-3xl">
           <img
             class="aspect-[3/4] size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
@@ -150,7 +150,7 @@ const faqs: readonly FaqItem[] = [
             sizes="(min-width: 1024px) 38vw, 100vw"
           />
           <figcaption class="absolute bottom-0 inset-x-0 bg-primary/90 p-4 text-xs tracking-wider uppercase text-primary-foreground/80 backdrop-blur-sm">
-            {clinicContact.city} · {clinicContact.streetAddress}
+            {t(locale,"clinic.city")} · {t(locale,"clinic.street")}
           </figcaption>
         </figure>
       </div>
@@ -160,7 +160,7 @@ const faqs: readonly FaqItem[] = [
   <!-- 4-Stage Examination Workflow -->
   <section class="bg-[#FDFBF7] py-16 sm:py-20 lg:py-28" aria-labelledby="workflow-heading">
     <Container>
-      <div class="max-w-2xl" data-reveal>
+      <div class="max-w-2xl">
         <span class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
           {t(locale, "adult.workflowEyebrow")}
         </span>
@@ -172,7 +172,7 @@ const faqs: readonly FaqItem[] = [
         </p>
       </div>
 
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-reveal data-reveal-sequence>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {workflowStages.map((stage) => (
           <article class="relative flex flex-col justify-between rounded-2xl border border-[#f2ebd9] bg-[#faf6ee] p-6 shadow-[0_4px_20px_rgb(243,235,217,0.3)] transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:border-accent/40 hover:bg-[#faf5ea] hover:shadow-xl hover:shadow-accent/[0.04] sm:p-7">
             <div>
@@ -198,7 +198,7 @@ const faqs: readonly FaqItem[] = [
   <!-- Early Glaucoma & Cataract Screening Note -->
   <section class="border-y border-[#f2ebd9] bg-[#faf6ee] py-16 sm:py-20" aria-labelledby="glaucoma-heading">
     <Container>
-      <div class="mx-auto max-w-4xl rounded-2xl border border-accent/25 bg-[#FDFBF7] p-8 shadow-[0_8px_30px_rgb(243,235,217,0.35)] sm:p-10 lg:p-12" data-reveal>
+      <div class="mx-auto max-w-4xl rounded-2xl border border-accent/25 bg-[#FDFBF7] p-8 shadow-[0_8px_30px_rgb(243,235,217,0.35)] sm:p-10 lg:p-12">
         <div class="flex flex-col gap-6 sm:flex-row sm:items-start">
           <div class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary text-accent">
             <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -222,7 +222,7 @@ const faqs: readonly FaqItem[] = [
   <!-- Pricing Table Section -->
   <section class="bg-[#FDFBF7] py-16 sm:py-20 lg:py-28" aria-labelledby="pricing-heading">
     <Container>
-      <div class="max-w-2xl" data-reveal>
+      <div class="max-w-2xl">
         <span class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
           {t(locale, "adult.pricingEyebrow")}
         </span>
@@ -234,7 +234,7 @@ const faqs: readonly FaqItem[] = [
         </p>
       </div>
 
-      <div class="mt-10 overflow-hidden rounded-2xl border border-[#f2ebd9] bg-[#faf6ee] shadow-[0_4px_20px_rgb(243,235,217,0.25)]" data-reveal>
+      <div class="mt-10 overflow-hidden rounded-2xl border border-[#f2ebd9] bg-[#faf6ee] shadow-[0_4px_20px_rgb(243,235,217,0.25)]">
         <dl class="divide-y divide-[#f2ebd9]">
           <div class="grid items-baseline gap-2 p-5 sm:grid-cols-[1fr_auto] sm:p-6 transition-colors hover:bg-[#faf5ea]/80">
             <dt class="min-w-0">
@@ -332,7 +332,7 @@ const faqs: readonly FaqItem[] = [
     aria-labelledby="adult-booking-title"
   >
     <Container class="grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
-      <div class="min-w-0 lg:col-span-5 lg:pt-8" data-reveal>
+      <div class="min-w-0 lg:col-span-5 lg:pt-8">
         <span class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
           {t(locale, "adult.finalEyebrow")}
         </span>

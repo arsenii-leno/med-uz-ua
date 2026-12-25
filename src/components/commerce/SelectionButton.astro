@@ -1,0 +1,31 @@
+---
+import Icon from "../ui/Icon.astro";
+import { t, type Locale } from "../../lib/i18n";
+interface Props {
+  id: string;
+  locale: Locale;
+}
+const { id, locale } = Astro.props;
+---
+
+<button
+  type="button"
+  class="save action outline-action"
+  data-save={id}
+  aria-pressed="false"
+  data-on={t(locale, "shop.saved")}
+  data-off={t(locale, "shop.save")}
+>
+  <Icon name="heart" size={19} />
+  <span>{t(locale, "shop.save")}</span>
+</button>
+<style>
+  .save {
+    min-height: 48px;
+    font-size: 0.94rem;
+    padding-inline: 0.9rem;
+  }
+  .save[aria-pressed="true"] :global(svg) {
+    fill: currentColor;
+  }
+</style>

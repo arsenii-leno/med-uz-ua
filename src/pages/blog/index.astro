@@ -118,7 +118,7 @@ const chipClass =
       <ol class="flex min-h-14 items-center gap-2 text-xs font-medium text-muted-foreground sm:text-sm">
         <li><a class="focus-ring-primary inline-flex min-h-11 items-center transition-colors hover:text-primary" href="/">Головна</a></li>
         <li aria-hidden="true" class="text-[#e6dcc4]">/</li>
-        <li><span class="text-foreground" aria-current="page">Статті</span></li>
+        <li><span class="text-primary" aria-current="page">Статті</span></li>
       </ol>
     </Container>
   </nav>
@@ -126,15 +126,15 @@ const chipClass =
   <header class="border-b border-[#f2ebd9] bg-[#FDFBF7] py-14 sm:py-20">
     <Container class="grid gap-12 lg:grid-cols-12 lg:items-end">
       <div class="lg:col-span-7">
-        <p class="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Бібліотека пацієнта</p>
-        <h1 class="mt-4 font-serif text-4xl font-medium leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+        <p class="kicker text-muted-foreground">Бібліотека пацієнта</p>
+        <h1 class="display mt-4">
           {BLOG_TITLE}
         </h1>
         <p class="mt-6 max-w-2xl text-lg leading-relaxed text-foreground/75">
           Спокійні й чесні відповіді на запитання, з якими приходять на прийом: що означає симптом, коли можна спостерігати, а коли варто записатися на огляд уже сьогодні.
         </p>
         <p class="mt-6 text-sm text-muted-foreground">
-          {pluralArticles(articles.length)} · джерела: NHS, Американська академія офтальмології, National Eye Institute
+          {pluralArticles(articles.length)} · джерела — NHS, Американська академія офтальмології, National Eye Institute
         </p>
       </div>
 
@@ -150,9 +150,7 @@ const chipClass =
                     href={articlePath(shortcut.slug)}
                   >
                     {shortcut.label}
-                    <svg class="size-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                    </svg>
+
                   </a>
                 </li>
               ))}
@@ -163,7 +161,7 @@ const chipClass =
     </Container>
   </header>
 
-  <div class="sticky top-16 z-20 border-b border-[#f2ebd9] bg-[#FDFBF7]/95 backdrop-blur-sm sm:top-16" data-blog-toolbar>
+  <div class="lg:sticky lg:top-[5.8rem] z-20 border-b border-[#f2ebd9] bg-[#FDFBF7]/95 backdrop-blur-sm" data-blog-toolbar>
     <Container class="flex flex-col gap-3 py-3 lg:flex-row lg:items-center lg:gap-6">
       <form class="relative w-full lg:max-w-sm" role="search" action={BLOG_BASE_PATH} data-blog-search-form>
         <label class="sr-only" for="blog-search">Пошук по статтях</label>
@@ -176,7 +174,7 @@ const chipClass =
           type="search"
           autocomplete="off"
           enterkeyhint="search"
-          placeholder="Пошук за симптомом або темою"
+          placeholder="Пошук за темою"
           class="focus-ring-primary min-h-12 w-full rounded-full border border-[#f2ebd9] bg-white pl-11 pr-4 text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none"
           data-blog-search
         />
@@ -212,7 +210,7 @@ const chipClass =
     </Container>
   </div>
 
-  <section class="scroll-mt-32 bg-[#FDFBF7] py-12 sm:py-16" id="articles" aria-label="Перелік статей">
+  <section class="scroll-mt-32 bg-background py-12 sm:py-16" id="articles" aria-label="Перелік статей">
     <Container>
       <p class="sr-only" role="status" aria-live="polite" data-blog-status></p>
       <p class="mb-8 hidden text-sm text-muted-foreground" data-blog-visible-count></p>

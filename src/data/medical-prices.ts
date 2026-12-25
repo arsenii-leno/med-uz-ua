@@ -23,7 +23,7 @@ export const MEDICAL_PRICE_ITEMS = [
     id: 2,
     officialSection: "ophthalmology",
     uiCategory: "consultations",
-    officialNameUk: "Первинна консультація офтальмолога*+ ВОТ(з40 р.)",
+    officialNameUk: "Первинна консультація офтальмолога* + ВОТ (з 40 р.)",
     priceUah: 700,
     noteUk: "*акційний комплексний (поглиблений) огляд",
   },
@@ -80,7 +80,7 @@ export const MEDICAL_PRICE_ITEMS = [
     id: 10,
     officialSection: "ophthalmology",
     uiCategory: "diagnostics",
-    officialNameUk: "Тонометрія за Маклаковим  2 ока",
+    officialNameUk: "Тонометрія за Маклаковим 2 ока",
     priceUah: 300,
   },
   {
@@ -180,7 +180,7 @@ export const MEDICAL_PRICE_ITEMS = [
     officialSection: "ophthalmology",
     uiCategory: "procedures",
     officialNameUk:
-      "Видалення стороннього тіла з поверхневих шарів рогівки та кон'юктиви 1 око",
+      "Видалення стороннього тіла з поверхневих шарів рогівки та кон’юнктиви 1 око",
     priceUah: 600,
   },
   {
@@ -244,14 +244,14 @@ export const MEDICAL_PRICE_ITEMS = [
     id: 33,
     officialSection: "ophthalmology",
     uiCategory: "diagnostics",
-    officialNameUk: 'Тести на синдром"сухого ока"',
+    officialNameUk: 'Тести на синдром «сухого ока»',
     priceUah: 200,
   },
   {
     id: 38,
     officialSection: "other-medical-services",
     uiCategory: "laboratory",
-    officialNameUk: "Бакпосів з ока+антибіотикограма (1 око)",
+    officialNameUk: "Бакпосів з ока + антибіотикограма (1 око)",
     priceUah: 600,
   },
   {
@@ -266,7 +266,7 @@ export const MEDICAL_PRICE_ITEMS = [
     id: 40,
     officialSection: "other-medical-services",
     uiCategory: "laboratory",
-    officialNameUk: "Забір матеріалу на БАК(у транс.середовище)",
+    officialNameUk: "Забір матеріалу на БАК (у транспортне середовище)",
     priceUah: 100,
   },
 ] as const satisfies readonly MedicalPriceItem[];
@@ -274,3 +274,5 @@ export const MEDICAL_PRICE_ITEMS = [
 export type MedicalPriceId = (typeof MEDICAL_PRICE_ITEMS)[number]["id"];
 export type CanonicalMedicalPriceItem = (typeof MEDICAL_PRICE_ITEMS)[number] &
   MedicalPriceItem;
+
+export const PRIMARY_EXAM = MEDICAL_PRICE_ITEMS[0];

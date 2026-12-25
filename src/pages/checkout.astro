@@ -10,7 +10,7 @@ const activeCatalog = await getActiveCartCatalogProducts();
 const serializedCatalog = JSON.stringify(activeCatalog);
 ---
 
-<BaseLayout title="Оформлення замовлення | Med.uz.ua" description="Оформлення замовлення оптики з доставкою Новою Поштою або самовивозом." locale={defaultLocale}>
+<BaseLayout title="Оформлення замовлення | Med.uz.ua" description="Оформлення замовлення оптики з доставкою Новою Поштою або самовивозом." locale={defaultLocale} alternateLocales={["uk"]} localeFallbackPath="/shop/">
   <header class="border-b border-border/80 bg-[#faf8f5] py-4">
     <Container>
       <nav class="flex items-center gap-2 text-xs font-medium text-muted-foreground">
@@ -23,7 +23,7 @@ const serializedCatalog = JSON.stringify(activeCatalog);
     </Container>
   </header>
 
-  <main class="py-10 sm:py-14" data-checkout-page data-catalog={serializedCatalog}>
+  <div class="py-10 sm:py-14" data-checkout-page data-catalog={serializedCatalog}>
     <Container>
       <h1 class="font-serif text-3xl font-medium tracking-tight text-foreground sm:text-4xl">
         Оформлення замовлення
@@ -152,7 +152,7 @@ const serializedCatalog = JSON.stringify(activeCatalog);
         </div>
       </div>
     </Container>
-  </main>
+  </div>
 </BaseLayout>
 
 <script>

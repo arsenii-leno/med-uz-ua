@@ -1,0 +1,39 @@
+---
+import { legalConfig } from "../../config/legal";
+import { clinicContact } from "../../lib/clinic";
+import { t, type Locale } from "../../lib/i18n";
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<div class="phones">
+  {[clinicContact, legalConfig].map((p, i) => (
+    <a href={p.phoneHref}>
+      <span>{t(locale, i ? "phone.second" : "phone.primary")}</span>
+      {p.phoneDisplay}
+    </a>
+  ))}
+</div>
+<style>
+  .phones {
+    display: grid;
+    gap: 0.6rem;
+    font: 600 1rem/1.35 var(--font-sans);
+  }
+  .phones a {
+    display: grid;
+    min-height: 44px;
+    align-content: center;
+    width: fit-content;
+    white-space: nowrap;
+  }
+  .phones span {
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+  .phones a:hover {
+    text-decoration: underline;
+  }
+</style>

@@ -23,10 +23,7 @@ type AppointmentApiResponse =
     }
   | {
       ok: false;
-      error:
-        | "INVALID_ORIGIN"
-        | "PAYLOAD_TOO_LARGE"
-        | "UPSTREAM_ERROR";
+      error: "INVALID_ORIGIN" | "PAYLOAD_TOO_LARGE" | "UPSTREAM_ERROR";
     };
 
 function jsonResponse(
@@ -44,10 +41,7 @@ function jsonResponse(
 }
 
 function invalidInput(fieldErrors: AppointmentFieldErrors = {}): Response {
-  return jsonResponse(
-    { ok: false, error: "INVALID_INPUT", fieldErrors },
-    400,
-  );
+  return jsonResponse({ ok: false, error: "INVALID_INPUT", fieldErrors }, 400);
 }
 
 function hasValidOrigin(request: Request): boolean {
@@ -93,6 +87,8 @@ const unavailableDispatcher: AppointmentDispatcher = async () => {
 export async function handleAppointmentRequest(
   request: Request,
   dispatchAppointment: AppointmentDispatcher = unavailableDispatcher,
+  loadCatalog = async (): Promise<readonly { id: string }[]> =>
+    (await import("../../lib/cms")).getAllActiveProducts(),
 ): Promise<Response> {
   if (!hasValidOrigin(request)) {
     return jsonResponse({ ok: false, error: "INVALID_ORIGIN" }, 403);
@@ -132,6 +128,13 @@ export async function handleAppointmentRequest(
   }
 
   try {
+    if (result.data.products) {
+      const active = new Set(
+        (await loadCatalog()).map((product) => product.id),
+      );
+      if (result.data.products.some((id) => !active.has(id)))
+        return invalidInput();
+    }
     await dispatchAppointment(result.data);
   } catch {
     return jsonResponse({ ok: false, error: "UPSTREAM_ERROR" }, 502);
@@ -141,7 +144,4 @@ export async function handleAppointmentRequest(
 }
 
 export const POST: APIRoute = ({ request, locals }) =>
-  handleAppointmentRequest(
-    request,
-    createLeadDispatcher(locals.runtime.env),
-  );
+  handleAppointmentRequest(request, createLeadDispatcher(locals.runtime.env));

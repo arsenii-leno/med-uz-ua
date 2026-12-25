@@ -1,57 +1,104 @@
 ---
+import { t, defaultLocale, type Locale } from "../../lib/i18n";
 interface Props {
-  readonly tone?: "emerald" | "ivory";
-  readonly compact?: boolean;
-  readonly class?: string;
+  locale?: Locale;
+  tone?: "ivory" | "emerald";
 }
-
-const {
-  tone = "emerald",
-  compact = false,
-  class: className,
-} = Astro.props;
+const { locale = defaultLocale, tone = "emerald" } = Astro.props;
 ---
 
-<!-- New typographic implementation; it is not represented as an official logo. -->
-<span
-  class:list={[
-    "clinic-wordmark inline-flex min-w-0 items-center",
-    tone === "ivory" ? "text-primary-foreground" : "text-primary",
-    className,
-  ]}
-  role="img"
-  aria-label="European Ophthalmological Clinic"
->
-  <svg
-    class:list={[
-      "block h-auto max-w-full overflow-visible",
-      compact ? "w-28 sm:w-[11.5rem]" : "w-[13.5rem] sm:w-[16rem]",
-    ]}
-    width={compact ? "184" : "256"}
-    height={compact ? "42" : "58"}
-    viewBox="0 0 256 58"
-    fill="none"
-    aria-hidden="true"
-    focusable="false"
-  >
-    <path d="M1 1v56" stroke="currentColor" stroke-width="2" />
-    <text
-      x="13"
-      y="25"
+<span class="wordmark" data-tone={tone}>
+  <svg viewBox="0 0 80 56" width="72" height="51" aria-hidden="true">
+    <path
+      d="M1 24C16 23 19 5 38 4c8-.4 16 2 22 7C37-.5 25 35 1 24Zm78 8C64 33 61 51 42 52c-8 .4-16-2-22-7 23 11.5 35-24 59-13Z"
       fill="currentColor"
-      font-family="Playfair Display, Georgia, serif"
-      font-size="24"
-      font-weight="500"
-      letter-spacing="-0.4"
-    >European</text>
-    <text
-      x="13"
-      y="45"
-      fill="currentColor"
-      font-family="Inter, Arial, sans-serif"
-      font-size="10.5"
-      font-weight="600"
-      letter-spacing="1.15"
-    >OPHTHALMOLOGICAL CLINIC</text>
+    />
+    <circle cx="40" cy="28" r="17" fill="currentColor" />
+    <g fill="var(--color-accent)">
+      {Array.from({ length: 12 }, (_, n) => (
+        <path
+          transform={`rotate(${n * 30} 40 28)`}
+          d="m40 12.8.63 1.36 1.45.17-1.07 1.02.28 1.46L40 16.1l-1.29.71.28-1.46-1.07-1.02 1.45-.17Z"
+        />
+      ))}
+    </g>
+    <circle
+      cx="40"
+      cy="28"
+      r="9"
+      fill="none"
+      stroke="var(--color-accent)"
+      stroke-width=".8"
+    />
+    <circle cx="44" cy="24" r="2.8" fill="var(--color-card)" />
   </svg>
+  <span>
+    <b>{t(locale, "brand.first")}</b>
+    <span>{t(locale, "brand.second")}</span>
+  </span>
 </span>
+<style>
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--color-primary);
+    vertical-align: middle;
+    line-height: 1;
+  }
+  .wordmark[data-tone="ivory"] {
+    color: var(--color-card);
+  }
+  .wordmark[data-tone="ivory"] svg {
+    color: var(--color-accent);
+  }
+  .wordmark[data-tone="ivory"] g,
+  .wordmark[data-tone="ivory"] circle:last-child {
+    fill: var(--color-primary);
+  }
+  .wordmark svg {
+    width: 3.95rem;
+    height: auto;
+    flex: none;
+  }
+  .wordmark b {
+    white-space: nowrap;
+    font: 500 1.62rem/0.98 var(--font-serif);
+    letter-spacing: -0.04em;
+    display: block;
+  }
+  .wordmark span span {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.005em;
+    font-weight: 600;
+    margin-top: 0.3rem;
+    white-space: nowrap;
+  }
+  @media (max-width: 600px) {
+    .wordmark {
+      gap: 0.35rem;
+    }
+    .wordmark svg {
+      width: 2.9rem;
+    }
+    .wordmark b {
+      font-size: 1.21rem;
+    }
+    .wordmark span span {
+      font-size: 0.6375rem;
+      letter-spacing: -0.02em;
+    }
+  }
+  @media (max-width: 365px) {
+    .wordmark svg {
+      width: 2.3rem;
+    }
+    .wordmark b {
+      font-size: 1.09rem;
+    }
+    .wordmark span span {
+      font-size: 0.6rem;
+    }
+  }
+</style>

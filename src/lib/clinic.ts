@@ -6,6 +6,10 @@ export const BOOKING_HREF: "/#appointment-form" = "/#appointment-form";
 export const GOOGLE_BUSINESS_PROFILE_HREF =
   "https://maps.app.goo.gl/miqJnuWSz2P81VCX6" as const;
 
+export const directionsHref =
+  "https://www.google.com/maps/dir/?api=1&destination=" +
+  encodeURIComponent("вул. Юрія Гойди, 10А, Ужгород, Україна");
+
 export const CLINIC_NAME: "Європейська офтальмологічна клініка" =
   "Європейська офтальмологічна клініка";
 

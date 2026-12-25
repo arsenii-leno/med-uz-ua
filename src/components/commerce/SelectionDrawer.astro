@@ -1,0 +1,207 @@
+---
+import AppointmentForm from "../clinic/AppointmentForm.astro";
+import Icon from "../ui/Icon.astro";
+import { localizeProduct } from "../../lib/i18n/products";
+import { getAllActiveProducts } from "../../lib/cms";
+import { t, localizePath, type Locale } from "../../lib/i18n";
+import { clinicContact } from "../../lib/clinic";
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const products = (await getAllActiveProducts()).map((product) => [
+  product.id,
+  localizeProduct(product, locale).title,
+  product.image,
+]);
+---
+
+<dialog
+  class="sheet"
+  id="selection"
+  aria-labelledby="selection-heading"
+  data-products={JSON.stringify(products)}
+  data-remove={t(locale, "shop.remove")}
+>
+  <div class="sheet-top">
+    <h2 id="selection-heading">
+      {t(locale, "shop.selection")} <span data-count hidden></span>
+    </h2>
+    <button type="button" data-dismiss aria-label={t(locale, "shop.close")}>
+      <Icon name="close" size={24} />
+    </button>
+  </div>
+  <div data-empty>
+    <p>{t(locale, "shop.empty")}</p>
+    <a class="action my-5" href={localizePath("/shop", locale)}>
+      {t(locale, "shop.catalogTitle")}
+    </a>
+    <a class="text-link flex w-fit" href={clinicContact.phoneHref}>
+      <Icon name="phone" />
+      {t(locale, "phone.call")}
+    </a>
+  </div>
+  <p data-sent class="my-6 text-success" role="status" tabindex="-1" hidden>
+    {t(locale, "shop.received")}
+  </p>
+  <div data-list hidden>
+    <ul aria-label={t(locale, "shop.selection")}></ul>
+    <h3 class="my-4">{t(locale, "shop.request")}</h3>
+    <p class="mb-5 text-muted-foreground">{t(locale, "shop.help")}</p>
+    <AppointmentForm selection locale={locale} />
+  </div>
+</dialog>
+<script>
+  const sheet = document.querySelector<HTMLDialogElement>("#selection")!;
+  const catalog = JSON.parse(sheet.dataset.products!) as [
+    string,
+    string,
+    string,
+  ][];
+  const list = sheet.querySelector("ul")!;
+  const field = sheet.querySelector<HTMLInputElement>('[name="products"]')!;
+  const sent = sheet.querySelector<HTMLElement>("[data-sent]")!;
+  const empty = sheet.querySelector<HTMLElement>("[data-empty]")!;
+  const panel = sheet.querySelector<HTMLElement>("[data-list]")!;
+  const key = "meduzua:favourites:v1";
+  const selected = new Set<string>();
+  function read() {
+    try {
+      const saved: unknown = JSON.parse(localStorage.getItem(key) ?? "[]");
+      selected.clear();
+      if (Array.isArray(saved))
+        for (const [id] of catalog) if (saved.includes(id)) selected.add(id);
+    } catch {
+      /* The selection still works in this tab. */
+    }
+  }
+  function render() {
+    panel.hidden = !selected.size;
+    empty.hidden = !!selected.size;
+    field.value = Array.from(selected).join(",");
+    document.querySelectorAll<HTMLElement>("[data-count]").forEach((count) => {
+      count.hidden = !selected.size;
+      count.textContent = String(selected.size);
+    });
+    document
+      .querySelectorAll<HTMLButtonElement>("[data-save]")
+      .forEach((button) => {
+        const saved = selected.has(button.dataset.save!);
+        button.setAttribute("aria-pressed", String(saved));
+        button.querySelector("span")!.textContent = (
+          saved ? button.dataset.on : button.dataset.off
+        )!;
+      });
+    list.replaceChildren();
+    for (const [id, title, image] of catalog) {
+      if (!selected.has(id)) continue;
+      const item = document.createElement("li");
+      const photo = new Image(70, 58);
+      photo.alt = "";
+      photo.src = image;
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.textContent = "×";
+      remove.setAttribute("aria-label", sheet.dataset.remove + " · " + title);
+      remove.addEventListener("click", () => {
+        if (field.form?.getAttribute("aria-busy") === "true") return;
+        const index = Array.from(list.children).indexOf(item);
+        toggle(id);
+        const buttons = list.querySelectorAll("button");
+        (
+          buttons[index] ??
+          buttons[index - 1] ??
+          sheet.querySelector<HTMLButtonElement>("[data-dismiss]")
+        )?.focus();
+      });
+      item.append(photo, document.createTextNode(title), remove);
+      list.append(item);
+    }
+  }
+  function persist() {
+    try {
+      localStorage.setItem(key, JSON.stringify(Array.from(selected)));
+    } catch {}
+    render();
+  }
+  function toggle(id: string) {
+    if (!catalog.some(([sku]) => sku === id)) return;
+    sent.hidden = true;
+    if (selected.has(id)) selected.delete(id);
+    else selected.add(id);
+    persist();
+  }
+  document
+    .querySelectorAll<HTMLButtonElement>("[data-save]")
+    .forEach((button) =>
+      button.addEventListener("click", () => toggle(button.dataset.save!)),
+    );
+  document
+    .querySelectorAll<HTMLButtonElement>("[data-selection-open]")
+    .forEach((button) =>
+      button.addEventListener("click", () => {
+        document
+          .querySelector<HTMLDialogElement>("#mobile-menu[open]")
+          ?.close();
+        sheet.showModal();
+      }),
+    );
+  sheet
+    .querySelector("[data-dismiss]")!
+    .addEventListener("click", () => sheet.close());
+  sheet.addEventListener("click", (event) => {
+    if (
+      event.target === sheet &&
+      event.clientX < sheet.getBoundingClientRect().left
+    )
+      sheet.close();
+  });
+  field.form!.addEventListener("selection-sent", (event) => {
+    for (const id of (event as CustomEvent<string[]>).detail)
+      selected.delete(id);
+    persist();
+    field.form!.querySelector<HTMLElement>("[data-form-status]")!.hidden = true;
+    sent.hidden = false;
+    sent.focus();
+  });
+  window.addEventListener("storage", (event) => {
+    if (event.key === key || !event.key) {
+      read();
+      render();
+    }
+  });
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted) {
+      read();
+      render();
+    }
+  });
+  read();
+  render();
+</script>
+<style>
+  h2,
+  h3 {
+    font: 450 1.9rem/1.12 var(--font-serif);
+    letter-spacing: -0.03em;
+  }
+  ul :global(li) {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr) 44px;
+    gap: 0.7rem;
+    align-items: center;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.94rem;
+  }
+  ul :global(img) {
+    object-fit: contain;
+    max-height: 58px;
+    background: white;
+  }
+  ul :global(button) {
+    width: 44px;
+    height: 44px;
+    font-size: 1.6rem;
+  }
+</style>

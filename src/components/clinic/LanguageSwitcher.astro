@@ -1,4 +1,5 @@
 ---
+import Icon from "../ui/Icon.astro";
 import {
   localeLabels,
   localeShortLabels,
@@ -47,69 +48,29 @@ const localeOptions = locales.map((candidateLocale) => ({
     {t(locale, "a11y.currentLanguage")}: {localeLabels[locale]}
   </span>
 
-  <details class="group relative sm:hidden">
-    <summary
-      class="focus-ring-primary inline-flex min-h-11 min-w-11 cursor-pointer list-none items-center justify-center rounded-lg border border-border bg-card px-2 text-[0.65rem] font-semibold tracking-[0.08em] text-primary transition-colors hover:bg-muted [&::-webkit-details-marker]:hidden"
-    >
-      <span aria-hidden="true">{localeShortLabels[locale]}</span>
-      <span class="sr-only">
-        {t(locale, "a11y.currentLanguage")}: {localeLabels[locale]}
-      </span>
+  <details class="relative">
+    <summary class="list-none" aria-label={t(locale, "a11y.languageSwitcher")}>
+      {localeShortLabels[locale]}
+      <Icon name="down" size={15} />
     </summary>
-    <div class="absolute right-0 top-[calc(100%+0.5rem)] z-50 min-w-40 border border-border bg-card p-1 shadow-concierge">
-      <ul>
-        {
-          localeOptions.map((option) => (
-            <li>
-              <a
-                class:list={[
-                  "focus-ring-primary flex min-h-11 items-center px-3 text-sm font-medium transition-colors",
-                  option.isCurrent
-                    ? "bg-primary text-primary-foreground"
-                    : "text-muted-foreground hover:bg-muted hover:text-primary",
-                ]}
-                href={option.href}
-                data-locale-base-href={option.href.split("#", 1)[0]}
-                lang={option.locale}
-                hreflang={option.locale}
-                aria-current={option.isCurrent ? "page" : undefined}
-              >
-                {localeLabels[option.locale]}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </details>
-
-  <ul class="hidden items-center rounded-lg border border-border bg-card p-0.5 sm:flex">
-    {
-      localeOptions.map((option) => (
+    <ul class="flyout">
+      {localeOptions.map((option) => (
         <li>
           <a
-            class:list={[
-              "focus-ring-primary inline-flex min-h-11 min-w-11 items-center justify-center rounded-md px-2 text-[0.65rem] font-semibold tracking-[0.08em] transition-colors",
-              option.isCurrent
-                ? "bg-primary text-primary-foreground"
-                : "text-muted-foreground hover:bg-muted hover:text-primary",
-            ]}
+            class="flex min-h-11 items-center hover:underline aria-current:font-bold"
             href={option.href}
             data-locale-base-href={option.href.split("#", 1)[0]}
             lang={option.locale}
             hreflang={option.locale}
             aria-current={option.isCurrent ? "page" : undefined}
-            title={localeLabels[option.locale]}
           >
-            <span aria-hidden="true">{localeShortLabels[option.locale]}</span>
-            <span class="sr-only">{localeLabels[option.locale]}</span>
+            {localeLabels[option.locale]}
           </a>
         </li>
-      ))
-    }
-  </ul>
+      ))}
+    </ul>
+  </details>
 </nav>
-
 <script>
   for (const switcher of document.querySelectorAll<HTMLElement>(
     "[data-language-switcher]",

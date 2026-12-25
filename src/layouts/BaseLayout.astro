@@ -1,10 +1,8 @@
 ---
 import "../styles/global.css";
-import CartDrawer from "../components/commerce/CartDrawer.astro";
-import MobileActionBar from "../components/clinic/MobileActionBar.astro";
+import SelectionDrawer from "../components/commerce/SelectionDrawer.astro";
 import SiteFooter from "../components/clinic/SiteFooter.astro";
 import SiteHeader from "../components/clinic/SiteHeader.astro";
-import InteractionController from "../components/ui/InteractionController.astro";
 import AnalyticsConsent from "../components/analytics/AnalyticsConsent.astro";
 import {
   localeFromPath,
@@ -109,14 +107,6 @@ const structuredData = {
         "latitude": 48.6277,
         "longitude": 22.2988
       },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "18:00"
-        }
-      ],
       "sameAs": [
         "https://www.facebook.com/likarmiroslava/",
         "https://www.instagram.com/oftalmolog_uzhgorod/",
@@ -159,13 +149,19 @@ const structuredData = {
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    {["latin", ...(locale==="en" ? [] : [locale==="uk" ? "cyrillic" : "latin-ext"])].map(subset => (
+      <>
+        <link rel="preload" as="font" href={`/fonts/manrope-${subset}-wght-normal.woff2`} type="font/woff2" crossorigin="anonymous" />
+        <link rel="preload" as="font" href={`/fonts/source-serif-4-${subset}-standard-normal.woff2`} type="font/woff2" crossorigin="anonymous" />
+      </>
+    ))}
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     <title>{title}</title>
 
     <slot name="canonical">
-      <link rel="canonical" href={canonicalUrl} />
+      {alternateLocales.length > 0 && <link rel="canonical" href={canonicalUrl} />}
     </slot>
     {
       hasLocaleAlternates &&
@@ -250,16 +246,6 @@ const structuredData = {
       })();
     </script>
 
-    <!-- Google Tag Manager -->
-    <script is:inline>
-      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-K96GCCJ5');
-    </script>
-    <!-- End Google Tag Manager -->
-
     <slot name="head" />
   </head>
   <body class="min-h-screen">
@@ -281,9 +267,7 @@ const structuredData = {
       <slot />
     </main>
     <SiteFooter locale={locale} />
-    <MobileActionBar locale={locale} />
-    <CartDrawer locale={locale} />
-    <InteractionController />
+    <SelectionDrawer locale={locale} />
     <AnalyticsConsent locale={locale} />
   </body>
 </html>

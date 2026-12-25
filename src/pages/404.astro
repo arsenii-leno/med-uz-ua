@@ -6,9 +6,9 @@ import Container from "../components/ui/Container.astro";
 <BaseLayout
   title="404 — Сторінку не знайдено | Med.uz.ua"
   description="Запитувану сторінку не знайдено на сервері Європейської Офтальмології."
-  locale="uk"
+  locale="uk" alternateLocales={[]} robots="noindex,follow"
 >
-  <main class="flex min-h-[70vh] items-center justify-center py-20">
+  <div class="flex min-h-[70vh] items-center justify-center py-20">
     <Container>
       <div class="mx-auto max-w-xl text-center">
         <p class="text-sm font-semibold uppercase tracking-widest text-primary">
@@ -29,7 +29,7 @@ import Container from "../components/ui/Container.astro";
             На головну сторінку
           </a>
           <a
-            href="/#contacts"
+            href="/contacts/"
             class="inline-flex min-h-11 items-center justify-center rounded-xl border border-border bg-card px-6 text-sm font-semibold text-foreground transition-all duration-200 hover:bg-muted active:scale-98"
           >
             Контакти та запис
@@ -37,5 +37,5 @@ import Container from "../components/ui/Container.astro";
         </div>
       </div>
     </Container>
-  </main>
+  </div>
 </BaseLayout>

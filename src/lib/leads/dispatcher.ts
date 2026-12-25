@@ -24,6 +24,18 @@ function escapeHtml(text: string): string {
 }
 
 function formatTelegramMessage(appointment: AppointmentInput): string {
+  const services = {
+    initial: "Комплексний первинний огляд",
+    pediatric: "Дитяча офтальмологія",
+    diagnostics: "Діагностика",
+    "optical-selection": "Підбір оптики",
+    procedures: "Процедури",
+    laboratory: "Лабораторія",
+    surgical: "Хірургічний супровід",
+    programs: "Програми",
+    optics: "Підбір оптики та примірка",
+  };
+  const times = { any: "Будь-коли", morning: "Ранок", afternoon: "День" };
   const safeName = escapeHtml(appointment.name);
   const safePhone = escapeHtml(appointment.phone);
   const duration =
@@ -34,18 +46,33 @@ function formatTelegramMessage(appointment: AppointmentInput): string {
   const sourceLines: string[] = [];
   if (appointment.gclid) {
     sourceLines.push(`🎯 <b>Джерело:</b> Google Ads (GCLID)`);
-    sourceLines.push(`🔗 <b>GCLID:</b> <code>${escapeHtml(appointment.gclid.slice(0, 40))}...` + `</code>`);
+    sourceLines.push(
+      `🔗 <b>GCLID:</b> <code>${escapeHtml(appointment.gclid.slice(0, 40))}...` +
+        `</code>`,
+    );
   } else if (appointment.gbraid) {
     sourceLines.push(`🎯 <b>Джерело:</b> Google Ads (iOS / GBRAID)`);
-    sourceLines.push(`🔗 <b>GBRAID:</b> <code>${escapeHtml(appointment.gbraid.slice(0, 40))}...` + `</code>`);
+    sourceLines.push(
+      `🔗 <b>GBRAID:</b> <code>${escapeHtml(appointment.gbraid.slice(0, 40))}...` +
+        `</code>`,
+    );
   } else if (appointment.wbraid) {
     sourceLines.push(`🎯 <b>Джерело:</b> Google Ads (Web / WBRAID)`);
-    sourceLines.push(`🔗 <b>WBRAID:</b> <code>${escapeHtml(appointment.wbraid.slice(0, 40))}...` + `</code>`);
+    sourceLines.push(
+      `🔗 <b>WBRAID:</b> <code>${escapeHtml(appointment.wbraid.slice(0, 40))}...` +
+        `</code>`,
+    );
   } else if (appointment.utmSource) {
-    const med = appointment.utmMedium ? ` / ${escapeHtml(appointment.utmMedium)}` : "";
-    sourceLines.push(`🎯 <b>Джерело:</b> ${escapeHtml(appointment.utmSource)}${med}`);
+    const med = appointment.utmMedium
+      ? ` / ${escapeHtml(appointment.utmMedium)}`
+      : "";
+    sourceLines.push(
+      `🎯 <b>Джерело:</b> ${escapeHtml(appointment.utmSource)}${med}`,
+    );
     if (appointment.utmCampaign) {
-      sourceLines.push(`📢 <b>Кампанія:</b> ${escapeHtml(appointment.utmCampaign)}`);
+      sourceLines.push(
+        `📢 <b>Кампанія:</b> ${escapeHtml(appointment.utmCampaign)}`,
+      );
     }
   } else {
     sourceLines.push(`🌐 <b>Джерело:</b> Прямий перехід / Органіка`);
@@ -56,7 +83,14 @@ function formatTelegramMessage(appointment: AppointmentInput): string {
   }
 
   return [
-    `🏥 <b>Новий запис на прийом (med.uz.ua)</b>`,
+    appointment.products
+      ? "<b>Запит на підбір оптики (med.uz.ua)</b>"
+      : "<b>Запит на прийом (med.uz.ua)</b>",
+    `Послуга: ${services[appointment.service]}`,
+    `Час: ${times[appointment.time]}`,
+    ...(appointment.products
+      ? [`Моделі: ${appointment.products.map(escapeHtml).join(", ")}`]
+      : []),
     ``,
     `👤 <b>Пацієнт:</b> ${safeName}`,
     `📞 <b>Телефон:</b> <code>${safePhone}</code>`,
@@ -80,22 +114,28 @@ export function createLeadDispatcher(
 
     // 1. Пряма відправка в Telegram
     if (botToken && chatId) {
-      const telegramUrl = `https://api.telegram.org/bot${botToken}/sendMessage`;
-      const response = await fetcher(telegramUrl, {
-        method: "POST",
-        headers: {
-          "content-type": "application/json",
-        },
-        body: JSON.stringify({
-          chat_id: chatId,
-          text: formatTelegramMessage(appointment),
-          parse_mode: "HTML",
-        }),
-        signal: AbortSignal.timeout(8_000),
-      });
+      try {
+        const telegramUrl = `https://api.telegram.org/bot${botToken}/sendMessage`;
+        const response = await fetcher(telegramUrl, {
+          method: "POST",
+          headers: {
+            "content-type": "application/json",
+          },
+          body: JSON.stringify({
+            chat_id: chatId,
+            text: formatTelegramMessage(appointment),
+            parse_mode: "HTML",
+          }),
+          signal: AbortSignal.timeout(8_000),
+        });
 
-      if (response.ok) {
-        delivered = true;
+        if (
+          response.ok &&
+          ((await response.json()) as { ok?: boolean }).ok === true
+        )
+          delivered = true;
+      } catch {
+        // A Telegram timeout must still allow delivery through the configured CRM.
       }
     }
 
@@ -112,7 +152,20 @@ export function createLeadDispatcher(
           body: JSON.stringify(appointment),
           signal: AbortSignal.timeout(8_000),
         });
-        if (response.ok) delivered = true;
+        if (response.ok) {
+          // Some lead APIs signal rejection in a successful HTTP response.
+          const isJson = response.headers
+            .get("content-type")
+            ?.includes("application/json");
+          const body =
+            isJson && response.status !== 204
+              ? ((await response.json()) as {
+                  ok?: boolean;
+                  success?: boolean;
+                } | null)
+              : null;
+          if (body?.ok !== false && body?.success !== false) delivered = true;
+        }
       } catch {
         // ігноруємо помилку, якщо Telegram уже доставив
       }

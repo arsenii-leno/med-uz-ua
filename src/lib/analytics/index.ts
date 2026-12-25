@@ -483,6 +483,7 @@ export function trackPhoneClick(placement: PhonePlacement): boolean {
 }
 
 export interface AppointmentSuccessOptions {
+  readonly contentId?: string;
   readonly selectedService?: string;
   readonly formId?: string;
   readonly formName?: string;
@@ -505,6 +506,7 @@ export function trackAppointmentFormSuccess(options?: AppointmentSuccessOptions)
     form_id: formId,
     form_name: formName,
     service_type: serviceType,
+    ...(options?.contentId ? {content_id:options.contentId} : {}),
     page_location: pageLocation,
   });
 

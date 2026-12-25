@@ -9,6 +9,7 @@ const CONTROL_CHARACTER_PATTERN = /[\u0000-\u001f\u007f]/;
 const CATALOG_PRODUCT_KEYS = Object.freeze([
   "id",
   "title",
+  "image",
   "priceMinor",
   "currency",
   "inStock",
