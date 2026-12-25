@@ -92,7 +92,7 @@ const initialCartLabel = t(locale, "a11y.openCartMany").replace(
   }
 
   /* Keep the on-screen keyboard and quick actions from covering the fields. */
-  :global(body:has(#appointment-form input:focus)) .mobile-action-bar {
+  :global(body:has(#appointment-form input:focus, #price-query:focus)) .mobile-action-bar {
     visibility: hidden;
   }
 

@@ -12,6 +12,7 @@ import { getAppointmentHref } from "../../lib/navigation";
 import BookingSection from "../clinic/BookingSection.astro";
 import ReviewsPanel from "../clinic/ReviewsPanel.astro";
 import ServiceCard from "../clinic/ServiceCard.astro";
+import VisitDetails from "../clinic/VisitDetails.astro";
 import Wayfinding from "../clinic/Wayfinding.astro";
 import Container from "../ui/Container.astro";
 import { localizeServiceDetail } from "./localize-service";
@@ -68,7 +69,6 @@ const fees = [
             href={localizePath("/services/#prices", locale)}
           >
             <span class="underline decoration-[#a7824a] underline-offset-6 group-hover:decoration-primary">{t(locale, "nav.services")}</span>
-            <span class="text-lg motion-safe:transition-transform motion-safe:group-hover:translate-x-1" aria-hidden="true">→</span>
           </a>
         </div>
         <address class="mt-4 flex max-w-fit flex-wrap items-center gap-x-3 sm:gap-x-6 border-t border-primary/15 pt-2 text-sm font-medium not-italic sm:mt-7 sm:pt-4 lg:text-base">
@@ -136,8 +136,8 @@ const fees = [
     <Container>
       <div class="flex flex-wrap items-center justify-between gap-x-5 gap-y-2 text-primary">
         <h2 id="services-heading" class="text-4xl tracking-tight lg:text-5xl">{t(locale, "home.servicesTitle")}</h2>
-        <a class="inline-flex min-h-11 items-center gap-3 font-semibold underline decoration-accent underline-offset-6 hover:decoration-primary" href={localizePath("/services", locale)}>
-          {t(locale, "home.servicesLink")} <span aria-hidden="true">→</span>
+        <a class="inline-flex min-h-11 items-center gap-3 font-semibold underline decoration-accent underline-offset-6 hover:decoration-primary" href={localizePath("/services/#prices", locale)}>
+          {t(locale, "home.servicesLink")}
         </a>
       </div>
       <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:mt-9 lg:grid-cols-4 lg:gap-5">
@@ -167,12 +167,12 @@ const fees = [
       <div class="mb-8 flex flex-wrap items-center justify-between gap-5 text-primary">
         <div>
           <h2 id="location-heading" class="text-4xl tracking-tight lg:text-5xl">{t(locale, "home.visitTitle")}</h2>
-          <address class="mt-3 text-base not-italic sm:text-lg">
-            {t(locale, "clinic.city")}, {t(locale, "clinic.street")}, {t(locale, "clinic.floor")}
-          </address>
+          <div class="mt-5">
+            <VisitDetails locale={locale} />
+          </div>
         </div>
         <a class="inline-flex min-h-12 items-center gap-3 rounded-xl bg-primary px-6 font-semibold text-white hover:bg-[#185551]" href={localizePath("/contacts", locale)}>
-          {t(locale, "home.contactLink")} <span aria-hidden="true">→</span>
+          {t(locale, "home.contactLink")}
         </a>
       </div>
       <Wayfinding locale={locale} />

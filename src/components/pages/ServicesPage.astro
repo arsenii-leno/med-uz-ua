@@ -1,4 +1,6 @@
 ---
+import PriceSearch from "../clinic/PriceSearch.astro";
+import { priceSearchIndex } from "../../lib/price-search";
 import AppointmentForm from "../clinic/AppointmentForm.astro";
 import Container from "../ui/Container.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -469,23 +471,24 @@ const physicianCopy = physicianCollageCopy[locale];
 
   <section id="prices" class="scroll-mt-20 bg-primary py-8 text-primary-foreground sm:py-10" aria-labelledby="price-list-heading">
     <Container>
-      <p class="text-xs font-semibold uppercase tracking-[0.24em] text-accent">
-        {t(locale, "services.listEyebrow")}
-      </p>
-      <h2
-        id="price-list-heading"
-        class="mt-2 font-serif text-3xl font-medium tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl"
-      >
-        {priceCopy.title}
-      </h2>
-      <nav class="mt-5 flex flex-wrap gap-x-6 gap-y-1" aria-labelledby="price-list-heading">
+      <div class="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.14em] text-accent">
+            {t(locale, "services.listEyebrow")}
+          </p>
+          <h2 id="price-list-heading" class="mt-2 font-serif text-3xl font-medium tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl">
+            {priceCopy.title}
+          </h2>
+        </div>
+        <PriceSearch locale={locale} />
+      </div>
+      <nav id="price-categories" class="mt-5 flex flex-wrap gap-x-6 gap-y-1 border-t border-white/20 pt-3" aria-labelledby="price-list-heading">
         {medicalPriceGroups.map((group) => (
           <a
-            class="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary-foreground underline decoration-accent/60 underline-offset-4 transition-colors hover:text-accent"
+            class="inline-flex min-h-11 items-center gap-2 text-base font-medium text-primary-foreground underline decoration-accent/60 underline-offset-4 transition-colors hover:text-accent"
             href={`#prices-${group.category}`}
           >
             {t(locale, group.titleKey)}
-            <span class="text-accent" aria-hidden="true">↓</span>
           </a>
         ))}
       </nav>
@@ -503,7 +506,7 @@ const physicianCopy = physicianCollageCopy[locale];
         )
       }
 
-      <div class="min-w-0 divide-y divide-[#f2ebd9]">
+      <div id="price-groups" class="min-w-0 divide-y divide-[#f2ebd9]">
         {
           medicalPriceGroups.map((group, groupIndex) => (
             <section
@@ -512,12 +515,9 @@ const physicianCopy = physicianCollageCopy[locale];
               aria-labelledby={`service-group-${groupIndex}`}
             >
               <div class="lg:col-span-4">
-                <p class="text-xs font-semibold tabular-nums tracking-[0.18em] text-primary/70">
-                  {String(groupIndex + 1).padStart(2, "0")}
-                </p>
                 <h3
                   id={`service-group-${groupIndex}`}
-                  class="mt-3 max-w-sm font-serif text-2xl font-medium leading-tight text-primary sm:text-3xl"
+                  class="max-w-sm font-serif text-2xl font-medium leading-tight text-primary sm:text-3xl"
                 >
                   {t(locale, group.titleKey)}
                 </h3>
@@ -527,9 +527,16 @@ const physicianCopy = physicianCollageCopy[locale];
                 {group.items.map((item) => (
                   <div
                     data-medical-price-id={item.id}
+                    data-price-index={priceSearchIndex(
+                      item.id,
+                      t(locale, group.titleKey),
+                      getMedicalServiceDisplayName(item, locale),
+                      getMedicalServiceDisplayNote(item, locale) ?? "",
+                      String(item.priceUah),
+                    )}
                     class="group -mx-3 grid min-w-0 grid-cols-[minmax(0,1fr)_auto] items-baseline gap-3 rounded-lg px-3 py-4 transition-colors hover:bg-[#faf5ea]/80 sm:gap-8"
                   >
-                    <dt class="min-w-0 text-sm font-medium leading-6 text-foreground sm:text-base">
+                    <dt class="min-w-0 text-base font-medium leading-6 text-foreground">
                       <span class="flex min-w-0 items-baseline gap-3">
                         <span
                           class="hidden shrink-0 text-[0.6875rem] font-semibold tabular-nums tracking-[0.12em] text-primary/70 sm:inline"
@@ -543,13 +550,13 @@ const physicianCopy = physicianCollageCopy[locale];
                       </span>
                       {
                         getMedicalServiceDisplayNote(item, locale) && (
-                          <span class="mt-1 block break-words text-xs font-normal leading-5 text-foreground/70 sm:pl-8">
+                          <span class="mt-1 block break-words text-sm font-normal leading-5 text-foreground/70 sm:pl-8">
                             {getMedicalServiceDisplayNote(item, locale)}
                           </span>
                         )
                       }
                     </dt>
-                    <dd class="whitespace-nowrap text-right text-sm font-bold leading-6 tabular-nums text-primary sm:text-base">
+                    <dd class="whitespace-nowrap text-right text-base font-bold leading-6 tabular-nums text-primary">
                       <span class="sr-only">{t(locale, "services.priceLabel")}: </span>
                       {formatMedicalPrice(item.priceUah, locale)}
                     </dd>
@@ -558,12 +565,10 @@ const physicianCopy = physicianCollageCopy[locale];
               </dl>
               <div class="flex flex-wrap items-center justify-between gap-3 lg:col-span-8 lg:col-start-5">
                 <a href="#prices" class="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-primary underline underline-offset-4">
-                  <span aria-hidden="true">↑</span>
                   {priceCopy.back}
                 </a>
                 <a href={appointmentHref} class="inline-flex min-h-11 items-center gap-2 rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-ring-primary">
                   {t(locale, "actions.bookShort")}
-                  <span class="text-accent" aria-hidden="true">→</span>
                 </a>
               </div>
             </section>

@@ -1,4 +1,5 @@
 ---
+import VisitDetails from "./VisitDetails.astro";
 import { clinicContact } from "../../lib/clinic";
 import {
   defaultLocale,
@@ -69,18 +70,22 @@ const fieldErrorMessagesByLocale: Record<
 const fieldErrorMessages = fieldErrorMessagesByLocale[locale];
 const copy = {
   uk: {
+    another: "Подати ще одну заявку",
     phoneHint: "Для номера за межами України додайте + і код країни.",
     privacy: "Політика конфіденційності",
   },
   en: {
+    another: "Make another request",
     phoneHint: "For numbers outside Ukraine, include + and the country code.",
     privacy: "Privacy policy",
   },
   hu: {
+    another: "Új időpontkérés",
     phoneHint: "Külföldi szám esetén a + jel után adja meg az országkódot.",
     privacy: "Adatvédelmi tájékoztató",
   },
   sk: {
+    another: "Odoslať ďalšiu žiadosť",
     phoneHint: "Pri číslach mimo Ukrajiny uveďte + a predvoľbu krajiny.",
     privacy: "Ochrana súkromia",
   },
@@ -117,7 +122,7 @@ const inputClass =
     data-service-type={serviceType}
     data-content-id={contentId}
   >
-    <p class="mb-5 max-w-md text-base leading-6 text-muted-foreground">
+    <p data-form-intro class="mb-5 max-w-md text-base leading-6 text-muted-foreground">
       {t(locale, "appointment.description")}
     </p>
     <div
@@ -134,7 +139,7 @@ const inputClass =
       />
     </div>
 
-    <div class="grid gap-4">
+    <div data-form-fields class="grid gap-4">
       <div class="grid min-w-0 gap-1.5">
         <label
           class="text-base font-medium text-primary"
@@ -215,6 +220,12 @@ const inputClass =
       aria-live="polite"
       aria-atomic="true"
     ></p>
+    <div class="mt-5 text-primary" data-visit-info hidden>
+      <VisitDetails locale={locale} />
+      <button type="button" data-another-request class="focus-ring-primary mt-6 min-h-12 w-full rounded-xl border border-primary/50 px-4 py-3 font-semibold hover:bg-muted">
+        {copy.another}
+      </button>
+    </div>
   </form>
 
   <a
@@ -299,6 +310,10 @@ const inputClass =
   );
   const statusElement =
     form?.querySelector<HTMLElement>("[data-form-status]") ?? null;
+  const intro = form?.querySelector<HTMLElement>("[data-form-intro]");
+  const fields = form?.querySelector<HTMLElement>("[data-form-fields]");
+  const visitInfo = form?.querySelector<HTMLElement>("[data-visit-info]");
+  const anotherRequest = form?.querySelector<HTMLButtonElement>("[data-another-request]");
   const submitButton = form?.querySelector<HTMLButtonElement>(
     'button[type="submit"]',
   ) ?? null;
@@ -447,6 +462,7 @@ const inputClass =
     form !== null &&
     callFallback !== null &&
     statusElement !== null &&
+    intro && fields && visitInfo && anotherRequest &&
     submitButton !== null &&
     nameInput !== null &&
     phoneInput !== null &&
@@ -490,6 +506,10 @@ const inputClass =
       state: "idle" | "pending" | "success" | "error",
       offerCall = false,
     ): void => {
+      const success = state === "success";
+      intro.hidden = success;
+      fields.hidden = success;
+      visitInfo.hidden = !success;
       statusElement.dataset.state = state;
       statusElement.textContent = message;
       statusElement.classList.toggle("med-form-success", state === "success");
@@ -531,6 +551,12 @@ const inputClass =
       });
     }
 
+    anotherRequest.addEventListener("click", () => {
+      initializedAt = performance.now();
+      showStatus("", "idle");
+      nameInput.focus();
+    });
+
     nameInput.addEventListener("keydown", (event) => {
       if (event.key === "Enter" && !event.isComposing && !phoneInput.value) {
         event.preventDefault();
@@ -540,7 +566,7 @@ const inputClass =
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      if (submitButton.disabled) return;
+      if (submitButton.disabled || fields.hidden) return;
       clearAllFieldErrors();
 
       nameInput.value = normalizeName(nameInput.value);
@@ -609,7 +635,6 @@ const inputClass =
         if (response.status === 200 && isSuccessResponse(responseBody)) {
           form.reset();
           clearAllFieldErrors();
-          initializedAt = performance.now();
           showStatus(successMessage, "success");
 
           // A broken GTM integration must never turn a successful request into a retry.

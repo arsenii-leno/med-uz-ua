@@ -1,0 +1,146 @@
+---
+import { clinicContact } from "../../lib/clinic";
+import type { Locale } from "../../lib/i18n";
+
+interface Props { locale: Locale }
+
+const { locale } = Astro.props;
+const copy = {
+  uk: {
+    label: "Пошук у прайсі",
+    example: "Окуляри, очний тиск…",
+    clear: "Очистити пошук",
+    found: "Знайдено послуг",
+    empty: "Збігів немає. Спробуйте іншу назву або зателефонуйте нам.",
+  },
+  en: {
+    label: "Search prices",
+    example: "Glasses, eye pressure…",
+    clear: "Clear search",
+    found: "Services found",
+    empty: "No matches. Try another term or call us.",
+  },
+  sk: {
+    label: "Hľadať v cenníku",
+    example: "Okuliare, očný tlak…",
+    clear: "Vymazať vyhľadávanie",
+    found: "Počet nájdených služieb",
+    empty: "Nič sme nenašli. Skúste iný názov alebo nám zavolajte.",
+  },
+  hu: {
+    label: "Keresés az árlistában",
+    example: "Szemüveg, szemnyomás…",
+    clear: "Keresés törlése",
+    found: "Találatok száma",
+    empty: "Nincs találat. Próbáljon másik kifejezést, vagy hívjon minket.",
+  },
+}[locale];
+---
+
+<div id="price-search" class="min-w-0 lg:w-1/2" hidden>
+  <label for="price-query" class="mb-2 block text-sm font-semibold">{copy.label}</label>
+  <div class="flex items-center rounded-xl bg-white pl-4 pr-1 text-primary focus-within:ring-2 focus-within:ring-accent focus-within:ring-offset-2 focus-within:ring-offset-primary">
+    <svg class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="7" />
+      <path d="m16 16 5 5" stroke-linecap="round" />
+    </svg>
+    <input
+      id="price-query"
+      class="min-h-13 min-w-0 flex-1 bg-transparent px-3 text-base placeholder:text-[#526764] focus-visible:outline-none"
+      type="search"
+      autocomplete="off"
+      maxlength="100"
+      enterkeyhint="search"
+      aria-controls="price-groups"
+      placeholder={copy.example}
+    />
+    <button type="button" class="grid size-11 shrink-0 place-items-center rounded-lg hover:bg-muted" aria-label={copy.clear} hidden>
+      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6 6 18" />
+      </svg>
+    </button>
+  </div>
+  <p class="text-base leading-relaxed text-white/95" role="status" aria-atomic="true" data-found={copy.found} data-empty={copy.empty}></p>
+  <a class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={clinicContact.phoneHref} hidden>
+    {clinicContact.phoneDisplay}
+  </a>
+</div>
+
+<style>
+  #price-query::-webkit-search-cancel-button { display: none; }
+  [role="status"]:not(:empty) { margin-top: 0.75rem; }
+</style>
+
+<script>
+  import { priceFilter } from "../../lib/price-search";
+
+  const panel = document.querySelector<HTMLElement>("#price-search");
+  const input = panel?.querySelector<HTMLInputElement>("#price-query");
+  const clear = panel?.querySelector("button");
+  const status = panel?.querySelector("p");
+  const call = panel?.querySelector("a");
+  const categories = document.querySelector<HTMLElement>("#price-categories");
+  const groups = Array.from(document.querySelectorAll<HTMLElement>("#price-groups > section"), group => ({
+    group,
+    rows: Array.from(group.querySelectorAll<HTMLElement>("[data-price-index]")),
+  }));
+
+  if (panel && input && clear && status && call && categories && groups.length) {
+    const update = () => {
+      const query = input.value.trim();
+      const matches = priceFilter(query);
+      let count = 0;
+      for (const { group, rows } of groups) {
+        let visible = 0;
+        for (const row of rows) {
+          row.hidden = !matches(row.dataset.priceIndex ?? "");
+          if (!row.hidden) visible++;
+        }
+        group.hidden = visible === 0;
+        count += visible;
+      }
+      categories.hidden = query.length > 0;
+      clear.hidden = !input.value;
+      call.hidden = count !== 0;
+      status.textContent = !query ? "" : count
+        ? `${status.dataset.found} · ${count}`
+        : status.dataset.empty ?? "";
+    };
+
+    const reset = () => {
+      input.value = "";
+      update();
+    };
+
+    input.addEventListener("input", update);
+    input.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") reset();
+      if (event.key === "Enter" && !event.isComposing) {
+        event.preventDefault();
+        input.blur();
+      }
+    });
+    clear.addEventListener("click", () => {
+      reset();
+      input.focus();
+    });
+
+    document.querySelectorAll('a[href="#prices"]').forEach((link) => {
+      link.addEventListener("click", reset);
+    });
+
+    // Keep deep links usable after filtering or going back in browser history.
+    window.addEventListener("hashchange", () => {
+      if (location.hash.startsWith("#prices-")) {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target?.hidden) {
+          reset();
+          target.scrollIntoView();
+        }
+      }
+    });
+    window.addEventListener("pageshow", update);
+    update();
+    panel.hidden = false;
+  }
+</script>
