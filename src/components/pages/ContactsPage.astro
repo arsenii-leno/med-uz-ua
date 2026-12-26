@@ -15,6 +15,35 @@ interface Props {
 
 const { locale } = Astro.props;
 const appointmentHref = getAppointmentHref(Astro.url.pathname, locale);
+const receptionHoursLabels = {
+  uk: {
+    weekdays: "Понеділок – П’ятниця",
+    saturday: "Субота",
+    sunday: "Неділя: вихідний",
+    appointment: "Прийом за попереднім записом.",
+  },
+  en: {
+    weekdays: "Monday – Friday",
+    saturday: "Saturday",
+    sunday: "Sunday: closed",
+    appointment: "Patients are seen by appointment.",
+  },
+  sk: {
+    weekdays: "Pondelok – piatok",
+    saturday: "Sobota",
+    sunday: "Nedeľa: zatvorené",
+    appointment: "Vyšetrenia na základe predchádzajúceho objednania.",
+  },
+  hu: {
+    weekdays: "Hétfő – péntek",
+    saturday: "Szombat",
+    sunday: "Vasárnap: zárva",
+    appointment: "A rendelés előzetes időpontfoglalással történik.",
+  },
+} as const;
+const receptionLabels = receptionHoursLabels[locale];
+const receptionHours = clinicContact.workingHours;
+
 const mapOpenLabels = {
   uk: "Відкрити маршрут у Google Maps",
   en: "Open route in Google Maps",
@@ -110,8 +139,11 @@ const mapFrameTitles = {
               {t(locale, "contacts.hoursLabel")}
             </span>
             <p class="mt-2 text-base font-semibold text-foreground sm:text-lg">
-              Понеділок – Субота: <span class="font-normal text-muted-foreground">за попереднім записом пацієнтів</span>
+              <span class="block">{receptionLabels.weekdays}: {receptionHours.weekdays.opens}–{receptionHours.weekdays.closes}</span>
+              <span class="block">{receptionLabels.saturday}: {receptionHours.saturday.opens}–{receptionHours.saturday.closes}</span>
+              <span class="block">{receptionLabels.sunday}</span>
             </p>
+            <p class="mt-2 text-sm text-muted-foreground">{receptionLabels.appointment}</p>
           </div>
         </div>
       </div>
