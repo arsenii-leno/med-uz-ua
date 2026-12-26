@@ -1,3 +1,7 @@
+# Legacy appointment booking link
+/contact                /#appointment-form   301
+/contact/               /#appointment-form   301
+
 # Legacy Ads, Store & Landing Pages
 /catalog                /shop/               301
 /catalog/*              /shop/               301
