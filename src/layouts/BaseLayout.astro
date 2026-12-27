@@ -6,6 +6,7 @@ import SiteFooter from "../components/clinic/SiteFooter.astro";
 import SiteHeader from "../components/clinic/SiteHeader.astro";
 import InteractionController from "../components/ui/InteractionController.astro";
 import AnalyticsConsent from "../components/analytics/AnalyticsConsent.astro";
+import { clinicContact } from "../lib/clinic";
 import {
   localeFromPath,
   locales,
@@ -106,15 +107,24 @@ const structuredData = {
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 48.6277,
-        "longitude": 22.2988
+        "latitude": 48.6274521,
+        "longitude": 22.289742
       },
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "18:00"
+          ...clinicContact.workingHours.weekdays
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          ...clinicContact.workingHours.saturday
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          ...clinicContact.workingHours.sunday
         }
       ],
       "sameAs": [

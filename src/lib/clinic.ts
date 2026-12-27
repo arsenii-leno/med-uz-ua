@@ -13,6 +13,14 @@ export const PATIENT_TRUST_COUNT: "5,000+" = "5,000+";
 
 export const OPHTHALMOLOGY_SINCE: "2004" = "2004";
 
+// Regular reception hours; holiday exceptions are managed separately.
+const regularReceptionHours = {
+  weekdays: { opens: "09:00", closes: "18:00" },
+  saturday: { opens: "11:00", closes: "13:30" },
+  // Google local business markup represents a closed day with equal zero times.
+  sunday: { opens: "00:00", closes: "00:00" },
+} as const;
+
 export interface ClinicContact {
   readonly city: "Uzhhorod";
   readonly country: "Ukraine";
@@ -23,7 +31,7 @@ export interface ClinicContact {
   readonly mapHref: string;
   readonly googleBusinessProfileHref: string;
   readonly mapEmbedHref: string;
-  readonly workingHours: typeof PENDING_CLINIC_CONFIRMATION;
+  readonly workingHours: typeof regularReceptionHours;
 }
 
 export interface ChiefPhysician {
@@ -49,7 +57,7 @@ export const clinicContact: ClinicContact = {
   googleBusinessProfileHref: GOOGLE_BUSINESS_PROFILE_HREF,
   mapEmbedHref:
     "https://www.google.com/maps?q=%D0%B2%D1%83%D0%BB.%20%D0%AE%D1%80%D1%96%D1%8F%20%D0%93%D0%BE%D0%B9%D0%B4%D0%B8%2C%2010%D0%90%2C%20%D0%A3%D0%B6%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0&output=embed",
-  workingHours: PENDING_CLINIC_CONFIRMATION,
+  workingHours: regularReceptionHours,
 };
 
 export const chiefPhysician: ChiefPhysician = {
