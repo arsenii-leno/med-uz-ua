@@ -13,7 +13,8 @@ import {
   t,
   type Locale,
 } from "../../lib/i18n";
-import { formatMedicalPrice } from "../../lib/medical-prices";
+import { MEDICAL_PRICE_ITEMS } from "../../data/medical-prices";
+import { formatMedicalPrice, getMedicalServiceDisplayName } from "../../lib/medical-prices";
 import { getAppointmentHref } from "../../lib/navigation";
 
 interface Props {
@@ -21,6 +22,8 @@ interface Props {
 }
 
 const { locale = defaultLocale } = Astro.props;
+const adultFollowup = MEDICAL_PRICE_ITEMS.find((item) => item.id === 6);
+if (!adultFollowup) throw new Error("Missing adult follow-up consultation (medical price ID 6)");
 const appointmentHref = getAppointmentHref(Astro.url.pathname, locale);
 const callAriaLabel = t(locale, "services.callAria", {
   phone: clinicContact.phoneDisplay,
@@ -267,7 +270,7 @@ const faqs: readonly FaqItem[] = [
           <div class="grid items-baseline gap-2 p-5 sm:grid-cols-[1fr_auto] sm:p-6 transition-colors hover:bg-[#faf5ea]/80">
             <dt class="min-w-0">
               <span class="font-serif text-lg font-medium text-foreground sm:text-xl">
-                {t(locale, "services.itemAdult")} — {t(locale, "pediatric.itemFollowup").replace("дитячого ", "")}
+                {t(locale, "services.itemAdult")} — {getMedicalServiceDisplayName(adultFollowup, locale)}
               </span>
             </dt>
             <dd class="font-serif text-xl font-bold tabular-nums text-primary sm:text-2xl">
